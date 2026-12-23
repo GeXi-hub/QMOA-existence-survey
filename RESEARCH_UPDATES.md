@@ -33,3 +33,14 @@ The second living catalogue snapshot includes 268 records: 222 literature record
 - [Exact replay script](https://github.com/GeXi-hub/QMOA-existence-survey/blob/40e7e3a491519da67a493600964a97b85ca6bc0a/verify_literature_points.py)
 
 Suggested citation for compilation: gexi (2026). *QMOA Existence Survey: 23 December 2026 literature expansion*. GitHub, commit 40e7e3a491519da67a493600964a97b85ca6bc0a. Cite the primary papers for the underlying mathematical results.
+
+## 23 December 2026 — second literature expansion
+
+The third living catalogue snapshot includes 800 records (754 literature, 41 ordinary research, 5 strengthened). There are 692 exact point entries, including 26 nonexistence entries with exact shadow witnesses. New Pang tables 3–5 entries and Feng rank-method entries are linked to their primary sources; known preprint discrepancies are documented separately.
+
+- [Exact catalogue CSV](https://github.com/GeXi-hub/QMOA-existence-survey/blob/52ecb6dd9ef04cc89700b710a2f3d32010898daa/catalog.csv)
+- [Exact parameter evidence CSV](https://github.com/GeXi-hub/QMOA-existence-survey/blob/52ecb6dd9ef04cc89700b710a2f3d32010898daa/literature-points.csv)
+- [Primary-source audit and corrections](https://github.com/GeXi-hub/QMOA-existence-survey/blob/52ecb6dd9ef04cc89700b710a2f3d32010898daa/literature-expansion-round2.md)
+- [Verification program](https://github.com/GeXi-hub/QMOA-existence-survey/blob/52ecb6dd9ef04cc89700b710a2f3d32010898daa/verify_literature_points.py)
+
+Suggested compilation citation: gexi (2026). *QMOA Existence Survey: 23 December 2026 second literature expansion.* GitHub, commit 52ecb6dd9ef04cc89700b710a2f3d32010898daa. Cite the primary authors for their mathematics.
