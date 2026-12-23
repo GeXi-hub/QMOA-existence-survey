@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the original sources for their individual results."
+title: "Quantum Mixed Orthogonal Arrays (QMOA): Existence Survey"
+type: dataset
+authors:
+  - family-names: gexi
+    orcid: "https://orcid.org/0009-0009-3316-5622"
+version: 1.0.0
+date-released: 2026-12-23
+repository-code: "https://github.com/GeXi-hub/QMOA-existence-survey"

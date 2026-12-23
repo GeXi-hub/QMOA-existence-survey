@@ -1,0 +1,247 @@
+[
+  {
+    "id": "L-001",
+    "source": "Pang, Zhang & Zhang (2020)",
+    "statement": "QMOA 的双重求和定义；IrMOA 到 QMOA 的转换（仅当相应 IrMOA 存在）",
+    "url": "https://doi.org/10.1587/transfun.2020EAL2007",
+    "status": "定义/构造转换"
+  },
+  {
+    "id": "L-002",
+    "source": "Shi 等 (2022)",
+    "statement": "五体二均匀态：(2,2,2,2,4), (2,2,4,4,4), (2,4,4,4,4)。在双重求和定义下可推出 QMOA。",
+    "url": "https://doi.org/10.1109/TIT.2022.3147810",
+    "status": "文献给出纯态；QMOA 为推论"
+  },
+  {
+    "id": "L-003",
+    "source": "Shi 等 (2022)",
+    "statement": "m=2、q≥2、n≥5 的 (2,q^[n]) 二均匀态；相应 QMOA 存在。",
+    "url": "https://doi.org/10.1109/TIT.2022.3147810",
+    "status": "文献给出纯态；QMOA 为推论"
+  },
+  {
+    "id": "L-004",
+    "source": "Chen 等 (2026)",
+    "statement": "q≥2 的 (q²,q,q,q,q) 与 (2q,q,q,q,q) 的纯码参数；m|q、q≥4、q非6或10时的相应子族。",
+    "url": "https://doi.org/10.3934/math.20261390",
+    "status": "核对期刊原文定理1、2及推论3；原文为一维码，按其OA构造推出二均匀态"
+  },
+  {
+    "id": "L-005",
+    "source": "Looi 等 (2008)",
+    "statement": "偶数长度及奇数局部维数的图码可推出 (m,q^[n]) 的部分或完整范围；具体 n、q 分支见 III22 补充材料文献比较。",
+    "url": "https://doi.org/10.1103/PhysRevA.78.042303",
+    "status": "由图码推导"
+  },
+  {
+    "id": "L-006",
+    "source": "Rigby, Olivier & Jarvis (2019)",
+    "statement": "九体100维、十一体408维及416维距离二码参数已公开；416维原图态不直接逐个二均匀。",
+    "url": "https://doi.org/10.1103/PhysRevA.100.062303",
+    "status": "已有码参数；QMOA需另核对"
+  },
+  {
+    "id": "L-007",
+    "source": "Feng 等 (2023)",
+    "statement": "有关异质均匀态的二次相位矩阵构造；m|q 且 gcd(q,24)=1 的五体分支按稿件比较。",
+    "url": "https://doi.org/10.1109/TIT.2023.3282221",
+    "status": "部分已覆盖分支"
+  },
+  {
+    "id": "L-008",
+    "source": "Rains (1999)",
+    "statement": "奇数长度距离二量子码维数上界；五体纯码上界 6，结合构造可得 (m,2,2,2,2,2) 的 m≤6。",
+    "url": "https://arxiv.org/abs/quant-ph/9704043",
+    "status": "码界及推论"
+  },
+  {
+    "id": "L-009",
+    "source": "Pang, Zhang & Zhang (2020), Example 1",
+    "statement": "QMOA(16,m+2;(4,4,2^[m]),2), 5≤m≤9；原文例1。",
+    "url": "https://doi.org/10.1587/transfun.2020EAL2007",
+    "status": "直接 QMOA（本轮核原文定义9、定理1、例1）"
+  },
+  {
+    "id": "L-010",
+    "source": "Shi, Shen, Chen & Zhang (2022), author preprint Thm 6(i)",
+    "statement": "(2,2,q^[N]), q≥2,N≥7,N≠4q+2,4q+3；二均匀纯态。",
+    "url": "https://arxiv.org/abs/2006.04086",
+    "status": "原文纯态 → 双重求和 QMOA"
+  },
+  {
+    "id": "L-011",
+    "source": "Feng, Jin, Xing & Yuan (2023), author preprint Thm 15",
+    "statement": "k≥2, (q^[2k],d1,...,dt), 2≤di|q, gcd(q,(2k+t−1)!)=1；k均匀纯态。",
+    "url": "https://arxiv.org/abs/2305.12769",
+    "status": "原文纯态 → QMOA"
+  },
+  {
+    "id": "L-012",
+    "source": "Feng 等 (2023), Example 3",
+    "statement": "q 为素数幂且 q≥2k−1，(q²,q^[2k])；位点数需满足构造。",
+    "url": "https://arxiv.org/abs/2305.12769",
+    "status": "原文纯态及稿内位点论证"
+  },
+  {
+    "id": "L-013",
+    "source": "Shi, Zhang, Zhao & Li (2026)",
+    "statement": "AME(7,q), q≥3；QMOA(R,7;q^[7],k), k≤3；合并两方得 (q²,q^[5]) 的强度二。",
+    "url": "https://arxiv.org/abs/2608.01011",
+    "status": "AME原文；QMOA与合并为直接推导"
+  },
+  {
+    "id": "L-014",
+    "source": "Pandya (2026)",
+    "statement": "AME(9,q), q≥3；同维九体 k≤4 QMOA；这里只登记外部已知存在性，不作本人结论。",
+    "url": "https://arxiv.org/abs/2611.17216",
+    "status": "AME 原文；QMOA 推导"
+  },
+  {
+    "id": "L-015",
+    "source": "Looi et al. (2008)",
+    "statement": "q 奇数或 n 偶数，n≥5；(m,q^[n])、2≤m≤q^(n−2)，按 V21 图码基与二方划分秩论证推出。",
+    "url": "https://doi.org/10.1103/PhysRevA.78.042303",
+    "status": "文献推导，非原文QMOA定理"
+  },
+  {
+    "id": "L-016",
+    "source": "Looi et al. (2008), Rigby et al. (2019)",
+    "statement": "n奇数≥5, q=2：2≤m≤B_n，B_5=6,B_7=22,B_9=100,B_11=408，n≥13 为 K_n=2^(n−2)−binom(n−1,(n−1)/2)/2。",
+    "url": "https://arxiv.org/abs/0712.1979",
+    "status": "图码加稿内二方划分验证推导；408原始数据未重核"
+  },
+  {
+    "id": "L-017",
+    "source": "Grassl & Rötteler (2015)",
+    "statement": "达到 Singleton 界的纯距离二码，纯化可推出 (q^(n−2),q^[n]) 的强度二；适用范围看原文，不把所有合数范围等同素数幂。",
+    "url": "https://arxiv.org/abs/1502.05267",
+    "status": "稿内归属，原文待进一步核对"
+  },
+  {
+    "id": "L-018",
+    "source": "Li & Xu (2010); Jin et al. (2010)",
+    "statement": "距离三量子 MDS 码的正交基经首方标记可推出相应 (m,q^[n]), 2≤m≤q^(n−4)；具体码存在范围须对照原文。",
+    "url": "https://doi.org/10.1103/PhysRevA.82.052316",
+    "status": "稿内归属，原文待进一步核对"
+  },
+  {
+    "id": "L-019",
+    "source": "Feng 等 (2023), Thm 7, Lemmas 9–10",
+    "statement": "逐素数层有理函数域位点法：2S_p≤L_p 且有足够次数位点及未占一次位点；Q=16 四个 m=8,32,64,128。",
+    "url": "https://arxiv.org/abs/2305.12769",
+    "status": "稿内代入推导；非原文逐项陈述"
+  },
+  {
+    "id": "L-020",
+    "source": "Chen et al. (2026), Cor.1(ii)",
+    "statement": "q=ab≥4、q≠6、2≤a≤b；(a,b,q,q,q) 强度二。对应原文 K=1、距离3 的 OA 构造。",
+    "url": "https://doi.org/10.3934/math.20261390",
+    "status": "原文明确码参数，QMOA 为推导；q=6不由该推论覆盖"
+  },
+  {
+    "id": "L-021",
+    "source": "Chen et al. (2026), Thm.4(ii), Cor.3",
+    "statement": "若 OA(q²,5,q,2) 存在，2≤a,b 且 ab|q，则 (a,b,q,q,q,q) 强度二；相应分支不进入 QMOA-024(i) 的 ab>q²。",
+    "url": "https://doi.org/10.3934/math.20261390",
+    "status": "原文明确一维码参数，经 OA 推导"
+  },
+  {
+    "id": "L-022",
+    "source": "Chen et al. (2026), Thm.4(ii), Cor.3",
+    "statement": "若 OA(q²,5,q,2) 存在，m,d≥2 且 md²|q，则 (m,d,d,q,q,q,q) 强度二。",
+    "url": "https://doi.org/10.3934/math.20261390",
+    "status": "原文一般多列展开，代入参数；归入文献推导"
+  },
+  {
+    "id": "L-023",
+    "source": "Chen et al. (2026), Thm.3 / Cor.1(iii)–(iv)",
+    "statement": "若 OA(q^k,2k,q,k) 存在，a|q、2≤a、a²≤q，则 (a,q/a,q^[2k−1]) 强度 k；k=3 时各素数幂因子≥4、k≥4 时各素数幂因子≥2k−1 是文中充分条件。",
+    "url": "https://doi.org/10.3934/math.20261390",
+    "status": "原文列展开阵列和一维码，经 IrMOA 对应推出；不宣称原文已陈述QMOA"
+  },
+  {
+    "id": "L-024",
+    "source": "Bajalan, Boyvalenkov, Özbudak (2026), Thm. 6.9",
+    "statement": "线性分块码 C 的分块距离不小于其对偶分块距离时，原像为强度 d_pi(C^perp)-1 的 IrMOA；由 IrMOA 叠加得到相同强度 QMOA。",
+    "url": "https://arxiv.org/abs/2603.18568",
+    "status": "预印本明确判据，QMOA 为文献推导；不是全 CRT 参数覆盖"
+  },
+  {
+    "id": "L-025",
+    "source": "Bajalan, Boyvalenkov, Özbudak (2026), Ex. 6.10",
+    "statement": "IrMOA(16,6,(4,4,4,4,2,2),2)，故强度2 QMOA(任意正行数,6,(2,2,4,4,4,4),2) 存在。",
+    "url": "https://arxiv.org/abs/2603.18568",
+    "status": "文献明确阵列；QMOA 为推导，覆盖 QMOA-024(i) 的该参数"
+  },
+  {
+    "id": "L-026",
+    "source": "Hontarenko & Życzkowski (2026), arXiv v2 Thm S5",
+    "statement": "奇素数幂 q，2≤N≤2q 的稳定子 AME 存在。取 N=2k+2 并合并两方，给出 (q²,q^[2k]) 的强度 k 普通 QMOA。适用于 k≤q−1。",
+    "url": "https://arxiv.org/html/2609.11796v2",
+    "status": "文献明确 AME；合并维数是推导，非明文 QMOA 全区间"
+  },
+  {
+    "id": "L-027",
+    "source": "Rains (1999), Lemma 5",
+    "statement": "纯距离二二元量子码从 (n,K) 扩张至 (n+2,4K)；不能仅凭这个结论断言每个基向量均二均匀。",
+    "url": "https://arxiv.org/abs/quant-ph/9704043",
+    "status": "既有构造工具，非新的普通维数组登记"
+  },
+  {
+    "id": "L-028",
+    "source": "Grassl–Rötteler (2015)",
+    "statement": "[[6,2,3]]_3 纯QMDS码的满投影三均匀，纯化首维9，推出 (9,3^[6]), k=3。",
+    "url": "https://arxiv.org/abs/1502.05267",
+    "status": "已有母码推导，不计原创"
+  },
+  {
+    "id": "L-029",
+    "source": "Glynn code; Grassl–Rötteler (2015); Grassl (2022)",
+    "statement": "AME(10,3), AME(10,4) 已知；一方坐标压缩再与另一方合并，得到九体 (m,3^[8]), m=6,9；(m,4^[8]), m=8,12,16，k=4。",
+    "url": "https://arxiv.org/abs/1502.05267",
+    "status": "5个已知母态推导，非原文QMOA逐项陈述"
+  },
+  {
+    "id": "L-030",
+    "source": "Bevins & Bidav (2026)",
+    "statement": "AME(12,5) 已给出 Hermitian 自对偶 [12,6,7]_25 码；压缩合并推出十一体 (m,5^[10]), m=10,15,20,25，k=5。",
+    "url": "https://arxiv.org/abs/2608.05781",
+    "status": "4个已知母态推导，非原文QMOA逐项陈述"
+  },
+  {
+    "id": "L-031",
+    "source": "Li & Wang (2019)",
+    "statement": "从最小支撑 k 均匀纯态构造均匀正交基；并不自动给出同一乘积基全支撑、相干行和或互相无偏两基。",
+    "url": "https://doi.org/10.1103/PhysRevA.99.042332",
+    "status": "已知均匀基方法，S7-03/04/05 的相关背景"
+  },
+  {
+    "id": "L-032",
+    "source": "Antipin (2023 preprint)",
+    "statement": "异质均匀子空间的编码等距映射组合；004的编码工具，不等于原五体维数组充分条件。",
+    "url": "https://arxiv.org/abs/2301.03120",
+    "status": "已知工具"
+  },
+  {
+    "id": "L-033",
+    "source": "Bryan et al. (2019)",
+    "statement": "三体局部最大纠缠的分类与构造；004只要求末两方最大混合，故单列相关原理。",
+    "url": "https://doi.org/10.22331/q-2019-01-06-115",
+    "status": "已知相关理论"
+  },
+  {
+    "id": "L-034",
+    "source": "Rather et al. (2022); AME review",
+    "statement": "AME(4,r) 对r≥3存在；r=6量子解结合其余r的两MOLS。与六比特AME合并得到(2,s,s,s,2s),s=2r≥6。",
+    "url": "https://arxiv.org/abs/2104.05122",
+    "status": "已知母态推导，非原文QMOA该族明文"
+  },
+  {
+    "id": "L-035",
+    "source": "Grassl–Rötteler (2015), VI.C",
+    "statement": "纯 [[6,2,3]]_4 母码已知，纯化推出 (16,4^6) 强度3；并非原文直接给出QMOA。",
+    "url": "https://arxiv.org/abs/1502.05267",
+    "status": "已核原文；母码直接推导，非独立存在性贡献"
+  }
+]
