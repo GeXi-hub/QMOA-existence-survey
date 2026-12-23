@@ -1,5 +1,7 @@
 # Quantum Mixed Orthogonal Arrays (QMOA): Existence Survey
 
+**[Browse the interactive website](https://gexi-hub.github.io/QMOA-existence-survey/)**
+
 **A living reference catalogue of published results, literature-derived families, and publicly archived research.**  
 Curated by **gexi** · Initial public snapshot 1.0.0 · 23 December 2026
 
@@ -14,6 +16,12 @@ This survey is intended as a community reference rather than an originality regi
 | Separate strengthened construction records | 5 |
 
 These counts are not independent theorems, new results, or unique parameter tuples. Some literature rows are background or require further checking rather than affirmative existence results. The survey is a starting snapshot of the presently collected sources, not an exhaustive global classification.
+
+## Maintenance and contributions
+
+[Editorial method](METHOD.md) · [Dated review log and contributor credit](REVIEW_LOG.md) · [Contribution guide](CONTRIBUTING.md) · [Submit a reference or correction](https://github.com/GeXi-hub/QMOA-existence-survey/issues/new)
+
+The survey follows an evidence-led, incremental maintenance process inspired by [Open Quantum Problems](https://openquantumproblems.com/about): source and hypothesis checks, explicit attribution, a dated review log, and review of public contributions before changes. The website reads the living JSON catalogue. Routine updates do not replace frozen research archives.
 
 ## How to read the catalogue
 
