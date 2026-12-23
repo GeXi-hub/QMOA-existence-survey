@@ -1,0 +1,544 @@
+{
+  "as_of": "2026-12-23",
+  "scope": "Curated prior review and selected point-index comparison; not an exhaustive priority determination.",
+  "records": [
+    {
+      "id": "QMOA-001",
+      "title": "Five parties with one variable local dimension",
+      "known_scope": "Shi small tuples; Chen m=q², 2q, and divisor subfamily (q≥4, q≠6,10); known five/six-qubit parents at q=2. Pang Table 5 gives (12,6,6,6,6).",
+      "remaining_scope": "Full interval and equimodular constructions need separate attribution; especially nondivisor m for q≡2 mod 4. See QMOA-027 for internal ordinary overlap.",
+      "source_ids": [
+        "L-002",
+        "L-004",
+        "L-223",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-001.md"
+    },
+    {
+      "id": "QMOA-002",
+      "title": "Five local dimensions that are powers of a common integer",
+      "known_scope": "For q≥3 use known four-, five- and six-party AME parents, splitting/merging and the exponent decomposition in the research proof. Feng graph criterion supplies further method-derived branches.",
+      "remaining_scope": "The exact exponent classification is not a direct source statement; prioritize small-prime cases dependent on the ten-qubit graph certificate.",
+      "source_ids": [
+        "L-002",
+        "L-026",
+        "L-746",
+        "L-747"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-002.md"
+    },
+    {
+      "id": "QMOA-003",
+      "title": "Five parties with three equal local dimensions",
+      "known_scope": "q=b is internal QMOA-001; q=ab≠6 follows from Chen, with q=6 from a four-party parent split. Pang Table 2 includes (3,4,12,12,12) and (2,5,10,10,10).",
+      "remaining_scope": "Other ratio and divisibility ranges after internal deduplication need priority review.",
+      "source_ids": [
+        "L-020",
+        "L-133",
+        "L-134"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-003.md"
+    },
+    {
+      "id": "QMOA-004",
+      "title": "Five-party common-factor construction",
+      "known_scope": "Known isometric mapping and tripartite-state tools; internal overlap with 001, 003, 005 and 007.",
+      "remaining_scope": "The remaining common-factor range has no complete matched source statement in the scoped review.",
+      "source_ids": [
+        "L-032",
+        "L-033"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-004.md"
+    },
+    {
+      "id": "QMOA-005",
+      "title": "Five-party construction with first dimension two",
+      "known_scope": "n=2 is internal 003; even s is internal 004; composite s may follow by tensoring a smaller certified parameter.",
+      "remaining_scope": "Prioritize n≥3 and odd prime s; known tools are not claims of first existence.",
+      "source_ids": [
+        "L-033",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-005.md"
+    },
+    {
+      "id": "QMOA-006",
+      "title": "Two sufficient conditions involving common factors",
+      "known_scope": "Existing divisor and prime-layer graph conditions cover some subfamilies; internal 003 overlaps the quotient-zero branch.",
+      "remaining_scope": "K(g) ranges and nondivisor cases require exact hypothesis comparisons.",
+      "source_ids": [
+        "L-020",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-006.md"
+    },
+    {
+      "id": "QMOA-007",
+      "title": "Five-party construction with a larger common factor",
+      "known_scope": "v=1,2 and a=2 branches overlap internal 001, 003, 005; a|g may overlap 004.",
+      "remaining_scope": "Focus on a≥3, v≥3 and a∤g after exclusions; do not count the entire family as independent.",
+      "source_ids": [
+        "L-032",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-007.md"
+    },
+    {
+      "id": "QMOA-008",
+      "title": "Five-party local-dimension product construction",
+      "known_scope": "z=1 belongs to 001; Q=2,z=2,m=4 cases belong to 002.",
+      "remaining_scope": "Other z≥2,Q≥3 cases under K(Q) remain scoped candidates; conditional graph criteria are not universal coverage.",
+      "source_ids": [
+        "L-746",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-008.md"
+    },
+    {
+      "id": "QMOA-009",
+      "title": "Product constructions from orthogonal arrays",
+      "known_scope": "Branch (ii) derives from internal 008; branch (i) uses an OA parent.",
+      "remaining_scope": "Only precisely admissible cases in (i) outside known parents and internal overlaps are candidate increments.",
+      "source_ids": [
+        "L-001",
+        "L-024"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-009.md"
+    },
+    {
+      "id": "QMOA-010",
+      "title": "Five-party construction with two dimension multipliers",
+      "known_scope": "Square-ratio branch overlaps 008; general k=2 ranges intersect 031/032.",
+      "remaining_scope": "Compare exact divisibility, parity and projection hypotheses before assigning priority to remaining dimensions.",
+      "source_ids": [
+        "L-746",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-010.md"
+    },
+    {
+      "id": "QMOA-011",
+      "title": "Five-party common-factor criterion",
+      "known_scope": "Pang IrMOA conversion and Feng place/matrix tests yield some cases when their hypotheses hold.",
+      "remaining_scope": "General projection-rank and cross-prime cases beyond these methods remain candidates.",
+      "source_ids": [
+        "L-001",
+        "L-024",
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-011.md"
+    },
+    {
+      "id": "QMOA-012",
+      "title": "Five-party corollary with common base dimension",
+      "known_scope": "Internal consequence of 001 and 011. Feng may derive individual balanced cases satisfying its source conditions.",
+      "remaining_scope": "Not an independent novelty count; external general theorem comparison remains open.",
+      "source_ids": [
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-012.md"
+    },
+    {
+      "id": "QMOA-013",
+      "title": "Five-party orthogonal-projection construction",
+      "known_scope": "Upper endpoint intersects internal 010, 014, 031 and 032.",
+      "remaining_scope": "Other valid batch sizes/projection choices require exact hypothesis-level comparison.",
+      "source_ids": [
+        "L-746",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-013.md"
+    },
+    {
+      "id": "QMOA-014",
+      "title": "Five-party orthogonal projection with divisibility conditions",
+      "known_scope": "Upper endpoint and selected batches overlap 013.",
+      "remaining_scope": "Keep projection constraints and actual additional dimensions separate; no blanket priority claim.",
+      "source_ids": [
+        "L-746",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-014.md"
+    },
+    {
+      "id": "QMOA-015",
+      "title": "Five-party parameters involving dimensions 12 or 18",
+      "known_scope": "41 and 89 cases at Q=12 and Q=18 are an internal summary. In archived method tests six satisfied independent prime-layer balance, none passed the compared rational AG or printed Feng 20 test.",
+      "remaining_scope": "Not 130 independent new results; updated sufficient probability tests and other constructions require review.",
+      "source_ids": [
+        "L-019",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-015.md"
+    },
+    {
+      "id": "QMOA-016",
+      "title": "Four special five-party dimension tuples",
+      "known_scope": "Four specific tuples: (2,3,4,4,4), (3,6,8,8,8), (2,3,3,3,6), (2,8,9,12,12). Last two overlap 020 and 019. No exact tuple match in the 692-point index.",
+      "remaining_scope": "All four fail the independent prime-layer balance screen; coupled methods remain possible.",
+      "source_ids": [
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-016.md"
+    },
+    {
+      "id": "QMOA-017",
+      "title": "Five parties with dimensions (3,3,4,4,4)",
+      "known_scope": "(3,3,4,4,4) not matched by the 692-point index. Same-scale IrMOA and independent prime-layer balance obstructions are recorded in the proof.",
+      "remaining_scope": "Priority candidate, not global first proof; the obstructions apply to those methods only.",
+      "source_ids": [
+        "L-001",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-017.md"
+    },
+    {
+      "id": "QMOA-018",
+      "title": "Two tensor-product families of five-party parameters",
+      "known_scope": "Internal tensor-product consequence of 001, 003, 016 and the stated parent conditions.",
+      "remaining_scope": "Not an independent existence theorem count.",
+      "source_ids": [
+        "L-024",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-018.md"
+    },
+    {
+      "id": "QMOA-019",
+      "title": "Five parties with dimensions (2,8s,9s,12s,12s)",
+      "known_scope": "s=1 overlaps 016; exact tuple (2,8,9,12,12) not matched in the point index.",
+      "remaining_scope": "For s≥2, deduct other internal family instances and compare external coupled constructions.",
+      "source_ids": [
+        "L-746",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-019.md"
+    },
+    {
+      "id": "QMOA-020",
+      "title": "Five parties with dimensions (2,s,s,s,2s) and (2,6s,6s,8s,9s)",
+      "known_scope": "First family: s=2 and even s≥6 follow from known AME parents; s=4 internal 002; s=3 and odd multiples ≥9 internal 016 tensor product.",
+      "remaining_scope": "Second family (2,6s,6s,8s,9s), s≥2, violates independent prime-layer balance and same-scale IrMOA capacity; no full source match found.",
+      "source_ids": [
+        "L-034",
+        "L-746",
+        "L-001"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-020.md"
+    },
+    {
+      "id": "QMOA-021",
+      "title": "Five parties with dimensions (2,q−1,q,q,q)",
+      "known_scope": "q=4 is internal 016.",
+      "remaining_scope": "Other stated branches of (2,q−1,q,q,q) remain candidates; the IrMOA and independent prime-layer obstructions do not exclude other constructions.",
+      "source_ids": [
+        "L-001",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-021.md"
+    },
+    {
+      "id": "QMOA-022",
+      "title": "General strength-two classification with one variable initial dimension",
+      "known_scope": "Odd q or even n graph-code ranges derive from Looi et al.; for q=2b with odd b≥3 and odd n, known binary-code product and distance-three lower ranges overlap. Pang tables explicitly give numerous individual tuples.",
+      "remaining_scope": "Remaining non-endpoint extensions for odd n and q≡2 mod 4 need scoped comparison, not blanket first-existence.",
+      "source_ids": [
+        "L-015",
+        "L-016",
+        "L-017",
+        "L-018",
+        "L-225"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-022.md"
+    },
+    {
+      "id": "QMOA-023",
+      "title": "Strength-two construction with an odd number of qubit subsystems",
+      "known_scope": "Pure binary distance-two code ranges and Rains extension are known; Pang tables explicitly include individual smaller m values.",
+      "remaining_scope": "Prioritize proved increments beyond prior bounds; ordinary existence does not establish rowwise uniformity.",
+      "source_ids": [
+        "L-006",
+        "L-008",
+        "L-016",
+        "L-027",
+        "L-325"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-023.md"
+    },
+    {
+      "id": "QMOA-024",
+      "title": "Six-party results with dimensions (a,b,q,q,q,q)",
+      "known_scope": "ab≤q² from internal 001 splitting; Chen ab|q under OA condition; Bajalan example (2,2,4,4,4,4); AME merging and Pang table tuples.",
+      "remaining_scope": "Remaining super-square/rectangular and parity branches after known points and internal overlap.",
+      "source_ids": [
+        "L-021",
+        "L-025",
+        "L-013",
+        "L-226"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-024.md"
+    },
+    {
+      "id": "QMOA-025",
+      "title": "Seven-party strength-two classification with dimensions (m,d,d,q,q,q,q)",
+      "known_scope": "Known homogeneous and divisible cases; Chen md²|q under OA conditions; Pang points and stronger pure states; m≤q² can overlap 024.",
+      "remaining_scope": "Focus on q²<m≤d²q² with d<q and other unmatched cases; stronger properties S7-01/02 separate.",
+      "source_ids": [
+        "L-022",
+        "L-053",
+        "L-055",
+        "L-142",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-025.md"
+    },
+    {
+      "id": "QMOA-026",
+      "title": "General dimension construction using linear codes",
+      "known_scope": "Feng mixed-code and graph criteria; Bajalan block-distance/IrMOA criterion.",
+      "remaining_scope": "Arbitrary m with the exact CRT and layered-label conditions needs separate comparison; conditional criteria do not settle the whole family.",
+      "source_ids": [
+        "L-024",
+        "L-741",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-026.md"
+    },
+    {
+      "id": "QMOA-027",
+      "title": "Local dimensions for maximal strength in an odd number of parties",
+      "known_scope": "Known AME parents can merge two parties at m=q²; known QMDS and Feng families supply some other cases.",
+      "remaining_scope": "Arbitrary intermediate m with exact range is a method-derived or scoped extension, not an explicit full source theorem.",
+      "source_ids": [
+        "L-012",
+        "L-026",
+        "L-028",
+        "L-029",
+        "L-030",
+        "L-035",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-027.md"
+    },
+    {
+      "id": "QMOA-028",
+      "title": "Local dimensions with common prime-power factors",
+      "known_scope": "sᵢ=1 is internal 026; Feng supplies balanced prime-layer cases satisfying place or matrix hypotheses.",
+      "remaining_scope": "Overlapping layers and unequal factors in remaining ranges need independent comparison.",
+      "source_ids": [
+        "L-019",
+        "L-741",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-028.md"
+    },
+    {
+      "id": "QMOA-029",
+      "title": "Sufficient conditions for long arrays",
+      "known_scope": "Related internal 028 framework; known AG and matrix constructions apply when their conditions hold.",
+      "remaining_scope": "Compare actual label bounds and low-m ranges against prior source theorems.",
+      "source_ids": [
+        "L-019",
+        "L-741",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-029.md"
+    },
+    {
+      "id": "QMOA-030",
+      "title": "General heterogeneous strength-two construction",
+      "known_scope": "Where h|q and q/h≠2, existing four-party parents yield a tensor construction. Antipin supplies an isometric mapping framework.",
+      "remaining_scope": "Do not infer full tuple coverage from a construction tool alone.",
+      "source_ids": [
+        "L-032",
+        "L-034"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-030.md"
+    },
+    {
+      "id": "QMOA-031",
+      "title": "Exact existence criterion for odd-party arrays with multiple auxiliary dimensions",
+      "known_scope": "Internal intersection with 010, 013, 032; independent prime-layer comparison requires M|m and no outside prime divisor. In Q=5904 example only 45 m pass layer balance.",
+      "remaining_scope": "Nondivisor first dimensions and outside-prime cases are priority candidates; absence of a method witness is not absence of literature or a state.",
+      "source_ids": [
+        "L-019",
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-031.md"
+    },
+    {
+      "id": "QMOA-032",
+      "title": "Reduced sufficient threshold for the general construction",
+      "known_scope": "Internal intersection with 031. Five archived examples tested against AG and original Feng criteria, with 7,9,9,7,20 method-positive m respectively.",
+      "remaining_scope": "Lower-threshold nondivisor intervals remain priority candidates; recheck any repaired probabilistic bound and other methods.",
+      "source_ids": [
+        "L-019",
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-032.md"
+    },
+    {
+      "id": "QMOA-033",
+      "title": "Prime-power auxiliary-dimension corollary",
+      "known_scope": "Internal prime-power specialization of 032.",
+      "remaining_scope": "Not an independent novelty count.",
+      "source_ids": [
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-033.md"
+    },
+    {
+      "id": "QMOA-034",
+      "title": "Exact seven-party strength-three classification",
+      "known_scope": "q=4: m=8,16,32,64,128 follow from the compared Feng graph method, not explicit same-parameter QMOA statements. No indexed point matches the live family.",
+      "remaining_scope": "q=4 all 121 m are now proved in the register; 28 additions are relative to our prior subset. All 28 fail the compared same-scale IrMOA condition. Further coupled constructions remain possible.",
+      "source_ids": [
+        "L-019",
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md"
+    },
+    {
+      "id": "QMOA-035",
+      "title": "Five-party construction with an auxiliary integer factor",
+      "known_scope": "Square branch internal 008; independent prime-layer constructions require a³h²|m and m|aQ² in the stated non-square branch.",
+      "remaining_scope": "Remaining eligible non-square cases violating a layer condition warrant comparison; the conditions describe a method only.",
+      "source_ids": [
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-035.md"
+    },
+    {
+      "id": "QMOA-036",
+      "title": "Seven-party strength three: six four-dimensional parties",
+      "known_scope": "m=4 known homogeneous AME; m=16 from Grassl–Rötteler pure [[6,2,3]]₄ code purification.",
+      "remaining_scope": "Remaining 13 first dimensions are independent nested-code construction candidates, not a new mother code.",
+      "source_ids": [
+        "L-013",
+        "L-035"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-036.md"
+    },
+    {
+      "id": "QMOA-037",
+      "title": "Seven-party strength three: six parties of dimension six or ten",
+      "known_scope": "q=6 m=3,6,9 known/derived; q=10 m≤25 derived from known lower-dimensional parents as described in archived proof.",
+      "remaining_scope": "q=6 remaining 21 and q=10 remaining 40 values require other coupled-method/code-table comparison.",
+      "source_ids": [
+        "L-013",
+        "L-028",
+        "L-035",
+        "L-746"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-037.md"
+    },
+    {
+      "id": "QMOA-038",
+      "title": "Conditional strength-three extension by a factor of six",
+      "known_scope": "Conditional internal extension of the specified common six-party three-uniform parents and their cross-trace property.",
+      "remaining_scope": "Not an independent standalone existence family without the parent hypothesis.",
+      "source_ids": [
+        "L-031",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-038.md"
+    },
+    {
+      "id": "QMOA-039",
+      "title": "Strength-three extension to composite dimensions with factor four",
+      "known_scope": "Internal tensor-product consequence using admissible factors and QMOA-036/027.",
+      "remaining_scope": "Not an independent originality count.",
+      "source_ids": [
+        "L-026",
+        "L-035"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-039.md"
+    },
+    {
+      "id": "QMOA-040",
+      "title": "Seven-party strength-three ternary-factor extension",
+      "known_scope": "No exact point match in the 692-point index. Same Feng graph/place methodology is relevant only where its conditions hold.",
+      "remaining_scope": "Compare the new ternary-factor sufficient range and finite tail; unresolved admissible values are not nonexistence.",
+      "source_ids": [
+        "L-019",
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md"
+    },
+    {
+      "id": "QMOA-041",
+      "title": "Seven-party strength-three constructions at q = 6",
+      "known_scope": "No exact point match in the 692-point index; the companion verifier contains compared graph-method witnesses for q=6.",
+      "remaining_scope": "26 explicit sufficient first dimensions; do not count all as first proofs or settle other m.",
+      "source_ids": [
+        "L-019",
+        "L-746",
+        "L-748"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md"
+    },
+    {
+      "id": "S7-01",
+      "title": "Full-support equimodular orthonormal basis; rowwise and coherent-row-sum uniformity under the specified odd-q hypotheses.",
+      "known_scope": "Ordinary dimensions already covered by 025; related literature on uniform bases and isometric encoding.",
+      "remaining_scope": "Prioritize full support, rowwise and coherent-sum uniformity under odd-q and nondivisor assumptions, not ordinary parameters.",
+      "source_ids": [
+        "L-031",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/seven-strengthened.md"
+    },
+    {
+      "id": "S7-02",
+      "title": "Genuinely multipartite-entangled complete basis; stronger equimodular properties under the stated divisibility assumptions.",
+      "known_scope": "Ordinary dimensions belong to 025; genuine multipartite entanglement and full basis properties are additional.",
+      "remaining_scope": "Require a source with matching complete basis and support/row conditions, not just a pure state.",
+      "source_ids": [
+        "L-031",
+        "L-032"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/seven-strengthened.md"
+    },
+    {
+      "id": "S7-03",
+      "title": "Equimodular k-uniform basis lifting and uniform normalized row sum.",
+      "known_scope": "General product-character/CAZAC lifting under an equimodular-state hypothesis.",
+      "remaining_scope": "Known uniform-basis tools do not automatically prove the joint normalized coherent-sum property. No independent ordinary parameters.",
+      "source_ids": [
+        "L-031"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/seven-strengthened.md"
+    },
+    {
+      "id": "S7-04",
+      "title": "Two mutually unbiased k-uniform bases under a common equimodular-state hypothesis.",
+      "known_scope": "Conditional basis-lifting corollary; related uniform-basis methodology.",
+      "remaining_scope": "Matching mutually unbiased bases, product basis and coherent-sum properties must all be checked.",
+      "source_ids": [
+        "L-031"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/seven-strengthened.md"
+    },
+    {
+      "id": "S7-05",
+      "title": "Orthogonal row counts; stronger rowwise uniformity when R divides total dimension D under the stated state hypotheses.",
+      "known_scope": "Conditional orthogonal rows and uniform sum; ordinary existence already equivalent to k-uniform pure states.",
+      "remaining_scope": "Rowwise, single/double-sum and orthogonality restrictions are distinct; do not infer these from ordinary parameters.",
+      "source_ids": [
+        "L-001",
+        "L-031"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/seven-strengthened.md"
+    }
+  ]
+}

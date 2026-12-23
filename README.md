@@ -2,6 +2,8 @@
 
 **[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
 
+**[Research coverage: 46 individually linked notes](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html)** · [Dated machine screen](coverage-screen.json) · [Automatic comparison reports](https://github.com/GeXi-hub/QMOA-existence-survey/actions)
+
 
 **[Browse the interactive website](https://gexi-hub.github.io/QMOA-existence-survey/)**
 
@@ -359,6 +361,8 @@ The following five records concern additional constraints on bases, support, row
 
 ## References, coverage and citation
 
+- [Theorem-by-theorem coverage review](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html) links all 41 ordinary and five strengthened records to relevant literature and remaining priority questions. [Automated overlap checks](https://github.com/GeXi-hub/QMOA-existence-survey/actions) screen indexed parameters when the catalogue changes; a nonmatch is not a priority finding.
+
 - [Original literature-source notes](literature-source-notes.json) retain the source review's precise classifications and qualifications.
 - [Research archive references](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/references.md), [theorem-level audit](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/theorem-audit.csv), and [source ZIP](https://github.com/GeXi-hub/QMOA-existence/releases/tag/v1.1.0).
 - Cite individual published papers for their results; cite gexi's [version-specific research DOI](https://doi.org/10.5281/zenodo.25553970) for the archived research results. Cite the dated living proof link for later increments (not the earlier DOI). Cite this repository for the survey compilation, not as authorship of third-party results.
@@ -367,3 +371,8 @@ The following five records concern additional constraints on bases, support, row
 Third-party papers, code, and certificates retain their respective rights; the catalogue links to them instead of redistributing their full text. No complete unpublished manuscripts are included.
 
 ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+
+## Automated coverage screening
+
+The dated initial report covers 692 exact literature points and 41 research records: 116 statement/point/strength match entries across 12 research records, not 116 independent covered theorems; 18 review leads and no detected conflicts. See [screen summary](screen-summary.md) and [machine-readable snapshot](coverage-screen.json).
+The two repositories run the same standard-library [scanner](scan_overlap.py) and [regression tests](test_scan_overlap.py) on pushes/pull requests to main, plus a daily survey scan and manual dispatch. Each reads the other public repository and writes only its GitHub Actions job summary. Changed or unrecognized research statements and unimplemented proof conditions are flagged for manual review. This is finite index membership, not a full literature search, proof audit, or automatic originality decision. No frozen version or DOI is changed.
