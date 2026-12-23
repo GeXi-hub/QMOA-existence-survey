@@ -27,3 +27,11 @@ Updated QMOA-034 from 93 to all 121 admissible values at q=4 and general exact c
 ## 23 December 2026 — second literature expansion
 
 Added 532 records, including 510 reported strength-two points, seven corrected source-method points, one source discrepancy, and 14 Feng records. [Review and audit](literature-expansion-round2.md). 800 total, 692 exact points; historical research and DOI unchanged.
+
+## 23 December 2026 — high-strength literature expansion
+
+Four literature/source-dependency records L-755–L-758; 2,245 incremental exact points. All 3,002 Example 6 supplement entries reconcile to 2,078 unique strength-four tuples; 145 incremental Example 5 strength-three points and 22 explicitly method-derived strength-five/six test instances. See [source audit](literature-expansion-round3.md) and [verification](verify_high_strength.py). The initial 692-point coverage snapshot remains linked by its previous commit; the updated finite screen is provided separately. No original research statement, frozen archive or DOI was modified.
+
+## 23 December 2026 — specialized research coverage audit
+
+[Manual review](manual-coverage.md) of QMOA-028, 031, 032 and 038: 36 of 45 prime-layer-balanced m in the representative Q=5904 case now have explicit Feng-criterion witnesses; all 25 balanced m in Q=432 sample are method-derived, compared with 20 in the previous AG comparison. All 51 graph matrix certificates replayed across 3,150 cuts. This refines method coverage, not an explicit same-parameter priority classification. Theorems retain their stated hypotheses.

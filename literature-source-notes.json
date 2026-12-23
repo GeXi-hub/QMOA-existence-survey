@@ -5276,5 +5276,33 @@
     "statement": "(3599^[11],3481,3721) admits a strength-5 state.",
     "url": "https://arxiv.org/html/2305.12769v1#Thmexm7",
     "status": "Explicitly stated in source. Recomputed all k-party sets in the prime layers (p=59,61); corrected rank-failure union bound (59/58)·4000912047/42180533641+(61/60)·4571460927/51520374361<1. Thus existence follows via Thm 19 with the corrected bound, not from the oversimplified printed probability equality. Ordinary double-sum QMOA inferred."
+  },
+  {
+    "id": "L-755",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Thm 3.8",
+    "statement": "Let d be a product of distinct prime powers each ≥2k−1 and choose factorizations d=∏_j d_ij (all nontrivial factors ≥2). From an index-one OA(d^k,2k,d,k), split any 1 to 2k parties using those factorizations. Every such heterogeneous dimension tuple admits a k-uniform pure state, hence an ordinary QMOA.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "The underlying 2k-party OA is a product of extended Reed–Solomon evaluation arrays. Replacing each original coordinate by a bijective product encoding preserves irredundancy and uniformity. General source statement, not a new gexi result. Illustrative strength-five and strength-six instances below are generated from this family, not individual source statements."
+  },
+  {
+    "id": "L-756",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Example 5",
+    "statement": "For N=8 and N≥12, nonnegative a,b,c with 1≤a+b+c≤N, dimensions (12^[N−a−b−c],6^[a],4^[b],3^[b+c],2^[a+2c]) admit a three-uniform state. At N=8 there are 164 distinct tuples.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "The paper uses the IrOA parent from Pang et al. (2019), Table 1/Thm 2.8, and the factor replacement theorem. Exact N=8 tuple enumeration: 19 already present at strength 3 in the existing index; 145 added, including directly tabulated cases up to a+b+c=4 and other source-family instances. No independent replay of the full twelve-level IrOA construction claimed."
+  },
+  {
+    "id": "L-757",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Example 6 and supplementary information",
+    "statement": "Begin with eight 56-level parties, split between 1 and 8 parties into any of (7,8), (7,4,2), (7,2,2,2), (14,4), (14,2,2), (28,2). Exactly 3,002 split-count vectors give 2,078 distinct sorted dimension tuples. The supplement reports each split-count entry.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Supplement pages 36–59 of the arXiv v1 PDF transcribed with baseline/exponent separation: 3,002 entries, 2,078 unique, all matched the independent exhaustive split enumeration and dimension/product checks. Parent field evaluations independently checked for all 70 four-column subsets at q=7 and q=8. Ordinary QMOA only; not 2,078 independent new research theorems."
+  },
+  {
+    "id": "L-758",
+    "source": "Pang, Zhang, Lin & Zhang (2019), Table 1 / Thm 2.8",
+    "statement": "For non-prime-power d≥6, homogeneous three-uniform states on N=8 and N≥12 parties follow from irredundant orthogonal arrays. This supplies the 12-level parent in Example 5 of the 2021 paper.",
+    "url": "https://doi.org/10.1038/s41534-019-0165-8",
+    "status": "Source parent existence; does not assert nonexistence outside the listed range. See its Table 1 and Table 3. The parent is not a heterogeneous QMOA result itself, but is retained as a construction dependency."
   }
 ]

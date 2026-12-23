@@ -50,7 +50,14 @@ for r,c in zip(points,tab):
     ds=r['dimensions'];k=r['strength']
     assert ds==sorted(ds) and all(isinstance(x,int) and x>=2 for x in ds)
     expected=dict(id=r['id'],dimensions=','.join(map(str,ds)),strength=str(k),status=r['status'],evidence=r['evidence'],shadow_index=str(r.get('shadow_index','')),shadow_value=r.get('shadow_value',''),pang_tables=','.join(map(str,r.get('pang_tables',[]))),oa_runs=','.join(map(str,r.get('oa_runs',[]))),union_bound=r.get('union_bound',''))
+    for key in ['family_id','source_pages','split_counts','source_run','source_occurrences','split_count','parent_factors']:
+        value=r.get(key,'');expected[key]=','.join(map(str,value)) if isinstance(value,list) else str(value)
     assert c==expected
+    if 'family_id' in r:
+        row=cat[r['family_id']]
+        assert row['origin']=='Literature' and row['parties']=='General' and row['strength'] in ('General k',str(k))
+        assert r['status']=='existence' and prod(ds[-k:])<=prod(ds[:-k])
+        continue
     row=cat[r['id']];assert row['parties']==str(len(ds)) and row['strength']==str(k) and row['origin']=='Literature'
     if r['status']=='existence':
         assert prod(ds[-k:])<=prod(ds[:-k])
@@ -96,3 +103,9 @@ for k,ts in keys.items():
     r=bykey[k];assert r['pang_tables']==sorted(ts) and r['oa_runs']==[runs[t] for t in sorted(ts)]
 print(f'PASS: {len(points)} unique exact parameter entries; Pang table 2: 144; tables 3–5: 543 consistent raw entries, 519 distinct, 9 already indexed; 7 separately derived corrected tuples.')
 print('PASS: 26 negative shadow witnesses; 5 exact corrected rank-failure union bounds < 1. No claim of replaying all positive source constructions.')
+
+import runpy
+runpy.run_path(str(ROOT/'verify_high_strength.py'),run_name='__main__')
+import sys
+sys.path.insert(0,str(ROOT))
+runpy.run_path(str(ROOT/'verify_manual_coverage.py'),run_name='__main__')

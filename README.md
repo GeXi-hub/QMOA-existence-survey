@@ -16,7 +16,7 @@ This survey is intended as a community reference rather than an originality regi
 
 | Catalogue component | Records |
 |---|---:|
-| Literature results, derivation rules, bounds and related tools | 754 |
+| Literature results, derivation rules, bounds and related tools | 758 |
 | Public gexi ordinary existence register (living; 39 archived) | 41 |
 | Separate strengthened construction records | 5 |
 
@@ -56,6 +56,20 @@ Added 187 literature records: 17 construction/criterion records, 144 explicitly 
 - Feng's general results and any stated source limitations are recorded separately in the full catalogue and audit note (14 records).
 
 The full machine-readable catalogue contains all individual point records. To avoid an unnecessarily long README, the new individual point rows are searchable in the website and CSV/JSON rather than repeated below.
+
+## Third literature expansion — 23 December 2026
+
+**804 catalogue records** (758 literature, 41 ordinary research, five strengthened). **2,937 exact dimension/strength points**, of which 2,911 are existence evidence or source-family instantiations and 26 are nonexistence evidence. Four new literature/dependency records are distinct from their individual family points.
+
+- Pang et al. Example 5: 164 strength-three tuples at N=8; 19 already indexed, 145 newly indexed.
+- Example 6: all 3,002 supplementary array entries checked against their split formulas, yielding 2,078 distinct strength-four dimension tuples.
+- Theorem 3.8: general replacement family, with 22 illustrative exact strength-five and strength-six tuples derived from extended RS parent arrays.
+- The public 2019 IrOA parent source is linked as a dependency.
+- [Full source audit](literature-expansion-round3.md) · [Point evidence CSV](literature-points.csv) · [Exact verification](verify_high_strength.py) · [Stable parameter lookup](https://gexi-hub.github.io/QMOA-existence-survey/#parameter-evidence).
+
+These entries represent historical published constructions and source-derived parameter instances, not original theorem counts.
+
+[Specialized manual review of four complex research records](manual-coverage.md): includes exact source-method comparison cases, 51 stored graph matrices and independent replay of 3,150 cut ranks. Theorems and proof materials are unchanged; only the literature coverage annotations have been refined.
 
 ## 1. Literature catalogue
 
@@ -374,5 +388,5 @@ ChatGPT assisted with organizing research records, drafting and checking mathema
 
 ## Automated coverage screening
 
-The dated initial report covers 692 exact literature points and 41 research records: 116 statement/point/strength match entries across 12 research records, not 116 independent covered theorems; 18 review leads and no detected conflicts. See [screen summary](screen-summary.md) and [machine-readable snapshot](coverage-screen.json).
+The [initial coverage snapshot](https://github.com/GeXi-hub/QMOA-existence-survey/blob/7ebf0604b9a96de1b1f884f58c260e7c18f0f106/coverage-screen.json) screened 692 points and yielded 116 matches. The third-round report screens 2,937 points and yields 164 statement/point/strength match entries across 12 research records (48 additional method-derived overlaps in QMOA-026, not independent covered theorems), 18 review leads and zero detected conflicts. See [screen summary](screen-summary.md) and [machine-readable snapshot](coverage-screen.json).
 The two repositories run the same standard-library [scanner](scan_overlap.py) and [regression tests](test_scan_overlap.py) on pushes/pull requests to main, plus a daily survey scan and manual dispatch. Each reads the other public repository and writes only its GitHub Actions job summary. Changed or unrecognized research statements and unimplemented proof conditions are flagged for manual review. This is finite index membership, not a full literature search, proof audit, or automatic originality decision. No frozen version or DOI is changed.

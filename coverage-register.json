@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-23",
-  "scope": "Curated prior review and selected point-index comparison; not an exhaustive priority determination.",
+  "scope": "Curated prior review, third-round point-index comparison, and specialized manual review. Not exhaustive worldwide coverage.",
   "records": [
     {
       "id": "QMOA-001",
@@ -177,7 +177,7 @@
     {
       "id": "QMOA-016",
       "title": "Four special five-party dimension tuples",
-      "known_scope": "Four specific tuples: (2,3,4,4,4), (3,6,8,8,8), (2,3,3,3,6), (2,8,9,12,12). Last two overlap 020 and 019. No exact tuple match in the 692-point index.",
+      "known_scope": "Four specific tuples: (2,3,4,4,4), (3,6,8,8,8), (2,3,3,3,6), (2,8,9,12,12). Last two overlap 020 and 019. No exact tuple match in the 2,937-point index.",
       "remaining_scope": "All four fail the independent prime-layer balance screen; coupled methods remain possible.",
       "source_ids": [
         "L-746",
@@ -188,7 +188,7 @@
     {
       "id": "QMOA-017",
       "title": "Five parties with dimensions (3,3,4,4,4)",
-      "known_scope": "(3,3,4,4,4) not matched by the 692-point index. Same-scale IrMOA and independent prime-layer balance obstructions are recorded in the proof.",
+      "known_scope": "(3,3,4,4,4) not matched by the 2,937-point index. Same-scale IrMOA and independent prime-layer balance obstructions are recorded in the proof.",
       "remaining_scope": "Priority candidate, not global first proof; the obstructions apply to those methods only.",
       "source_ids": [
         "L-001",
@@ -299,12 +299,13 @@
     {
       "id": "QMOA-026",
       "title": "General dimension construction using linear codes",
-      "known_scope": "Feng mixed-code and graph criteria; Bajalan block-distance/IrMOA criterion.",
+      "known_scope": "Feng mixed-code and graph criteria; Bajalan block-distance/IrMOA criterion. The third-round scan confirms 48 additional point/strength overlaps from twelve strength-six Thm 3.8 source-method instances at lower strengths 2–5; these are not directly printed QMOA tuples.",
       "remaining_scope": "Arbitrary m with the exact CRT and layered-label conditions needs separate comparison; conditional criteria do not settle the whole family.",
       "source_ids": [
         "L-024",
         "L-741",
-        "L-746"
+        "L-746",
+        "L-755"
       ],
       "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-026.md"
     },
@@ -327,10 +328,13 @@
     {
       "id": "QMOA-028",
       "title": "Local dimensions with common prime-power factors",
-      "known_scope": "sᵢ=1 is internal 026; Feng supplies balanced prime-layer cases satisfying place or matrix hypotheses.",
-      "remaining_scope": "Overlapping layers and unequal factors in remaining ranges need independent comparison.",
+      "known_scope": "Internal single-layer s_i=1 specialization; Feng Example 3 endpoint and Theorem 15 divisibility subfamily; explicit nontrivial auxiliary overlap (7,49,49,49,343), strength 2, via AG.",
+      "remaining_scope": "General overlapping active sets with actual label maps and disjoint translations; no complete match in examined sources. Example (3,25,25,25,50) passes the archived witness hypotheses but fails independent prime-layer rank and same-level IrMOA necessary tests; no global novelty inference.",
       "source_ids": [
+        "L-011",
+        "L-012",
         "L-019",
+        "L-051",
         "L-741",
         "L-746"
       ],
@@ -362,11 +366,14 @@
     {
       "id": "QMOA-031",
       "title": "Exact existence criterion for odd-party arrays with multiple auxiliary dimensions",
-      "known_scope": "Internal intersection with 010, 013, 032; independent prime-layer comparison requires M|m and no outside prime divisor. In Q=5904 example only 45 m pass layer balance.",
-      "remaining_scope": "Nondivisor first dimensions and outside-prime cases are priority candidates; absence of a method witness is not absence of literature or a state.",
+      "known_scope": "Standard Schmidt bounds; the 36 explicitly witnessed m in Q=5904,s=(2,2,3) follow from the published Feng rank criterion. Exact matrix data and per-cut verification accompany audit.",
+      "remaining_scope": "9 balanced m remain unverified by bounded search; 11,619,016 integers outside the independent prime-layer applicability set; other sources/methods not exhausted. Same-level IrMOA arithmetic may pass 11,208 integers, not evidence of arrays.",
       "source_ids": [
         "L-019",
+        "L-051",
+        "L-741",
         "L-746",
+        "L-747",
         "L-748"
       ],
       "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-031.md"
@@ -374,11 +381,14 @@
     {
       "id": "QMOA-032",
       "title": "Reduced sufficient threshold for the general construction",
-      "known_scope": "Internal intersection with 031. Five archived examples tested against AG and original Feng criteria, with 7,9,9,7,20 method-positive m respectively.",
-      "remaining_scope": "Lower-threshold nondivisor intervals remain priority candidates; recheck any repaired probabilistic bound and other methods.",
+      "known_scope": "All layer-balanced m in the five archived slices are obtained by rational AG and/or explicit rank witnesses. For Q432, all 25 (previously 20 AG). Four other slices retain 7/9/9/7 AG hits.",
+      "remaining_scope": "Full consecutive intervals at reduced thresholds, especially those outside QMOA-031 or failing independent prime layers/same-level IrMOA tests; no global novelty inference.",
       "source_ids": [
         "L-019",
+        "L-051",
+        "L-741",
         "L-746",
+        "L-747",
         "L-748"
       ],
       "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-032.md"
@@ -444,11 +454,12 @@
     {
       "id": "QMOA-038",
       "title": "Conditional strength-three extension by a factor of six",
-      "known_scope": "Conditional internal extension of the specified common six-party three-uniform parents and their cross-trace property.",
-      "remaining_scope": "Not an independent standalone existence family without the parent hypothesis.",
+      "known_scope": "Internal tensor corollary; ordinary QMOA-027 subsumes q=6s for 12|s. Homogeneous m=6s covered by AME(7,q) source L-013.",
+      "remaining_scope": "Conditional family requires s² common equimodular six-party three-uniform states with two-party cross-trace identity. For s=4,m=365,q=24 supported by archived mother witness, Feng independent prime layers and same-level IrMOA fail; other quantum routes not excluded. Multiples-of-three branch is not a continuous interval.",
       "source_ids": [
-        "L-031",
-        "L-032"
+        "L-013",
+        "L-051",
+        "L-746"
       ],
       "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-038.md"
     },
@@ -466,7 +477,7 @@
     {
       "id": "QMOA-040",
       "title": "Seven-party strength-three ternary-factor extension",
-      "known_scope": "No exact point match in the 692-point index. Same Feng graph/place methodology is relevant only where its conditions hold.",
+      "known_scope": "No exact point match in the 2,937-point index. Same Feng graph/place methodology is relevant only where its conditions hold.",
       "remaining_scope": "Compare the new ternary-factor sufficient range and finite tail; unresolved admissible values are not nonexistence.",
       "source_ids": [
         "L-019",
@@ -478,7 +489,7 @@
     {
       "id": "QMOA-041",
       "title": "Seven-party strength-three constructions at q = 6",
-      "known_scope": "No exact point match in the 692-point index; the companion verifier contains compared graph-method witnesses for q=6.",
+      "known_scope": "No exact point match in the 2,937-point index; the companion verifier contains compared graph-method witnesses for q=6.",
       "remaining_scope": "26 explicit sufficient first dimensions; do not count all as first proofs or settle other m.",
       "source_ids": [
         "L-019",

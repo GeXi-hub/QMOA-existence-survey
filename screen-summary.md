@@ -2,9 +2,9 @@
 
 Finite literature index versus explicitly implemented statement predicates; no proof, full literature or priority audit.
 
-Literature points: 692 · Research records: 41
+Literature points: 2937 · Research records: 41
 
-Literature input SHA-256: `2d07c3b6cb8661bbc60aef9152b03d54d625c5176fa33e4b848d4e4e8ab03068`
+Literature input SHA-256: `90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10`
 Research input SHA-256: `274fcb3396f40cbd4943f50b6d19114364e751233fdb6bc57aeb26033d1a86f3`
 
 | Research ID | Matching points/strengths | Potential conflicts | Other-strength candidates | Status |
@@ -34,7 +34,7 @@ Research input SHA-256: `274fcb3396f40cbd4943f50b6d19114364e751233fdb6bc57aeb260
 | QMOA-023 | 26 | 0 | 0 | point_matches_found |
 | QMOA-024 | 8 | 0 | 0 | point_matches_found |
 | QMOA-025 | 3 | 0 | 0 | point_matches_found |
-| QMOA-026 | 5 | 0 | 0 | point_matches_found |
+| QMOA-026 | 53 | 0 | 0 | point_matches_found |
 | QMOA-027 | 0 | 0 | 1 | no_match_in_screened_points |
 | QMOA-028 | 0 | 0 | 0 | review_required |
 | QMOA-029 | 0 | 0 | 0 | no_match_in_screened_points |
@@ -255,11 +255,59 @@ A confirmed match means exact dimension-multiset membership under the coded suff
 </details>
 
 <details>
-<summary>QMOA-026 (5)</summary>
+<summary>QMOA-026 (53)</summary>
 
 | Literature ID | Dimensions | Strength (source → research) | Evidence | Label |
 |---|---|---|---|---|
 | L-144 | 3,3,3,3,9,9,9 | 2 → 2 | source-reported construction | confirmed_point_overlap_same_strength |
+| P-T38-K6-12 | 11,11,11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,13,13 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-12 | 11,11,11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,13,13 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-12 | 11,11,11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,13,13 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-12 | 11,11,11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,13,13 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-11 | 11,11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,13,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-11 | 11,11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,13,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-11 | 11,11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,13,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-11 | 11,11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,13,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-10 | 11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-10 | 11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-10 | 11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-10 | 11,11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,13,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-09 | 11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-09 | 11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-09 | 11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-09 | 11,11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,13,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-08 | 11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,143,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-08 | 11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,143,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-08 | 11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,143,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-08 | 11,11,11,11,11,11,11,11,13,13,13,13,13,13,13,13,143,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-07 | 11,11,11,11,11,11,11,13,13,13,13,13,13,13,143,143,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-07 | 11,11,11,11,11,11,11,13,13,13,13,13,13,13,143,143,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-07 | 11,11,11,11,11,11,11,13,13,13,13,13,13,13,143,143,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-07 | 11,11,11,11,11,11,11,13,13,13,13,13,13,13,143,143,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-06 | 11,11,11,11,11,11,13,13,13,13,13,13,143,143,143,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-06 | 11,11,11,11,11,11,13,13,13,13,13,13,143,143,143,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-06 | 11,11,11,11,11,11,13,13,13,13,13,13,143,143,143,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-06 | 11,11,11,11,11,11,13,13,13,13,13,13,143,143,143,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-05 | 11,11,11,11,11,13,13,13,13,13,143,143,143,143,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-05 | 11,11,11,11,11,13,13,13,13,13,143,143,143,143,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-05 | 11,11,11,11,11,13,13,13,13,13,143,143,143,143,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-05 | 11,11,11,11,11,13,13,13,13,13,143,143,143,143,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-04 | 11,11,11,11,13,13,13,13,143,143,143,143,143,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-04 | 11,11,11,11,13,13,13,13,143,143,143,143,143,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-04 | 11,11,11,11,13,13,13,13,143,143,143,143,143,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-04 | 11,11,11,11,13,13,13,13,143,143,143,143,143,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-03 | 11,11,11,13,13,13,143,143,143,143,143,143,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-03 | 11,11,11,13,13,13,143,143,143,143,143,143,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-03 | 11,11,11,13,13,13,143,143,143,143,143,143,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-03 | 11,11,11,13,13,13,143,143,143,143,143,143,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-02 | 11,11,13,13,143,143,143,143,143,143,143,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-02 | 11,11,13,13,143,143,143,143,143,143,143,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-02 | 11,11,13,13,143,143,143,143,143,143,143,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-02 | 11,11,13,13,143,143,143,143,143,143,143,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-01 | 11,13,143,143,143,143,143,143,143,143,143,143,143 | 6 → 2 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-01 | 11,13,143,143,143,143,143,143,143,143,143,143,143 | 6 → 3 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-01 | 11,13,143,143,143,143,143,143,143,143,143,143,143 | 6 → 4 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
+| P-T38-K6-01 | 11,13,143,143,143,143,143,143,143,143,143,143,143 | 6 → 5 | source-method instantiation; Thm 3.8, evaluated parent | confirmed_point_overlap_stronger_strength |
 | L-754 | 3481,3599,3599,3599,3599,3599,3599,3599,3599,3599,3599,3599,3721 | 5 → 2 | corrected exact rank-failure union bound | confirmed_point_overlap_stronger_strength |
 | L-754 | 3481,3599,3599,3599,3599,3599,3599,3599,3599,3599,3599,3599,3721 | 5 → 3 | corrected exact rank-failure union bound | confirmed_point_overlap_stronger_strength |
 | L-754 | 3481,3599,3599,3599,3599,3599,3599,3599,3599,3599,3599,3599,3721 | 5 → 4 | corrected exact rank-failure union bound | confirmed_point_overlap_stronger_strength |
