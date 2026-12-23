@@ -1820,7 +1820,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
   },
   {
     "id": "L-138",
@@ -1907,7 +1913,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
   },
   {
     "id": "L-144",
@@ -2000,7 +2012,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
   },
   {
     "id": "L-150",
@@ -2099,7 +2117,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
   },
   {
     "id": "L-156",
@@ -2135,7 +2159,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
   },
   {
     "id": "L-158",
@@ -2329,7 +2359,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
   },
   {
     "id": "L-168",
@@ -2686,7 +2722,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
   },
   {
     "id": "L-183",
@@ -2849,7 +2891,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
   },
   {
     "id": "L-189",
@@ -3054,7 +3102,13 @@
     ],
     "strength": 2,
     "status": "existence",
-    "evidence": "source-reported construction"
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
   },
   {
     "id": "L-196",
@@ -3663,5 +3717,14286 @@
     "evidence": "exact shadow-inequality replay",
     "shadow_index": 1,
     "shadow_value": "-17/162"
+  },
+  {
+    "id": "L-223",
+    "dimensions": [
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-224",
+    "dimensions": [
+      2,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-225",
+    "dimensions": [
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-226",
+    "dimensions": [
+      2,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-227",
+    "dimensions": [
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-228",
+    "dimensions": [
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-229",
+    "dimensions": [
+      3,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-230",
+    "dimensions": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-231",
+    "dimensions": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-232",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-233",
+    "dimensions": [
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-234",
+    "dimensions": [
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-235",
+    "dimensions": [
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-236",
+    "dimensions": [
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-237",
+    "dimensions": [
+      2,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-238",
+    "dimensions": [
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-239",
+    "dimensions": [
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-240",
+    "dimensions": [
+      2,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-241",
+    "dimensions": [
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-242",
+    "dimensions": [
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-243",
+    "dimensions": [
+      2,
+      4,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-244",
+    "dimensions": [
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-245",
+    "dimensions": [
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-246",
+    "dimensions": [
+      3,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-247",
+    "dimensions": [
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-248",
+    "dimensions": [
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-249",
+    "dimensions": [
+      3,
+      4,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-250",
+    "dimensions": [
+      3,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-251",
+    "dimensions": [
+      3,
+      6,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-252",
+    "dimensions": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-253",
+    "dimensions": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-254",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-255",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-256",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-257",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-258",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-259",
+    "dimensions": [
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-260",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-261",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-262",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-263",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-264",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-265",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-266",
+    "dimensions": [
+      2,
+      2,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-267",
+    "dimensions": [
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-268",
+    "dimensions": [
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-269",
+    "dimensions": [
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-270",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-271",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-272",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-273",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-274",
+    "dimensions": [
+      2,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-275",
+    "dimensions": [
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-276",
+    "dimensions": [
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-277",
+    "dimensions": [
+      2,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-278",
+    "dimensions": [
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-279",
+    "dimensions": [
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-280",
+    "dimensions": [
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-281",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-282",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-283",
+    "dimensions": [
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-284",
+    "dimensions": [
+      3,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-285",
+    "dimensions": [
+      3,
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-286",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-287",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-288",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-289",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-290",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-291",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-292",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-293",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-294",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-295",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-296",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-297",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-298",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-299",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-300",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-301",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-302",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-303",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-304",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-305",
+    "dimensions": [
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-306",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-307",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-308",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-309",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-310",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-311",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-312",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-313",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-314",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-315",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-316",
+    "dimensions": [
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-317",
+    "dimensions": [
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-318",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-319",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-320",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-321",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-322",
+    "dimensions": [
+      2,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-323",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-324",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-325",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-326",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-327",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-328",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-329",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-330",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-331",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-332",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-333",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-334",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-335",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-336",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-337",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-338",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-339",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-340",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-341",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-342",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-343",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-344",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-345",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-346",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-347",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-348",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-349",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-350",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-351",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-352",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-353",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-354",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-355",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-356",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-357",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-358",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-359",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-360",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-361",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-362",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-363",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-364",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-365",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-366",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-367",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-368",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-369",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-370",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-371",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-372",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-373",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-374",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-375",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-376",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-377",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-378",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-379",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-380",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-381",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-382",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-383",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-384",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-385",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-386",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-387",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-388",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-389",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-390",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-391",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-392",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-393",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-394",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-395",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-396",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-397",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-398",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-399",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-400",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-401",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-402",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-403",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-404",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-405",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-406",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-407",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-408",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-409",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-410",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-411",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-412",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-413",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-414",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-415",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-416",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-417",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-418",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-419",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-420",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-421",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-422",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-423",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-424",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-425",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-426",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-427",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-428",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-429",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-430",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-431",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-432",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-433",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-434",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-435",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-436",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-437",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-438",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-439",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-440",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-441",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-442",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-443",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-444",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-445",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-446",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-447",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-448",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-449",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-450",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-451",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-452",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-453",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-454",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-455",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-456",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-457",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-458",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-459",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-460",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-461",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-462",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-463",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-464",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-465",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-466",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-467",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-468",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-469",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-470",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-471",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-472",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-473",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-474",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-475",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-476",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-477",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-478",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-479",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-480",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-481",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-482",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-483",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-484",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-485",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-486",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-487",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-488",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-489",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-490",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-491",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-492",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-493",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-494",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-495",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-496",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-497",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-498",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-499",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-500",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-501",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-502",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-503",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-504",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      12
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-505",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-506",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-507",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-508",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      9
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-509",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-510",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-511",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-512",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-513",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-514",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-515",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-516",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-517",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-518",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-519",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-520",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-521",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-522",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-523",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-524",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-525",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-526",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-527",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-528",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-529",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-530",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-531",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-532",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-533",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-534",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-535",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-536",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-537",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-538",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-539",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-540",
+    "dimensions": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-541",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3,
+      4
+    ],
+    "oa_runs": [
+      24,
+      36
+    ]
+  },
+  {
+    "id": "L-542",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-543",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3,
+      4
+    ],
+    "oa_runs": [
+      24,
+      36
+    ]
+  },
+  {
+    "id": "L-544",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      9
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-545",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-546",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-547",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-548",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-549",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-550",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-551",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-552",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-553",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-554",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-555",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-556",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-557",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-558",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-559",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-560",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-561",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-562",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-563",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-564",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-565",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-566",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-567",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-568",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-569",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-570",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-571",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-572",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-573",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-574",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-575",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-576",
+    "dimensions": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-577",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3,
+      4
+    ],
+    "oa_runs": [
+      24,
+      36
+    ]
+  },
+  {
+    "id": "L-578",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-579",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-580",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      9
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-581",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-582",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-583",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-584",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-585",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-586",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-587",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-588",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-589",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-590",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-591",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-592",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-593",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-594",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-595",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-596",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-597",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-598",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-599",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-600",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-601",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-602",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-603",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-604",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-605",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-606",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-607",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-608",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-609",
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-610",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3,
+      4
+    ],
+    "oa_runs": [
+      24,
+      36
+    ]
+  },
+  {
+    "id": "L-611",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-612",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-613",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      9
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-614",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-615",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-616",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-617",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-618",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-619",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-620",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-621",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-622",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-623",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-624",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-625",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-626",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-627",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-628",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-629",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-630",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-631",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-632",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-633",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-634",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-635",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-636",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-637",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-638",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-639",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-640",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-641",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-642",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-643",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-644",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-645",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-646",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-647",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-648",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-649",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-650",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-651",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-652",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-653",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-654",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-655",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-656",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-657",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-658",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-659",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-660",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-661",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-662",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-663",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-664",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-665",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-666",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-667",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-668",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-669",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-670",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-671",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-672",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-673",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-674",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-675",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-676",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-677",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-678",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-679",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-680",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-681",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-682",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-683",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-684",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-685",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-686",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-687",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-688",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-689",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-690",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-691",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-692",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-693",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-694",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-695",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4,
+      5
+    ],
+    "oa_runs": [
+      36,
+      72
+    ]
+  },
+  {
+    "id": "L-696",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-697",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-698",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-699",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-700",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-701",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-702",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-703",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-704",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-705",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-706",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-707",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-708",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      3
+    ],
+    "oa_runs": [
+      24
+    ]
+  },
+  {
+    "id": "L-709",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-710",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-711",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-712",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-713",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-714",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-715",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-716",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-717",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-718",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-719",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-720",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-721",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-722",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-723",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-724",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-725",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-726",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      5
+    ],
+    "oa_runs": [
+      72
+    ]
+  },
+  {
+    "id": "L-727",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-728",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-729",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-730",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-731",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-732",
+    "dimensions": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-reported construction",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-733",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-method derivation; corrected table conflict",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-734",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-method derivation; corrected table conflict",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-735",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-method derivation; corrected table conflict",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-736",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-method derivation; corrected table conflict",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-737",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-method derivation; corrected table conflict",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-738",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-method derivation; corrected table conflict",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-739",
+    "dimensions": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strength": 2,
+    "status": "existence",
+    "evidence": "source-method derivation; corrected table conflict",
+    "pang_tables": [
+      4
+    ],
+    "oa_runs": [
+      36
+    ]
+  },
+  {
+    "id": "L-749",
+    "dimensions": [
+      4,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "strength": 5,
+    "status": "existence",
+    "evidence": "corrected exact rank-failure union bound",
+    "union_bound": "3451646385/4294967296"
+  },
+  {
+    "id": "L-751",
+    "dimensions": [
+      6,
+      8,
+      18,
+      18,
+      18,
+      27,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36
+    ],
+    "strength": 4,
+    "status": "existence",
+    "evidence": "corrected exact rank-failure union bound",
+    "union_bound": "1207414557051025229/2369190669160808448"
+  },
+  {
+    "id": "L-752",
+    "dimensions": [
+      9,
+      15,
+      45,
+      125,
+      225,
+      225,
+      225,
+      225,
+      225,
+      225,
+      225,
+      225,
+      225
+    ],
+    "strength": 4,
+    "status": "existence",
+    "evidence": "corrected exact rank-failure union bound",
+    "union_bound": "646486575710327171516/7389459400177001953125"
+  },
+  {
+    "id": "L-753",
+    "dimensions": [
+      3,
+      3,
+      3,
+      5,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "strength": 5,
+    "status": "existence",
+    "evidence": "corrected exact rank-failure union bound",
+    "union_bound": "308630954039664706/2189469451904296875"
+  },
+  {
+    "id": "L-754",
+    "dimensions": [
+      3481,
+      3599,
+      3599,
+      3599,
+      3599,
+      3599,
+      3599,
+      3599,
+      3599,
+      3599,
+      3599,
+      3599,
+      3721
+    ],
+    "strength": 5,
+    "status": "existence",
+    "evidence": "corrected exact rank-failure union bound",
+    "union_bound": "18913635864427798612654033355418/101306338704962155598517037472399"
   }
 ]

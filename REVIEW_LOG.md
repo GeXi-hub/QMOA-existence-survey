@@ -23,3 +23,7 @@ Updated QMOA-034 from 93 to all 121 admissible values at q=4 and general exact c
 ## 23 December 2026 — literature and parameter index expansion
 
 187 additional source-linked literature records (17 rules/families, 144 explicit existence tuples, 26 exact shadow nonexistence tuples); 268 total records. [Primary-source review, limitations and replay](literature-expansion-dec23.md). Previous research entries and frozen snapshots unchanged.
+
+## 23 December 2026 — second literature expansion
+
+Added 532 records, including 510 reported strength-two points, seven corrected source-method points, one source discrepancy, and 14 Feng records. [Review and audit](literature-expansion-round2.md). 800 total, 692 exact points; historical research and DOI unchanged.

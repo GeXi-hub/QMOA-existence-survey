@@ -14,7 +14,7 @@ This survey is intended as a community reference rather than an originality regi
 
 | Catalogue component | Records |
 |---|---:|
-| Literature results, derivation rules, bounds and related tools | 222 |
+| Literature results, derivation rules, bounds and related tools | 754 |
 | Public gexi ordinary existence register (living; 39 archived) | 41 |
 | Separate strengthened construction records | 5 |
 
@@ -43,6 +43,17 @@ Here q^[n] means n repetitions of q. A published pure state, AME state, code, or
 [Exact parameter search](https://gexi-hub.github.io/QMOA-existence-survey/#parameter-evidence) · [Point evidence CSV](literature-points.csv) · [JSON](literature-points.json) · [Review and scope](literature-expansion-dec23.md)
 
 Added 187 literature records: 17 construction/criterion records, 144 explicitly listed positive parameter tuples and 26 published nonexistence tuples with exact rational shadow witnesses. The data are literature results under the double-sum conversion, not additional gexi original theorems; overlapping family and point records are expected.
+
+## Second literature expansion — 23 December 2026
+
+**800 total catalogue records; 692 exact strength/dimension entries searchable.**
+[Parameter lookup](https://gexi-hub.github.io/QMOA-existence-survey/#parameter-evidence) · [Full point CSV](literature-points.csv) · [Audit and source discrepancy](literature-expansion-round2.md)
+
+- Pang 2021 Appendix C Tables 3–5: 550 tabulated entries before deduplication; 7 entries in a conflicting row withheld as directly reported, 543 other entries checked, 519 distinct strength-two tuples, of which 9 already indexed. 510 new source-reported point records and 7 source-method derived corrected tuples added.
+- The conflicting row is explained and separated from ordinary nonexistence. The displayed alternative IrMOA dimensions fail the 36-run pair-divisibility test.
+- Feng's general results and any stated source limitations are recorded separately in the full catalogue and audit note (14 records).
+
+The full machine-readable catalogue contains all individual point records. To avoid an unnecessarily long README, the new individual point rows are searchable in the website and CSV/JSON rather than repeated below.
 
 ## 1. Literature catalogue
 
@@ -270,6 +281,21 @@ Added 187 literature records: 17 construction/criterion records, 144 explicitly 
 | L-220 | 13 | 6 | (3^[10],4^[2],5): no strength-6 ordinary QMOA; shadow witness S_1=-233/4860<0. | Published nonexistence → QMOA | [Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)](https://arxiv.org/abs/2006.04086v1) |
 | L-221 | 13 | 6 | (2,3^[11],5): no strength-6 ordinary QMOA; shadow witness S_1=-554/1215<0. | Published nonexistence → QMOA | [Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)](https://arxiv.org/abs/2006.04086v1) |
 | L-222 | 13 | 6 | (3^[11],4,6): no strength-6 ordinary QMOA; shadow witness S_1=-17/162<0. | Published nonexistence → QMOA | [Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)](https://arxiv.org/abs/2006.04086v1) |
+| L-740 | General | 2 | Table 4 row 8: numeric columns give (4,3^[n]), 7≤n≤13, while displayed state labels use (4,2^[n]). Since 8 does not divide 36, the latter cannot be 36-run strength-two MOAs. No QMOA nonexistence follows. The numeric branch is separately derived in the adjacent records. | Source discrepancy / scope limit | [Pang, Zhang, Fei & Zheng (2021 preprint v1), Table 4 row 8](https://arxiv.org/abs/2104.14745v1) |
+| L-741 | General | General k | For prime-power q and positive mᵢ, an F_q-linear code C in ⊕ᵢ F_(q^mᵢ) with min(d(C),d(C⊥))≥k+1 gives a k-uniform state at (q^m₁,…,q^mₙ). | Published code / array → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Thm 7](https://arxiv.org/html/2305.12769v1#Thmlemma7) |
+| L-742 | General | General k | (q^[N]) for prime-power q, 2≤N≤q+1 and 1≤k≤floor(N/2), from an extended Reed–Solomon evaluation code. | Published pure state → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Ex 1](https://arxiv.org/html/2305.12769v1#Thmexm1) |
+| L-743 | General | General k | For prime-power q≥2, N=q+1+(q²−q)/2 and dimensions (q^[q+1],(q²)^[(q²−q)/2]), k=floor(q²/4). Lower strengths follow. For q=4, N=11,k=4; q=5, N=16,k=6. | Published pure state → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Ex 2](https://arxiv.org/html/2305.12769v1#Thmexm2) |
+| L-744 | General | 1 | For dimensions dᵢ≥2 with D=lcm(d₁,…,dₙ), Dᵢⱼ=D/gcd(dᵢ,dⱼ), suppose dᵢ divides lcm_{j≠i}(dⱼ/gcd(dⱼ,Dᵢⱼ)) for each i. Then strength-one states exist. | Published pure state → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Thm 13](https://arxiv.org/html/2305.12769v1#Thmlemma13) |
+| L-745 | General | 1 | For n≥2 with dimensions (D,D,d₃,…,dₙ), each dᵢ≥2 and dᵢ dividing D, strength-one states exist. In particular (D,D,d′), d′\|D, and (12,12,3,4). | Published pure state → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Thm 14, Ex 5](https://arxiv.org/html/2305.12769v1#Thmlemma14) |
+| L-746 | General | General k | For dᵢ=∏ⱼpⱼ^αᵢⱼ, split each party into αᵢⱼ prime-level factors. If, for each prime layer j, a matrix over F_(pⱼ) has cross-block H_(A,Aᶜ)+H_(Aᶜ,A)^T of full row rank for every k-party set A, k-uniform states exist at (d₁,…,dₙ). | Published construction → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Thm 16 and Thm 19](https://arxiv.org/html/2305.12769v1#Thmlemma19) |
+| L-747 | General | General k | For dᵢ=p^αᵢ, p prime and αᵢ>0, v1 states Σ_{\|A\|=k}p^(r(A)−c(A)−1)<1, with r(A)=Σ_{i∈A}αᵢ, c(A)=Σ_{i∉A}αᵢ; Cor 18 states the sorted exponent condition r_max≤c_min and p>binom(n,k). A valid sufficient repair is Σ_A[(p^r(A)−1)/(p−1)]p^(−c(A))<1. | Construction criterion / pending correction | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Thm 17, Cor 18](https://arxiv.org/html/2305.12769v1#Thmlemma17) |
+| L-748 | General | General k | For dᵢ=∏ⱼpⱼ^αᵢⱼ, v1 states a summed test ΣⱼΣ_{\|A\|=k}pⱼ^(2Σ_{i∈A}αᵢⱼ−Σᵢαᵢⱼ−1)<1. A valid sufficient repair uses the exact rank-failure probability or bounds ΣⱼΣ_A(1−pⱼ^(−rⱼ(A))) pⱼ^(rⱼ(A)−cⱼ(A))/(pⱼ−1)<1; rⱼ(A)=Σ_{i∈A}αᵢⱼ, cⱼ(A)=Σ_{i∉A}αᵢⱼ. | Construction criterion / pending correction | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Thm 20, Cor 21](https://arxiv.org/html/2305.12769v1#Thmlemma20) |
+| L-749 | 13 | 5 | (4,16^[12]) admits a strength-five state. | Derivation / scope-dependent | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Ex 4(1), Thm 17](https://arxiv.org/html/2305.12769v1#Thmexm4) |
+| L-750 | 52 | 24 | V1 states (9^[4],81^[48]) at strength 24; the proposed elliptic-place family is not verified by the stated construction. | Source claim / pending | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Ex 4(2)](https://arxiv.org/html/2305.12769v1#Thmexm4) |
+| L-751 | 16 | 4 | (36^[10],18^[3],8,27,6) admits a strength-4 state. | Published pure state → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Ex 7(1)](https://arxiv.org/html/2305.12769v1#Thmexm7) |
+| L-752 | 13 | 4 | (225^[9],125,9,45,15) admits a strength-4 state. | Published pure state → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Ex 7(2)](https://arxiv.org/html/2305.12769v1#Thmexm7) |
+| L-753 | 21 | 5 | (15^[17],3^[3],5) admits a strength-5 state. | Published pure state → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Ex 7(3)](https://arxiv.org/html/2305.12769v1#Thmexm7) |
+| L-754 | 13 | 5 | (3599^[11],3481,3721) admits a strength-5 state. | Published pure state → QMOA | [Feng, Jin, Xing & Yuan (2023), arXiv v1 Ex 7(4)](https://arxiv.org/html/2305.12769v1#Thmexm7) |
 
 ## 2. Public gexi research results
 
