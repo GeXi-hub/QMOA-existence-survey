@@ -10,3 +10,8 @@
 - Maintainer: gexi. No new research release or DOI.
 
 For subsequent updates, include the date, changed IDs, exact source/version, status before and after, proof/check scope, remaining limitations, contributor credit, and link to the accepted issue or pull request where applicable.
+
+## 2026-12-23 — Record navigation and citation tools
+
+- Interface-only maintenance: stable record links, per-entry source/proof links, copyable citation references, and prefilled correction drafts. Initial-snapshot citations are offered only when the current row matches the archived snapshot; otherwise use the dated living reference and primary source.
+- No catalogue records or IDs, mathematical statements, evidence classifications, source attributions, archived proofs or DOIs changed. No new proof or literature audit is claimed.

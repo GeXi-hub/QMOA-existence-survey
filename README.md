@@ -23,6 +23,12 @@ These counts are not independent theorems, new results, or unique parameter tupl
 
 The survey follows an evidence-led, incremental maintenance process inspired by [Open Quantum Problems](https://openquantumproblems.com/about): source and hypothesis checks, explicit attribution, a dated review log, and review of public contributions before changes. The website reads the living JSON catalogue. Routine updates do not replace frozen research archives.
 
+## Share, cite and correct individual records
+
+Every catalogue ID has a direct website link (for example, [QMOA-017](https://gexi-hub.github.io/QMOA-existence-survey/#QMOA-017) or [L-016](https://gexi-hub.github.io/QMOA-existence-survey/#L-016)). The entry supplies its source/proof link, copyable citation, permanent initial-snapshot reference where the record matches, and a prefilled public correction draft. Review or submit the draft yourself; opening it does not create an issue. Cite the original primary source for literature entries and the frozen research DOI for archived results. The survey itself has no separate DOI.
+
+[Initial catalogue snapshot (23 December 2026)](https://github.com/GeXi-hub/QMOA-existence-survey/blob/0f1f64afdbc4bffb650359547da7e699535c6796/catalog.csv) · [Unified research portal](https://gexi-hub.github.io/)
+
 ## How to read the catalogue
 
 The convention is Pang, Zhang and Zhang (2020), [Definition 9](https://doi.org/10.1587/transfun.2020EAL2007). Ordinary existence is equivalent to existence of a pure k-uniform state with the same local dimensions for any positive row count, with no additional row orthogonality, distinctness, or rowwise uniformity requirement. See the [definition and proof](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/definition.md).
