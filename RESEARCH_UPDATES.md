@@ -22,3 +22,14 @@ This catalogue has no separate DOI. The research archive DOI refers only to the 
 ## Maintenance
 
 When adding a verified result, append its date, scope, proof path and full published commit hash to this register. Keep previous entries unchanged. Record verification limits and literature overlap; a timestamp and finite certificate do not establish global novelty or peer review.
+
+## 23 December 2026 — literature expansion and exact point index
+
+The second living catalogue snapshot includes 268 records: 222 literature records, 41 ordinary research records and 5 separate strengthened records. It adds 187 literature records including 144 reported existence tuples, 26 rechecked nonexistence tuples and 17 construction/criterion records. Primary sources are credited individually.
+
+- [Exact catalogue CSV at commit 40e7e3a](https://github.com/GeXi-hub/QMOA-existence-survey/blob/40e7e3a491519da67a493600964a97b85ca6bc0a/catalog.csv)
+- [Exact point evidence CSV](https://github.com/GeXi-hub/QMOA-existence-survey/blob/40e7e3a491519da67a493600964a97b85ca6bc0a/literature-points.csv)
+- [Source review and limitations](https://github.com/GeXi-hub/QMOA-existence-survey/blob/40e7e3a491519da67a493600964a97b85ca6bc0a/literature-expansion-dec23.md)
+- [Exact replay script](https://github.com/GeXi-hub/QMOA-existence-survey/blob/40e7e3a491519da67a493600964a97b85ca6bc0a/verify_literature_points.py)
+
+Suggested citation for compilation: gexi (2026). *QMOA Existence Survey: 23 December 2026 literature expansion*. GitHub, commit 40e7e3a491519da67a493600964a97b85ca6bc0a. Cite the primary papers for the underlying mathematical results.
