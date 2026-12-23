@@ -1,5 +1,8 @@
 # Quantum Mixed Orthogonal Arrays (QMOA): Existence Survey
 
+**[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
+
+
 **[Browse the interactive website](https://gexi-hub.github.io/QMOA-existence-survey/)**
 
 **A living reference catalogue of published results, literature-derived families, and publicly archived research.**  
