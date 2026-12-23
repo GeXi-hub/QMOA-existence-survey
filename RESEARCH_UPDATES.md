@@ -44,3 +44,15 @@ The third living catalogue snapshot includes 800 records (754 literature, 41 ord
 - [Verification program](https://github.com/GeXi-hub/QMOA-existence-survey/blob/52ecb6dd9ef04cc89700b710a2f3d32010898daa/verify_literature_points.py)
 
 Suggested compilation citation: gexi (2026). *QMOA Existence Survey: 23 December 2026 second literature expansion.* GitHub, commit 52ecb6dd9ef04cc89700b710a2f3d32010898daa. Cite the primary authors for their mathematics.
+
+## Initial coverage baseline — 23 December 2026
+
+- [46-record curated review](https://github.com/GeXi-hub/QMOA-existence-survey/blob/7ebf0604b9a96de1b1f884f58c260e7c18f0f106/coverage-register.json) and [692-point automatic comparison snapshot](https://github.com/GeXi-hub/QMOA-existence-survey/blob/7ebf0604b9a96de1b1f884f58c260e7c18f0f106/coverage-screen.json); subsequent audits refine these findings.
+
+## Third literature expansion and specialized coverage review — 23 December 2026
+
+- [Fixed source-level audit](https://github.com/GeXi-hub/QMOA-existence-survey/blob/ed799a31ac56b53f3544ef11ada271a0e6fcd968/literature-expansion-round3.md) and [point CSV](https://github.com/GeXi-hub/QMOA-existence-survey/blob/ed799a31ac56b53f3544ef11ada271a0e6fcd968/literature-points.csv): 804 catalogue records, 2,937 exact points.
+- [Manual four-theorem coverage review](https://github.com/GeXi-hub/QMOA-existence-survey/blob/ed799a31ac56b53f3544ef11ada271a0e6fcd968/manual-coverage.md) and [stored finite graph witnesses](https://github.com/GeXi-hub/QMOA-existence-survey/blob/ed799a31ac56b53f3544ef11ada271a0e6fcd968/finite-method-recheck.json).
+- [Machine-readable point screening snapshot](https://github.com/GeXi-hub/QMOA-existence-survey/blob/ed799a31ac56b53f3544ef11ada271a0e6fcd968/coverage-screen.json) and [verification program](https://github.com/GeXi-hub/QMOA-existence-survey/blob/ed799a31ac56b53f3544ef11ada271a0e6fcd968/verify_manual_coverage.py).
+
+No new research version or DOI; cite the source paper for literature results and retain the prior research DOI unchanged.
