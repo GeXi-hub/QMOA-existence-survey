@@ -12,7 +12,7 @@ This survey is intended as a community reference rather than an originality regi
 | Catalogue component | Records |
 |---|---:|
 | Literature results, derivation rules, bounds and related tools | 35 |
-| Public gexi ordinary existence register (v1.1.0) | 39 |
+| Public gexi ordinary existence register (living; 39 archived) | 41 |
 | Separate strengthened construction records | 5 |
 
 These counts are not independent theorems, new results, or unique parameter tuples. Some literature rows are background or require further checking rather than affirmative existence results. The survey is a starting snapshot of the presently collected sources, not an exhaustive global classification.
@@ -77,7 +77,7 @@ Here q^[n] means n repetitions of q. A published pure state, AME state, code, or
 
 ## 2. Public gexi research results
 
-Every one of the 39 ordinary records of the [frozen V1.1.0 research archive](https://doi.org/10.5281/zenodo.25553970) is indexed below. The source proofs are authoritative; the English summaries are navigation aids, not replacements for exact hypotheses. Attribution remains as in the research register: 32 scoped partial-overlap candidates, 5 internal corollaries, 1 parameter summary, and 1 priority-pending record. No claim of global priority or peer review is made.
+The living register contains 41 ordinary records, including an expanded QMOA-034 and two new live records. The 39 original records remain available in the [frozen V1.1.0 research archive](https://doi.org/10.5281/zenodo.25553970) is indexed below. The source proofs are authoritative; the English summaries are navigation aids, not replacements for exact hypotheses. Attribution remains as in the research register: 32 scoped partial-overlap candidates, 5 internal corollaries, 1 parameter summary, and 1 priority-pending record. No claim of global priority or peer review is made.
 
 | Record | Parties | Strength | Statement / scope | Classification | Source |
 |---|---|---|---|---|---|
@@ -114,12 +114,14 @@ Every one of the 39 ordinary records of the [frozen V1.1.0 research archive](htt
 | QMOA-031 | General | k | (m,Q^[k],Qs₁,…,Qsₖ) — Set M = product of sᵢ, s = min sᵢ. Under all three divisibility, prime-power and size hypotheses of QMOA-031, the exact range is M ≤ m ≤ Q²s²/M. | Scoped candidate / overlap | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-031.md) |
 | QMOA-032 | General | k | (m,Q^[k],Qs₁,…,Qsₖ) — Under s dividing every sᵢ and the three reduced-threshold hypotheses in QMOA-032, the exact range is M ≤ m ≤ Q²s²/M. M and s are as in QMOA-031. | Scoped candidate / overlap | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-032.md) |
 | QMOA-033 | General | k | (m,Q^[k],Qs₁,…,Qsₖ) — Prime-power auxiliary factors sᵢ = p^aᵢ yield the same exact interval under the explicit p=2 or odd-p thresholds of the source. Internal corollary. | Internal corollary | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-033.md) |
-| QMOA-034 | 7 | 3 | (m,Q,Q,Q,2Q,2Q,2Q) — For Q = 2^t, t ≥ 4, the residue-class construction gives a specified set of first dimensions. At Q = 16 it gives exactly 93 of the 121 integers from 8 to 128. The other 28 are not decided by this corollary. | Scoped candidate / overlap | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-034.md) |
+| QMOA-034 | 7 | 3 | (m,4q,4q,4q,8q,8q,8q) — For every integer q ≥ 4 with v₃(q) ≠ 1 and every positive row count R, existence holds iff 8 ≤ m ≤ 8q². At q = 4 all 121 admissible values m = 8,…,128 are covered, superseding the earlier 93-value subset. | Scoped candidate / overlap | [gexi (2026), 23 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md) |
 | QMOA-035 | 5 | 2 | (m,aQt,Qs,Qu,QS) — With s = a²h and S = tsu, a³h² ≤ m ≤ aK(Q) and a dividing m are sufficient under the source's hypotheses. A square-factor branch relaxes divisibility. | Scoped candidate / overlap | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-035.md) |
 | QMOA-036 | 7 | 3 | (m,4,4,4,4,4,4) — All integers 2 ≤ m ≤ 16 exist at strength three for each positive R. | Scoped candidate / overlap | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-036.md) |
 | QMOA-037 | 7 | 3 | (m,q,q,q,q,q,q) — At strength three, q = 6 allows m ∈ {2,…,24} ∪ {27}; q = 10 allows 2 ≤ m ≤ 65. These are ordinary existence results for any positive R. | Scoped candidate / overlap | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-037.md) |
 | QMOA-038 | 7 | 3 | (m,6s,6s,6s,6s,6s,6s) — Conditional on the specified common equimodular six-party three-uniform states and cross-trace hypothesis, 2 ≤ m ≤ 23s² or m = 3h, 1 ≤ h ≤ 9s², yields strength-three existence. | Internal corollary | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-038.md) |
 | QMOA-039 | 7 | 3 | (m,q,q,q,q,q,q) — For q = 4u with odd u > 1 and every maximal prime-power factor of u at least 5, strength-three existence holds iff 2 ≤ m ≤ q². Internal tensor-product corollary. | Internal corollary | [gexi (2026), v1.1.0](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-039.md) |
+| QMOA-040 | 7 | 3 | (m,4q,4q,4q,8q,8q,8q) — For q = 3t, t ≥ 4 and 3 ∤ t, existence holds for 8 ≤ m ≤ 8q²−204 or 72 ≤ m ≤ 8q² with 9 \| m; the explicit finite sumset adds further upper-end values. At most 111 admissible values per q remain undecided by these constructions. | Scoped candidate / overlap | [gexi (2026), 23 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md) |
+| QMOA-041 | 7 | 3 | (m,24,24,24,48,48,48) — Existence for m = 8(a+3b+9c), a,b,c nonnegative integers with 1 ≤ a+b+c ≤ 4 (26 distinct values). Sufficient conditions only. | Scoped candidate / overlap | [gexi (2026), 23 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md) |
 
 ## 3. Strengthened properties (separate)
 
@@ -137,7 +139,7 @@ The following five records concern additional constraints on bases, support, row
 
 - [Original literature-source notes](literature-source-notes.json) retain the source review's precise classifications and qualifications.
 - [Research archive references](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/references.md), [theorem-level audit](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/theorem-audit.csv), and [source ZIP](https://github.com/GeXi-hub/QMOA-existence/releases/tag/v1.1.0).
-- Cite individual published papers for their results; cite gexi's [version-specific research DOI](https://doi.org/10.5281/zenodo.25553970) for the archived research results. Cite this repository for the survey compilation, not as authorship of third-party results.
+- Cite individual published papers for their results; cite gexi's [version-specific research DOI](https://doi.org/10.5281/zenodo.25553970) for the archived research results. Cite the dated living proof link for later increments (not the earlier DOI). Cite this repository for the survey compilation, not as authorship of third-party results.
 - Corrections and missing references are welcome through GitHub Issues. Please provide precise hypotheses and a DOI, preprint URL or theorem location.
 
 Third-party papers, code, and certificates retain their respective rights; the catalogue links to them instead of redistributing their full text. No complete unpublished manuscripts are included.

@@ -15,3 +15,7 @@ For subsequent updates, include the date, changed IDs, exact source/version, sta
 
 - Interface-only maintenance: stable record links, per-entry source/proof links, copyable citation references, and prefilled correction drafts. Initial-snapshot citations are offered only when the current row matches the archived snapshot; otherwise use the dated living reference and primary source.
 - No catalogue records or IDs, mathematical statements, evidence classifications, source attributions, archived proofs or DOIs changed. No new proof or literature audit is claimed.
+
+## 23 December 2026 — strength-three live increment
+
+Updated QMOA-034 from 93 to all 121 admissible values at q=4 and general exact criterion v₃(q) ≠ 1; added QMOA-040 and QMOA-041 as sufficient ternary branches. [Proof, verification, and scoped coverage](https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md). 81 records (35 literature, 41 ordinary, 5 strengthened). Prior archived and initial catalogue snapshots preserved. No new DOI.

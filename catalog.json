@@ -749,14 +749,14 @@
   },
   {
     "id": "QMOA-034",
-    "origin": "gexi research archive",
+    "origin": "gexi live research increment",
     "parties": "7",
     "strength": "3",
     "classification": "Scoped candidate / overlap",
-    "source": "gexi (2026), v1.1.0",
-    "statement": "(m,Q,Q,Q,2Q,2Q,2Q) — For Q = 2^t, t ≥ 4, the residue-class construction gives a specified set of first dimensions. At Q = 16 it gives exactly 93 of the 121 integers from 8 to 128. The other 28 are not decided by this corollary.",
-    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-034.md",
-    "qualification": "See exact archived proof, evidence and attribution status."
+    "source": "gexi (2026), 23 December live increment",
+    "statement": "(m,4q,4q,4q,8q,8q,8q) — For every integer q ≥ 4 with v₃(q) ≠ 1 and every positive row count R, existence holds iff 8 ≤ m ≤ 8q². At q = 4 all 121 admissible values m = 8,…,128 are covered, superseding the earlier 93-value subset.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md",
+    "qualification": "Double-sum definition only. Proof and finite certificate replay supplied; scoped literature comparison, not a claim of global priority or peer review. Superseded archived subset remains immutable."
   },
   {
     "id": "QMOA-035",
@@ -812,6 +812,28 @@
     "statement": "(m,q,q,q,q,q,q) — For q = 4u with odd u > 1 and every maximal prime-power factor of u at least 5, strength-three existence holds iff 2 ≤ m ≤ q². Internal tensor-product corollary.",
     "url": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-039.md",
     "qualification": "See exact archived proof, evidence and attribution status."
+  },
+  {
+    "id": "QMOA-040",
+    "origin": "gexi live research increment",
+    "parties": "7",
+    "strength": "3",
+    "classification": "Scoped candidate / overlap",
+    "source": "gexi (2026), 23 December live increment",
+    "statement": "(m,4q,4q,4q,8q,8q,8q) — For q = 3t, t ≥ 4 and 3 ∤ t, existence holds for 8 ≤ m ≤ 8q²−204 or 72 ≤ m ≤ 8q² with 9 | m; the explicit finite sumset adds further upper-end values. At most 111 admissible values per q remain undecided by these constructions.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md",
+    "qualification": "Double-sum definition only. Proof and finite certificate replay supplied; scoped literature comparison, not a claim of global priority or peer review. Superseded archived subset remains immutable."
+  },
+  {
+    "id": "QMOA-041",
+    "origin": "gexi live research increment",
+    "parties": "7",
+    "strength": "3",
+    "classification": "Scoped candidate / overlap",
+    "source": "gexi (2026), 23 December live increment",
+    "statement": "(m,24,24,24,48,48,48) — Existence for m = 8(a+3b+9c), a,b,c nonnegative integers with 1 ≤ a+b+c ≤ 4 (26 distinct values). Sufficient conditions only.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md",
+    "qualification": "Double-sum definition only. Proof and finite certificate replay supplied; scoped literature comparison, not a claim of global priority or peer review. Superseded archived subset remains immutable."
   },
   {
     "id": "S7-01",
