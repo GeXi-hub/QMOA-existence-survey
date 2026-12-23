@@ -243,5 +243,1314 @@
     "statement": "纯 [[6,2,3]]_4 母码已知，纯化推出 (16,4^6) 强度3；并非原文直接给出QMOA。",
     "url": "https://arxiv.org/abs/1502.05267",
     "status": "已核原文；母码直接推导，非独立存在性贡献"
+  },
+  {
+    "id": "L-036",
+    "source": "Goyeneche, Bielawski & Życzkowski (2016), Secs. IV–V / Table I",
+    "statement": "The authors exhibit (2,3^[N]) for N=5,7,13 and (2,5^[N]) for N=5,11 (original examples and endurance endpoints).",
+    "url": "https://doi.org/10.1103/PhysRevA.94.012346",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. These explicit older cases overlap the later general family L-003; retain for provenance."
+  },
+  {
+    "id": "L-037",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 2",
+    "statement": "Dimensions (3^[N],2^[t]) with t=3 or 4 with N≥7; 5≤t≤11 with N≥6.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim."
+  },
+  {
+    "id": "L-038",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 2",
+    "statement": "Dimensions (5^[N],2^[t]) with 3≤t≤4, N≥7, N≠22,23; 5≤t≤8, N≥6, N≠22; 9≤t≤19, N≥6, N≠21,22.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim."
+  },
+  {
+    "id": "L-039",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 2",
+    "statement": "Dimensions (7^[N],2^[t]) with 3≤t≤5, N≥7, N≠30,31; 6≤t≤12, N≥6, N≠30; 13≤t≤27, N≥6, N≠29,30.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim."
+  },
+  {
+    "id": "L-040",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Proposition 8(i)",
+    "statement": "Dimensions (3^[N],2^[t]) with an integer a≥1, 1≤N≤4^a and 7·36^a+4≤t≤9·36^a.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. Heterogeneous branch indexed; the source also permits N=0."
+  },
+  {
+    "id": "L-041",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Proposition 8(ii)",
+    "statement": "Dimensions (5^[N],2^[t]) with an integer a≥1, 1≤N≤6^a and 5·100^a+4≤t≤6·100^a.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. Heterogeneous branch indexed; the source also permits N=0."
+  },
+  {
+    "id": "L-042",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Proposition 9",
+    "statement": "A k-uniform pure state (k≥2) gives pairwise orthogonal (k−1)-uniform conditional states after rank-one measurement on one subsystem; remaining dimensions are unchanged.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. Conditional pure-state construction, not a claim of original rowwise-orthogonal QMOA."
+  },
+  {
+    "id": "L-043",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Proposition 10",
+    "statement": "A k-uniform state (k≥2) on (d₁,d₂,d₃,…,dₙ) implies a (k−1)-uniform state on (d₁d₂,d₃,…,dₙ).",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. The source explicitly includes the AME(10,3) to (9,3^[8]) strength-four example (see also L-029)."
+  },
+  {
+    "id": "L-044",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Theorem 3.1",
+    "statement": "If a binary difference scheme D(r,r,2) and MOA(r,a+b,3^[a]2^[b],2) exist with a≥1,b≥2, then (3^[M],2^[N]) exists for 1≤M≤a and N≥r/2+3. In particular M≤3·2^h, N≥9·2^(h−1)+3, h≥2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. Conditional branch keeps both array hypotheses."
+  },
+  {
+    "id": "L-045",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Corollary 3.2",
+    "statement": "Dimensions (3^[M],2^[N]) for (M=1,N≥8), (M=2,N≥12), (M=3,N≥11), or (M=4,N≥10).",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim."
+  },
+  {
+    "id": "L-046",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Theorem 3.3",
+    "statement": "For d>3, a≥1,b≥2: if D(r,r,2) and MOA(r,a+b,d^[a]2^[b],2) exist, then (d^[M],2^[N]) exists for 1≤M≤a, N≥r/2+3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. Sufficient conditional construction only."
+  },
+  {
+    "id": "L-047",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), discussion after Theorem 3.3",
+    "statement": "Section 3.1 also reports (7,2^[N]) for 10≤N≤12, (5,2^[N]) for 13≤N≤23, and (5,3,2^[N]) for 12≤N≤18.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim."
+  },
+  {
+    "id": "L-048",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Theorem 3.4",
+    "statement": "Dimensions (3^[M],2^[N]) for M∈{4,5} and N≥16.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim."
+  },
+  {
+    "id": "L-049",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Theorem 3.5",
+    "statement": "Odd prime power d>4, 4≤M≤d. Under the existence of both D₃(4d²,4d²,2) and D₃(12d²,12d²,2), (d^[M],2^[N]) is covered for 2d²+4≤N≤4d² or N≥4d²+4.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. The two stated ranges are separate sufficient branches; the intervening three values are not excluded as impossible."
+  },
+  {
+    "id": "L-050",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), discussion after Theorem 3.5",
+    "statement": "The constructions following Theorem 3.5 give (5^[4],2^[N]) for N≥14, (5^[5],2^[N]) for N≥13, and (6^[4],2^[N]) for N≥13.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim."
+  },
+  {
+    "id": "L-051",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Theorem 3.7(i)",
+    "statement": "Given OA(r,N,d,k) of minimum Hamming distance k+1 and replacement arrays MOA(d,mᵢ,(dᵢ₁,…,dᵢₘᵢ),k) each with minimum distance ≥1, replace nᵢ columns by the i-th array, with 1≤Σnᵢ≤N. The resulting mixed dimensions admit a k-uniform state.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. Expansive replacement rule; hypotheses are on classical arrays, not merely a factorization of d."
+  },
+  {
+    "id": "L-052",
+    "source": "Bryan, Reichstein & Van Raamsdonk, Theorem 1.2 (2017 preprint; 2018 journal)",
+    "statement": "For any tuple d=(d₁,…,dₙ), dᵢ≥2, let F(d)=∏dᵢ+Σ over nonempty subsets I of (−1)^|I| gcd(dᵢ:i∈I)^2. Ordinary strength-one QMOA exists iff F(d)≥0. This is the LME criterion under the double-sum equivalence.",
+    "url": "https://arxiv.org/abs/1708.01645v2",
+    "status": "Source-level catalogue entry; ordinary double-sum QMOA follows from the pure-state equivalence. No independent replay of the source construction or priority claim. Exact criterion for strength one only, not for strength two or higher. LME statement is in Theorem 1.2 and its equivalence to the invariant-theoretic quotient."
+  },
+  {
+    "id": "L-053",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[2],4^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-054",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,4,8^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-055",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[2],9^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-056",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],4^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-057",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[2],4^[2],8^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-058",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[4],9^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-059",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[7]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-060",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],4^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-061",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[2],4^[7]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-062",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[3],4^[3],8^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-063",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[6],9^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-064",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,5,10^[7]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-065",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[7]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-066",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[2],3^[2],6^[6]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-067",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],4^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-068",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],4^[6]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-069",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],4^[4],8^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-070",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[8],9^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-071",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[2],5^[2],10^[6]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-072",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[2],4^[2],12^[6]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-073",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[3],3^[3],6^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-074",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],4): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-075",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],4^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-076",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[5],4^[5],8): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-077",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[10],9): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-078",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[3],5^[3],10^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-079",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[3],4^[3],12^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-080",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],3^[4],6^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-081",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],4^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-082",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],5^[4],10^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-083",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],6^[4],12^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-084",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[4],4^[4],12^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-085",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],3^[2],12^[6]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-086",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[11]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-087",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],4^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-088",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[5],3^[5],6^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-089",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[5],5^[5],10^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-090",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[5],6^[5],12^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-091",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[5],4^[5],12^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-092",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[12]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-093",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[12],4^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-094",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],3^[6],6^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-095",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],5^[6],10^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-096",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],6^[6],12^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-097",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[6],4^[6],12^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-098",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],3^[3],12^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-099",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[13]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-100",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[14],4): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-101",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[7],3^[7],6): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-102",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[12],8^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-103",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[7],5^[7],10): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-104",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[7],6^[7],12): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-105",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[7],4^[7],12): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-106",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[14]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-107",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],3^[8]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-108",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],5^[8]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-109",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],6^[8]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-110",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[8],4^[8]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-111",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],3^[4],12^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-112",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[15]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-113",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[5],5^[5],10^[7]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-114",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[5],6^[5],12^[7]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-115",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[16]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-116",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],5^[6],10^[6]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-117",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],6^[6],12^[6]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-118",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],3^[5],12^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-119",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[17]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-120",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[7],5^[7],10^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-121",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[7],6^[7],12^[5]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-122",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[18]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-123",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],5^[8],10^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-124",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],6^[8],12^[4]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-125",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[12],3^[6],12^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-126",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[19]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-127",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[9],5^[9],10^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-128",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[9],6^[9],12^[3]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-129",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[20]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-130",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],5^[10],10^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-131",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],6^[10],12^[2]): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-132",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[14],3^[7],12): existence reported for strength 3.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-133",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-134",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,5,10^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-135",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[4]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-136",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[3],4^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-137",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2,3,6^[4]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-138",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[2],5^[2],10^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-139",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[2],6,12^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-140",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[2],4^[2],12^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-141",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[5]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-142",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[3],4^[4]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-143",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[2],3^[2],6^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-144",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[4],9^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-145",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[3],5^[3],10): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-146",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[3],4^[3],12): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-147",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[6]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-148",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],4^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-149",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[3],3^[3],6^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-150",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],4,8^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-151",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],6^[2],12^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-152",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],3,12^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-153",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[7]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-154",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],4^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-155",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[4],3^[4],6): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-156",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[8]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-157",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[9],4): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-158",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[7],8^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-159",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[8],9^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-160",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[6],6^[3],12): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-161",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[9]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-162",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[9],4^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-163",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[10]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-164",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],4^[2],8^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-165",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],3^[2],12^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-166",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[11]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-167",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[12],4): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-168",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3^[12],9): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-169",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[12]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-170",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[11],12^[3]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-171",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[13]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-172",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[7],3^[7],6): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-173",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[7],5^[7],10): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-174",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[14]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-175",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[14],8^[2]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-176",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[12],4^[3],8): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-177",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[12],3^[3],12): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-178",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[15]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-179",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],3^[8],6): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-180",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[8],5^[8],10): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-181",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[16]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-182",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[9],3^[9]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-183",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[9],5^[9]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-184",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[17]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-185",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[9],3^[9],6): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-186",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[9],5^[9],10): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-187",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[18]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-188",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],3^[10]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-189",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],5^[10]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-190",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[19]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-191",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],3^[10],6): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-192",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[10],5^[10],10): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-193",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(3,4,12^[20]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-194",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[21],8): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-195",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[11],3^[11]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-196",
+    "source": "Pang, Zhang, Fei & Zheng (2021 preprint v1), Appendix C Table 2",
+    "statement": "(2^[11],5^[11]): existence reported for strength 2.",
+    "url": "https://arxiv.org/abs/2104.14745v1",
+    "status": "Exact published parameter entry; transcribed and checked subsystem count, uniqueness and necessary Schmidt bound. The source construction was not independently rerun; overlaps with families and other sources may occur."
+  },
+  {
+    "id": "L-197",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[8],3): no strength-4 ordinary QMOA; shadow witness S_1=-23/12<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-198",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[2],3^[7]): no strength-4 ordinary QMOA; shadow witness S_1=-25/162<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-199",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[8],4): no strength-4 ordinary QMOA; shadow witness S_1=-7/4<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-200",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[2],3^[6],4): no strength-4 ordinary QMOA; shadow witness S_1=-1/72<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-201",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[10],3): no strength-5 ordinary QMOA; shadow witness S_3=-65/4<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-202",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[10],4): no strength-5 ordinary QMOA; shadow witness S_3=-225/16<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-203",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[12],3): no strength-6 ordinary QMOA; shadow witness S_1=-151/24<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-204",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[2],3^[11]): no strength-6 ordinary QMOA; shadow witness S_1=-217/243<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-205",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2,3^[12]): no strength-6 ordinary QMOA; shadow witness S_1=-158/243<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-206",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[12],4): no strength-6 ordinary QMOA; shadow witness S_1=-185/32<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-207",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[12],4): no strength-6 ordinary QMOA; shadow witness S_1=-77/243<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-208",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[11],4^[2]): no strength-6 ordinary QMOA; shadow witness S_1=-205/972<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-209",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[10],4^[3]): no strength-6 ordinary QMOA; shadow witness S_1=-53/486<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-210",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[12],5): no strength-6 ordinary QMOA; shadow witness S_1=-304/1215<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-211",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[11],5^[2]): no strength-6 ordinary QMOA; shadow witness S_1=-104/1215<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-212",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[12],6): no strength-6 ordinary QMOA; shadow witness S_1=-50/243<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-213",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[12],7): no strength-6 ordinary QMOA; shadow witness S_1=-296/1701<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-214",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[12],8): no strength-6 ordinary QMOA; shadow witness S_1=-73/486<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-215",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[12],9): no strength-6 ordinary QMOA; shadow witness S_1=-32/243<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-216",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2^[2],3^[10],4): no strength-6 ordinary QMOA; shadow witness S_1=-184/243<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-217",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2,3^[11],4): no strength-6 ordinary QMOA; shadow witness S_1=-257/486<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-218",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2,3^[10],4^[2]): no strength-6 ordinary QMOA; shadow witness S_1=-403/972<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-219",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[11],4,5): no strength-6 ordinary QMOA; shadow witness S_1=-179/1215<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-220",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[10],4^[2],5): no strength-6 ordinary QMOA; shadow witness S_1=-233/4860<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-221",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(2,3^[11],5): no strength-6 ordinary QMOA; shadow witness S_1=-554/1215<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
+  },
+  {
+    "id": "L-222",
+    "source": "Shi, Shen, Chen & Zhang (2020 preprint v1; journal 2022), Table 3 and Eq. (6)",
+    "statement": "(3^[11],4,6): no strength-6 ordinary QMOA; shadow witness S_1=-17/162<0.",
+    "url": "https://arxiv.org/abs/2006.04086v1",
+    "status": "Source prohibits a floor(N/2)-uniform pure state. Exact rational shadow-inequality witness independently recomputed. This excludes only this strength or higher; it is not nonexistence at lower strengths."
   }
 ]

@@ -127,3 +127,5 @@ for name in ('METHOD.md', 'CONTRIBUTING.md', 'REVIEW_LOG.md'):
 print("Scope: catalogue structure, ID uniqueness, CSV/JSON agreement, URL syntax, "
       "sitemap local targets and maintenance document presence.")
 print("Does not verify source accessibility, literature claims or originality.")
+
+run('verify_literature_points.py')

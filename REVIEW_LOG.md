@@ -19,3 +19,7 @@ For subsequent updates, include the date, changed IDs, exact source/version, sta
 ## 23 December 2026 — strength-three live increment
 
 Updated QMOA-034 from 93 to all 121 admissible values at q=4 and general exact criterion v₃(q) ≠ 1; added QMOA-040 and QMOA-041 as sufficient ternary branches. [Proof, verification, and scoped coverage](https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md). 81 records (35 literature, 41 ordinary, 5 strengthened). Prior archived and initial catalogue snapshots preserved. No new DOI.
+
+## 23 December 2026 — literature and parameter index expansion
+
+187 additional source-linked literature records (17 rules/families, 144 explicit existence tuples, 26 exact shadow nonexistence tuples); 268 total records. [Primary-source review, limitations and replay](literature-expansion-dec23.md). Previous research entries and frozen snapshots unchanged.
