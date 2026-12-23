@@ -5,7 +5,7 @@
 **A living reference catalogue of published results, literature-derived families, and publicly archived research.**  
 Curated by **gexi** · Initial public snapshot 1.0.0 · 23 December 2026
 
-[Research existence atlas](https://gexi-hub.github.io/QMOA-existence/) · [Research archive](https://github.com/GeXi-hub/QMOA-existence) · [Machine-readable CSV](catalog.csv) · [JSON](catalog.json) · [ORCID](https://orcid.org/0009-0009-3316-5622)
+[Research existence atlas](https://gexi-hub.github.io/QMOA-existence/) · [Research archive](https://github.com/GeXi-hub/QMOA-existence) · [Zenodo research DOI v1.1.0](https://doi.org/10.5281/zenodo.25553970) · [All research versions](https://doi.org/10.5281/zenodo.25553969) · [Machine-readable CSV](catalog.csv) · [JSON](catalog.json) · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
 This survey is intended as a community reference rather than an originality register. It gathers results on ordinary quantum mixed orthogonal array existence under the double-sum definition, including heterogeneous uniform-state and irredundant-array constructions and relevant quantum-code implications. It also indexes the complete public research register of gexi, preserving its evidence boundaries.
 
