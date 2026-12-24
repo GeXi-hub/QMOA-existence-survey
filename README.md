@@ -75,6 +75,10 @@ These entries represent historical published constructions and source-derived pa
 
 **808 live catalogue records** (758 literature, 45 ordinary research, five strengthened). The 2,937 exact literature points remain unchanged. [General recursions and full proofs](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) · [Deduplication and pending review](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-review.md). The three pending refinements are not existence records.
 
+## 25 December second research increment
+
+**820 live catalogue records** (758 literature, 57 ordinary research, five strengthened). The 2,937 indexed literature points are unchanged. [High-strength proofs](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) · [Deduplication and representative ranges](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25b-review.md). Four pending proposals are not confirmed existence records.
+
 ## 1. Literature catalogue
 
 | Record | Parties | Strength | Statement / scope | Classification | Source |
@@ -319,7 +323,7 @@ These entries represent historical published constructions and source-derived pa
 
 ## 2. Public gexi research results
 
-The living register contains 45 ordinary records, including four recovered general recursions and corollaries added on 25 December. The earlier snapshot had 41 ordinary records. The 39 original records remain available in the [frozen V1.1.0 research archive](https://doi.org/10.5281/zenodo.25553970) is indexed below. The source proofs are authoritative; the English summaries are navigation aids, not replacements for exact hypotheses. Attribution remains as in the research register: 32 scoped partial-overlap candidates, 5 internal corollaries, 1 parameter summary, and 1 priority-pending record. No claim of global priority or peer review is made.
+The living register contains 57 ordinary records, including four recovered general recursions and corollaries and 12 high-strength family records added on 25 December. The earlier snapshot had 41 ordinary records. The 39 original records remain available in the [frozen V1.1.0 research archive](https://doi.org/10.5281/zenodo.25553970) is indexed below. The source proofs are authoritative; the English summaries are navigation aids, not replacements for exact hypotheses. Attribution remains as in the research register: 32 scoped partial-overlap candidates, 5 internal corollaries, 1 parameter summary, and 1 priority-pending record. No claim of global priority or peer review is made.
 
 | Record | Parties | Strength | Statement / scope | Classification | Source |
 |---|---|---|---|---|---|
@@ -370,6 +374,19 @@ The living register contains 45 ordinary records, including four recovered gener
 | QMOA-044 | General | 3 | (q^[N−5],(q²)^[5]); (q^[N−5],(q²)^[4],q³) — For q≥2, the first family exists for odd N≥7; the second for even N≥8. Derived from known AME(6,q²) parents and QMOA-042. | Internal corollary | [gexi (2026), 25 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) |
 | QMOA-045 | General | k | (q²,q^(r−1),q^[r+1],(q^r)^[2k−2]) — For prime-power q, k≥3, r≥k−1, q^r≥2k−1 and q≥3 or r even, existence follows from an extended Reed–Solomon AME parent and QMOA-042. | Internal corollary | [gexi (2026), 25 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) |
 
+| QMOA-046 | General | k | (m,a₁,…,aℓ,q^[n]) — For q=p^e, k≥2, n≥2k, ℓ≥1, aᵢ=p^rᵢcᵢ≥2, p∤cᵢ, p^rᵢcᵢ²≤q, and the pairwise coprime monic polynomial/factor conditions in the proof, existence iff 2≤m≤q^(n−2k+2)∏aᵢ. Includes (m,6,9,27^[n]), 4≤n≤10. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-047 | General | k | (m,a,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For q=2^e, e≥4, 10≤a≤q, existence for 2≤m≤4q^L (sufficient only). | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-048 | General | k | (m,a,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For q=4^e, e≥2, a=14+8u+12v≤q, u,v≥0 integers, existence for 2≤m≤5q^L (sufficient only). | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-049 | General | k | (m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power s, q=s^e, e≥2, 2≤d≤s, existence for 2≤m≤2sq^L; iff in that interval for d=2. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-050 | General | k | (m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power t≥3, s=t^(2u), u≥1, q=s^e, e≥2, 2≤d≤t, existence iff 2≤m≤dsq^L. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-051 | General | k | (m,3s,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=3^r, r≥1, q=s^e, e≥2, existence iff 2≤m≤3sq^L. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-052 | General | k | (m,3s,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power s≥3, q=s^e, either e≥3 and s≥9, or e≥4, existence iff 2≤m≤3sq^L. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-053 | General | k | (m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power s, q=s^e, e≥2, 2≤d≤s, existence iff 2≤m≤dsq^L if s even and n≤2q/s, s odd and n≤q/s+1, or k=2 and n≤2q/s. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-054 | General | k | (m,3s,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=p^r≥3, q=s^e, e≥2, existence iff 2≤m≤3sq^L when p≥5, r odd, n≤q/p; or p=2, r≡2 mod 4, n≤q/4 (latter included in QMOA-055). | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-055 | General | k | (m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=2^r, q=s^e, e≥2, binary V≤F_s containing 1 with dim b, U=(x↦x^(2^(r−1))+x)(V), w=dim span{xy:x,y∈U}, 2≤d≤2^b, n≤min(q−1,q/2^w), existence iff 2≤m≤dsq^L. Includes d=3, n≤q/2 for s≥4 and two corollaries. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-056 | General | k | (m,2^bs,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=2^r, q=s^e, e≥2, 2≤b≤r, n≤min(q−1,q/2^(b−2)), existence iff 2≤m≤2^bsq^L. In particular d=4 allows n≤q−1. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-057 | 10 | 4 | (m,5d,25^[8]) — For integer 2≤d≤5, existence iff 2≤m≤3125d, including d=3 and 4 with upper endpoints 9375 and 12500. Corrected phase includes the essential αᵢc term. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+
 ## 3. Strengthened properties (separate)
 
 The following five records concern additional constraints on bases, support, row orthogonality and uniformity. They are not independent ordinary existence families.
@@ -384,7 +401,7 @@ The following five records concern additional constraints on bases, support, row
 
 ## References, coverage and citation
 
-- [Theorem-by-theorem coverage review](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html) links all 45 ordinary and five strengthened records to relevant literature and remaining priority questions. [Automated overlap checks](https://github.com/GeXi-hub/QMOA-existence-survey/actions) screen indexed parameters when the catalogue changes; a nonmatch is not a priority finding.
+- [Theorem-by-theorem coverage review](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html) links all 57 ordinary and five strengthened records to relevant literature and remaining priority questions. [Automated overlap checks](https://github.com/GeXi-hub/QMOA-existence-survey/actions) screen indexed parameters when the catalogue changes; a nonmatch is not a priority finding.
 
 - [Original literature-source notes](literature-source-notes.json) retain the source review's precise classifications and qualifications.
 - [Research archive references](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/references.md), [theorem-level audit](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/theorem-audit.csv), and [source ZIP](https://github.com/GeXi-hub/QMOA-existence/releases/tag/v1.1.0).

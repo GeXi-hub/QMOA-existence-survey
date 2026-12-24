@@ -60,3 +60,7 @@ No new research version or DOI; cite the source paper for literature results and
 ## 25 December 2026 — research increment
 
 808 catalogue records; 758 literature, 45 ordinary research and five strengthened. [Recursions and proofs](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) · [Deduplication and pending review](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-review.md). The previous 2,937 source-indexed literature points remain unchanged.
+
+## 25 December 2026 — second research increment
+
+820 catalogue records; 758 literature, 57 ordinary research and five strengthened. [High-strength proofs](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) · [Deduplication and representative ranges](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25b-review.md). Existing literature point evidence unchanged.

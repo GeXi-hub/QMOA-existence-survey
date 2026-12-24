@@ -2,10 +2,10 @@
 
 Finite literature index versus explicitly implemented statement predicates; no proof, full literature or priority audit.
 
-Literature points: 2937 · Research records: 45
+Literature points: 2937 · Research records: 57
 
 Literature input SHA-256: `90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10`
-Research input SHA-256: `9e97c39f912552a1c3e56a44516fd37f190e1372eba662cacd6600dfdc00a092`
+Research input SHA-256: `345b07839674e391812640aecde2dcbd8c666f97e0944092e2385762cc554177`
 
 | Research ID | Matching points/strengths | Potential conflicts | Other-strength candidates | Status |
 |---|---:|---:|---:|---|
@@ -54,6 +54,18 @@ Research input SHA-256: `9e97c39f912552a1c3e56a44516fd37f190e1372eba662cacd6600d
 | QMOA-043 | 0 | 0 | 0 | review_required |
 | QMOA-044 | 0 | 0 | 0 | review_required |
 | QMOA-045 | 0 | 0 | 0 | review_required |
+| QMOA-046 | 0 | 0 | 0 | review_required |
+| QMOA-047 | 0 | 0 | 0 | review_required |
+| QMOA-048 | 0 | 0 | 0 | review_required |
+| QMOA-049 | 0 | 0 | 0 | review_required |
+| QMOA-050 | 0 | 0 | 0 | review_required |
+| QMOA-051 | 0 | 0 | 0 | review_required |
+| QMOA-052 | 0 | 0 | 0 | review_required |
+| QMOA-053 | 0 | 0 | 0 | review_required |
+| QMOA-054 | 0 | 0 | 0 | review_required |
+| QMOA-055 | 0 | 0 | 0 | review_required |
+| QMOA-056 | 0 | 0 | 0 | review_required |
+| QMOA-057 | 0 | 0 | 0 | review_required |
 
 A confirmed match means exact dimension-multiset membership under the coded sufficient hypotheses and matching or higher literature strength. Source-reported evidence and derived/replayed evidence are retained separately. An unmatched row does not establish novelty, nonexistence or completeness.
 
@@ -339,3 +351,15 @@ A confirmed match means exact dimension-multiset membership under the coded suff
 - QMOA-043: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
 - QMOA-044: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
 - QMOA-045: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-046: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-047: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-048: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-049: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-050: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-051: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-052: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-053: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-054: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-055: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-056: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-057: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).

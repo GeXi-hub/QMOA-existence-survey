@@ -602,6 +602,162 @@
         "L-755"
       ],
       "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md"
+    },
+    {
+      "id": "QMOA-046",
+      "title": "Coprime polynomial encoding with mixed auxiliary dimensions",
+      "known_scope": "General coprime-polynomial methods (QMOA-026) and published layered rank methods overlap on prime-power cases. The new criterion allows additional coprime factors via phase encoding.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-047",
+      "title": "Binary four-column phase construction",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-048",
+      "title": "Five-column phase construction and row concatenation",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-049",
+      "title": "Subfield two-block construction",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-050",
+      "title": "Alternating form over a subfield",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-051",
+      "title": "Ternary characteristic complete three-block range",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-052",
+      "title": "Additive direct-sum three-block construction",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-053",
+      "title": "Two evaluation projection values",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-054",
+      "title": "Restricted projection for odd extension degree",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-055",
+      "title": "Binary trace-subspace full-range theorem",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-056",
+      "title": "Binary anti-diagonal full-range theorem",
+      "known_scope": "Related heterogeneous-state constructions and layered rank criteria. Earlier research QMOA-024/026/027/028 may cover special cases.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-057",
+      "title": "Ten-party strength-four q=25 classification",
+      "known_scope": "QMOA-049 covers d=2. d=5 is a one-variable family; literature overlap needs separate checking. The corrected phase construction covers d=3,4.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
     }
   ]
 }

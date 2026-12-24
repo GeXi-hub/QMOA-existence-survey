@@ -39,3 +39,7 @@ Four literature/source-dependency records L-755–L-758; 2,245 incremental exact
 ## 25 December 2026
 
 Added QMOA-042–045 as recovered research records. Results 1–4 already registered; proposed ternary improvements 5–7 excluded from established existence pending full review. No changes to literature source records.
+
+## 25 December 2026 (second increment)
+
+Added QMOA-046–057 as recovered high-strength research records. Three prior results already registered; four broad proposals remain excluded pending review. Five corollaries and two strengthened cases included with parent proofs. No changes to literature source records.

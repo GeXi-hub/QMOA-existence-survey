@@ -8886,5 +8886,137 @@
     "statement": "(q²,q^(r−1),q^[r+1],(q^r)^[2k−2]) — For prime-power q, k≥3, r≥k−1, q^r≥2k−1 and q≥3 or r even, existence follows from an extended Reed–Solomon AME parent and QMOA-042.",
     "url": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md",
     "qualification": "Recovered earlier result; ordinary double-sum existence. Conditional hypotheses and internal derivations retained. No global priority certification. See the proof note."
+  },
+  {
+    "id": "QMOA-046",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,a₁,…,aℓ,q^[n]) — For q=p^e, k≥2, n≥2k, ℓ≥1, aᵢ=p^rᵢcᵢ≥2, p∤cᵢ, p^rᵢcᵢ²≤q, and the pairwise coprime monic polynomial/factor conditions in the proof, existence iff 2≤m≤q^(n−2k+2)∏aᵢ. Includes (m,6,9,27^[n]), 4≤n≤10.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-047",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,a,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For q=2^e, e≥4, 10≤a≤q, existence for 2≤m≤4q^L (sufficient only).",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-048",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,a,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For q=4^e, e≥2, a=14+8u+12v≤q, u,v≥0 integers, existence for 2≤m≤5q^L (sufficient only).",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-049",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power s, q=s^e, e≥2, 2≤d≤s, existence for 2≤m≤2sq^L; iff in that interval for d=2.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-050",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power t≥3, s=t^(2u), u≥1, q=s^e, e≥2, 2≤d≤t, existence iff 2≤m≤dsq^L.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-051",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,3s,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=3^r, r≥1, q=s^e, e≥2, existence iff 2≤m≤3sq^L.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-052",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,3s,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power s≥3, q=s^e, either e≥3 and s≥9, or e≥4, existence iff 2≤m≤3sq^L.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-053",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power s, q=s^e, e≥2, 2≤d≤s, existence iff 2≤m≤dsq^L if s even and n≤2q/s, s odd and n≤q/s+1, or k=2 and n≤2q/s.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-054",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,3s,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=p^r≥3, q=s^e, e≥2, existence iff 2≤m≤3sq^L when p≥5, r odd, n≤q/p; or p=2, r≡2 mod 4, n≤q/4 (latter included in QMOA-055).",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-055",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=2^r, q=s^e, e≥2, binary V≤F_s containing 1 with dim b, U=(x↦x^(2^(r−1))+x)(V), w=dim span{xy:x,y∈U}, 2≤d≤2^b, n≤min(q−1,q/2^w), existence iff 2≤m≤dsq^L. Includes d=3, n≤q/2 for s≥4 and two corollaries.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-056",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,2^bs,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=2^r, q=s^e, e≥2, 2≤b≤r, n≤min(q−1,q/2^(b−2)), existence iff 2≤m≤2^bsq^L. In particular d=4 allows n≤q−1.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-057",
+    "origin": "gexi live research increment",
+    "parties": "10",
+    "strength": "4",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December second live increment",
+    "statement": "(m,5d,25^[8]) — For integer 2≤d≤5, existence iff 2≤m≤3125d, including d=3 and 4 with upper endpoints 9375 and 12500. Corrected phase includes the essential αᵢc term.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
+    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
   }
 ]
