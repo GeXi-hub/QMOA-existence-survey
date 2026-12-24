@@ -2,10 +2,10 @@
 
 Finite literature index versus explicitly implemented statement predicates; no proof, full literature or priority audit.
 
-Literature points: 2937 · Research records: 41
+Literature points: 2937 · Research records: 45
 
 Literature input SHA-256: `90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10`
-Research input SHA-256: `274fcb3396f40cbd4943f50b6d19114364e751233fdb6bc57aeb26033d1a86f3`
+Research input SHA-256: `9e97c39f912552a1c3e56a44516fd37f190e1372eba662cacd6600dfdc00a092`
 
 | Research ID | Matching points/strengths | Potential conflicts | Other-strength candidates | Status |
 |---|---:|---:|---:|---|
@@ -50,6 +50,10 @@ Research input SHA-256: `274fcb3396f40cbd4943f50b6d19114364e751233fdb6bc57aeb260
 | QMOA-039 | 0 | 0 | 0 | no_match_in_screened_points |
 | QMOA-040 | 0 | 0 | 0 | no_match_in_screened_points |
 | QMOA-041 | 0 | 0 | 0 | no_match_in_screened_points |
+| QMOA-042 | 0 | 0 | 0 | review_required |
+| QMOA-043 | 0 | 0 | 0 | review_required |
+| QMOA-044 | 0 | 0 | 0 | review_required |
+| QMOA-045 | 0 | 0 | 0 | review_required |
 
 A confirmed match means exact dimension-multiset membership under the coded sufficient hypotheses and matching or higher literature strength. Source-reported evidence and derived/replayed evidence are retained separately. An unmatched row does not establish novelty, nonexistence or completeness.
 
@@ -331,3 +335,7 @@ A confirmed match means exact dimension-multiset membership under the coded suff
 - QMOA-032: Predicate not automated: full C(k,M) size hypotheses (0 tuple-shape candidates).
 - QMOA-038: Predicate not automated: six-party cross-trace family witness (0 tuple-shape candidates).
 - QMOA-040: explicit ranges plus finite sumset, not nonexistence outside.
+- QMOA-042: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-043: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-044: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).
+- QMOA-045: Unrecognized or changed register statement; predicate not applied. (0 tuple-shape candidates).

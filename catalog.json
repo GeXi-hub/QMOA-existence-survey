@@ -8842,5 +8842,49 @@
     "statement": "For non-prime-power d≥6, homogeneous three-uniform states on N=8 and N≥12 parties follow from irredundant orthogonal arrays. This supplies the 12-level parent in Example 5 of the 2021 paper.",
     "url": "https://doi.org/10.1038/s41534-019-0165-8",
     "qualification": "Source parent existence; does not assert nonexistence outside the listed range. See its Table 1 and Table 3. The parent is not a heterogeneous QMOA result itself, but is retained as a construction dependency."
+  },
+  {
+    "id": "QMOA-042",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December live increment",
+    "statement": "(a,bq^r,d₃,…) → (aq,bq,q^[r],d₃,…) — For integers k≥2, q≥2, r≥k−1, a≥2, b≥1 with q≥3 or r even: a k-uniform input on the left implies a k-uniform state on the right. QMOA exists for every positive R; sufficient conditional transformation.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md",
+    "qualification": "Recovered earlier result; ordinary double-sum existence. Conditional hypotheses and internal derivations retained. No global priority certification. See the proof note."
+  },
+  {
+    "id": "QMOA-043",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "2",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December live increment",
+    "statement": "(a,q,d₃,…) → (aq²,q,q,q,d₃,…) — For a,q,dᵢ≥2, a two-uniform input on the left implies a two-uniform state on the right. For q≥3 this follows twice from QMOA-042; the direct permutation also handles q=2.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md",
+    "qualification": "Recovered earlier result; ordinary double-sum existence. Conditional hypotheses and internal derivations retained. No global priority certification. See the proof note."
+  },
+  {
+    "id": "QMOA-044",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "3",
+    "classification": "Internal corollary",
+    "source": "gexi (2026), 25 December live increment",
+    "statement": "(q^[N−5],(q²)^[5]); (q^[N−5],(q²)^[4],q³) — For q≥2, the first family exists for odd N≥7; the second for even N≥8. Derived from known AME(6,q²) parents and QMOA-042.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md",
+    "qualification": "Recovered earlier result; ordinary double-sum existence. Conditional hypotheses and internal derivations retained. No global priority certification. See the proof note."
+  },
+  {
+    "id": "QMOA-045",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Internal corollary",
+    "source": "gexi (2026), 25 December live increment",
+    "statement": "(q²,q^(r−1),q^[r+1],(q^r)^[2k−2]) — For prime-power q, k≥3, r≥k−1, q^r≥2k−1 and q≥3 or r even, existence follows from an extended Reed–Solomon AME parent and QMOA-042.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md",
+    "qualification": "Recovered earlier result; ordinary double-sum existence. Conditional hypotheses and internal derivations retained. No global priority certification. See the proof note."
   }
 ]

@@ -71,6 +71,10 @@ These entries represent historical published constructions and source-derived pa
 
 [Specialized manual review of four complex research records](manual-coverage.md): includes exact source-method comparison cases, 51 stored graph matrices and independent replay of 3,150 cut ranks. Theorems and proof materials are unchanged; only the literature coverage annotations have been refined.
 
+## 25 December research increment
+
+**808 live catalogue records** (758 literature, 45 ordinary research, five strengthened). The 2,937 exact literature points remain unchanged. [General recursions and full proofs](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) · [Deduplication and pending review](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-review.md). The three pending refinements are not existence records.
+
 ## 1. Literature catalogue
 
 | Record | Parties | Strength | Statement / scope | Classification | Source |
@@ -315,7 +319,7 @@ These entries represent historical published constructions and source-derived pa
 
 ## 2. Public gexi research results
 
-The living register contains 41 ordinary records, including an expanded QMOA-034 and two new live records. The 39 original records remain available in the [frozen V1.1.0 research archive](https://doi.org/10.5281/zenodo.25553970) is indexed below. The source proofs are authoritative; the English summaries are navigation aids, not replacements for exact hypotheses. Attribution remains as in the research register: 32 scoped partial-overlap candidates, 5 internal corollaries, 1 parameter summary, and 1 priority-pending record. No claim of global priority or peer review is made.
+The living register contains 45 ordinary records, including four recovered general recursions and corollaries added on 25 December. The earlier snapshot had 41 ordinary records. The 39 original records remain available in the [frozen V1.1.0 research archive](https://doi.org/10.5281/zenodo.25553970) is indexed below. The source proofs are authoritative; the English summaries are navigation aids, not replacements for exact hypotheses. Attribution remains as in the research register: 32 scoped partial-overlap candidates, 5 internal corollaries, 1 parameter summary, and 1 priority-pending record. No claim of global priority or peer review is made.
 
 | Record | Parties | Strength | Statement / scope | Classification | Source |
 |---|---|---|---|---|---|
@@ -361,6 +365,11 @@ The living register contains 41 ordinary records, including an expanded QMOA-034
 | QMOA-040 | 7 | 3 | (m,4q,4q,4q,8q,8q,8q) — For q = 3t, t ≥ 4 and 3 ∤ t, existence holds for 8 ≤ m ≤ 8q²−204 or 72 ≤ m ≤ 8q² with 9 \| m; the explicit finite sumset adds further upper-end values. At most 111 admissible values per q remain undecided by these constructions. | Scoped candidate / overlap | [gexi (2026), 23 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md) |
 | QMOA-041 | 7 | 3 | (m,24,24,24,48,48,48) — Existence for m = 8(a+3b+9c), a,b,c nonnegative integers with 1 ≤ a+b+c ≤ 4 (26 distinct values). Sufficient conditions only. | Scoped candidate / overlap | [gexi (2026), 23 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md) |
 
+| QMOA-042 | General | k | (a,bq^r,d₃,…) → (aq,bq,q^[r],d₃,…) — For integers k≥2, q≥2, r≥k−1, a≥2, b≥1 with q≥3 or r even: a k-uniform input on the left implies a k-uniform state on the right. QMOA exists for every positive R; sufficient conditional transformation. | Priority pending | [gexi (2026), 25 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) |
+| QMOA-043 | General | 2 | (a,q,d₃,…) → (aq²,q,q,q,d₃,…) — For a,q,dᵢ≥2, a two-uniform input on the left implies a two-uniform state on the right. For q≥3 this follows twice from QMOA-042; the direct permutation also handles q=2. | Priority pending | [gexi (2026), 25 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) |
+| QMOA-044 | General | 3 | (q^[N−5],(q²)^[5]); (q^[N−5],(q²)^[4],q³) — For q≥2, the first family exists for odd N≥7; the second for even N≥8. Derived from known AME(6,q²) parents and QMOA-042. | Internal corollary | [gexi (2026), 25 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) |
+| QMOA-045 | General | k | (q²,q^(r−1),q^[r+1],(q^r)^[2k−2]) — For prime-power q, k≥3, r≥k−1, q^r≥2k−1 and q≥3 or r even, existence follows from an extended Reed–Solomon AME parent and QMOA-042. | Internal corollary | [gexi (2026), 25 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) |
+
 ## 3. Strengthened properties (separate)
 
 The following five records concern additional constraints on bases, support, row orthogonality and uniformity. They are not independent ordinary existence families.
@@ -375,7 +384,7 @@ The following five records concern additional constraints on bases, support, row
 
 ## References, coverage and citation
 
-- [Theorem-by-theorem coverage review](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html) links all 41 ordinary and five strengthened records to relevant literature and remaining priority questions. [Automated overlap checks](https://github.com/GeXi-hub/QMOA-existence-survey/actions) screen indexed parameters when the catalogue changes; a nonmatch is not a priority finding.
+- [Theorem-by-theorem coverage review](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html) links all 45 ordinary and five strengthened records to relevant literature and remaining priority questions. [Automated overlap checks](https://github.com/GeXi-hub/QMOA-existence-survey/actions) screen indexed parameters when the catalogue changes; a nonmatch is not a priority finding.
 
 - [Original literature-source notes](literature-source-notes.json) retain the source review's precise classifications and qualifications.
 - [Research archive references](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/references.md), [theorem-level audit](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/theorem-audit.csv), and [source ZIP](https://github.com/GeXi-hub/QMOA-existence/releases/tag/v1.1.0).

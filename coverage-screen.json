@@ -1,8 +1,8 @@
 {
   "point_records": 2937,
   "points_sha256": "90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10",
-  "research_records": 41,
-  "research_sha256": "274fcb3396f40cbd4943f50b6d19114364e751233fdb6bc57aeb26033d1a86f3",
+  "research_records": 45,
+  "research_sha256": "9e97c39f912552a1c3e56a44516fd37f190e1372eba662cacd6600dfdc00a092",
   "results": {
     "QMOA-001": {
       "candidate_needing_review": [],
@@ -4795,6 +4795,34 @@
       "potential_conflicts": [],
       "reason": "Point membership only; unmatched parameters, unscreened literature and omitted predicates remain unresolved. No novelty or priority inference.",
       "status": "no_match_in_screened_points"
+    },
+    "QMOA-042": {
+      "candidate_needing_review": [],
+      "confirmed_matches": [],
+      "potential_conflicts": [],
+      "reason": "Unrecognized or changed register statement; predicate not applied.",
+      "status": "review_required"
+    },
+    "QMOA-043": {
+      "candidate_needing_review": [],
+      "confirmed_matches": [],
+      "potential_conflicts": [],
+      "reason": "Unrecognized or changed register statement; predicate not applied.",
+      "status": "review_required"
+    },
+    "QMOA-044": {
+      "candidate_needing_review": [],
+      "confirmed_matches": [],
+      "potential_conflicts": [],
+      "reason": "Unrecognized or changed register statement; predicate not applied.",
+      "status": "review_required"
+    },
+    "QMOA-045": {
+      "candidate_needing_review": [],
+      "confirmed_matches": [],
+      "potential_conflicts": [],
+      "reason": "Unrecognized or changed register statement; predicate not applied.",
+      "status": "review_required"
     }
   },
   "schema_version": 1,

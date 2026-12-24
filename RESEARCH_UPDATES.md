@@ -56,3 +56,7 @@ Suggested compilation citation: gexi (2026). *QMOA Existence Survey: 23 December
 - [Machine-readable point screening snapshot](https://github.com/GeXi-hub/QMOA-existence-survey/blob/ed799a31ac56b53f3544ef11ada271a0e6fcd968/coverage-screen.json) and [verification program](https://github.com/GeXi-hub/QMOA-existence-survey/blob/ed799a31ac56b53f3544ef11ada271a0e6fcd968/verify_manual_coverage.py).
 
 No new research version or DOI; cite the source paper for literature results and retain the prior research DOI unchanged.
+
+## 25 December 2026 — research increment
+
+808 catalogue records; 758 literature, 45 ordinary research and five strengthened. [Recursions and proofs](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) · [Deduplication and pending review](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-review.md). The previous 2,937 source-indexed literature points remain unchanged.

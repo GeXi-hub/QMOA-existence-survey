@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-25",
   "scope": "Curated prior review, third-round point-index comparison, and specialized manual review. Not exhaustive worldwide coverage.",
   "records": [
     {
@@ -550,6 +550,58 @@
         "L-031"
       ],
       "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/seven-strengthened.md"
+    },
+    {
+      "id": "QMOA-042",
+      "title": "Strength-preserving uniform-state recursion",
+      "known_scope": "Related isometric encoding, heterogeneous state construction and matrix methods; input existence is required.",
+      "remaining_scope": "No exhaustive priority check; separate direct statements and method-derived instances. Manual review of the complete conditional transformation is required.",
+      "source_ids": [
+        "L-032",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md"
+    },
+    {
+      "id": "QMOA-043",
+      "title": "Two-uniform recursion for all integer local dimensions",
+      "known_scope": "Related isometric encoding, heterogeneous state construction and matrix methods; input existence is required. For q≥3, two applications of QMOA-042 suffice.",
+      "remaining_scope": "No exhaustive priority check; separate direct statements and method-derived instances. Manual review of the complete conditional transformation is required.",
+      "source_ids": [
+        "L-032",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md"
+    },
+    {
+      "id": "QMOA-044",
+      "title": "Three-uniform families for every integer q",
+      "known_scope": "Derived from QMOA-042 and known AME parents; other literature methods may cover individual instances.",
+      "remaining_scope": "Internal corollary, not an independent originality claim; additional tuple-level literature overlap may occur.",
+      "source_ids": [
+        "L-032",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md"
+    },
+    {
+      "id": "QMOA-045",
+      "title": "Higher-strength family by recursion",
+      "known_scope": "Derived from QMOA-042 and known AME parents; other literature methods may cover individual instances.",
+      "remaining_scope": "Internal corollary, not an independent originality claim; additional tuple-level literature overlap may occur.",
+      "source_ids": [
+        "L-032",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md"
     }
   ]
 }

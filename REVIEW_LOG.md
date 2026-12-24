@@ -35,3 +35,7 @@ Four literature/source-dependency records L-755–L-758; 2,245 incremental exact
 ## 23 December 2026 — specialized research coverage audit
 
 [Manual review](manual-coverage.md) of QMOA-028, 031, 032 and 038: 36 of 45 prime-layer-balanced m in the representative Q=5904 case now have explicit Feng-criterion witnesses; all 25 balanced m in Q=432 sample are method-derived, compared with 20 in the previous AG comparison. All 51 graph matrix certificates replayed across 3,150 cuts. This refines method coverage, not an explicit same-parameter priority classification. Theorems retain their stated hypotheses.
+
+## 25 December 2026
+
+Added QMOA-042–045 as recovered research records. Results 1–4 already registered; proposed ternary improvements 5–7 excluded from established existence pending full review. No changes to literature source records.
