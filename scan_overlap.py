@@ -161,9 +161,107 @@ def five(i,ds):
             if any(h%2==0 and c//h>=3 and (c//h)%2 and is_pp(h) and h>=4 for h in divs(c)):return True
     return False
 
+def conditional_parents(i,ds,k):
+    """Reverse the transformation, retaining multiplicities and all side conditions."""
+    N=len(ds)
+    if i==42:
+        for q in sorted(set(ds)):
+            for r in range(k-1,N-2*k+1):
+                if q==2 and r%2:continue
+                for _,tail in ((Q,t) for Q,t in equal_tail(ds,r) if Q==q):
+                    for aq,bq in set(itertools.permutations(tail,2)):
+                        if aq%q or bq%q or aq<2*q or bq<q:continue
+                        rem=tail.copy();rem.remove(aq);rem.remove(bq)
+                        yield tuple(sorted([aq//q,(bq//q)*q**r]+rem))
+    if i==43 and k==2 and N>=6:
+        for q,tail in equal_tail(ds,3):
+            for aq2 in set(tail):
+                if aq2%(q*q) or aq2<2*q*q:continue
+                rem=tail.copy();rem.remove(aq2)
+                yield tuple(sorted([aq2//(q*q),q]+rem))
+
+def core_aux(ds,k,min_aux=1):
+    """Enumerate assignments; repeated or equal roles are not assumed distinct."""
+    N=len(ds)
+    for q in sorted(set(ds)):
+        if not is_pp(q):continue
+        for n in range(2*k,min(ds.count(q),N-min_aux-1)+1):
+            tail=list(ds)
+            for _ in range(n):tail.remove(q)
+            for m in sorted(set(tail)):
+                aa=tail.copy();aa.remove(m)
+                yield q,n,m,aa
+
+def poly046(q,n,m,aa,k):
+    p,e=next(iter(factor(q).items()))
+    if m>q**(n-2*k+2)*math.prod(aa):return False
+    if q==27 and sorted(aa)==[6,9] and 4<=n<=10:return True # explicit source witness
+    counts=collections.Counter({e:n})
+    for a in aa:
+        r=factor(a).get(p,0);c=a//p**r
+        if p**r*c*c>q:return False
+        s=0
+        while p**s<c*c:s+=1
+        if r+s>e:return False
+        # Each Q is a product of distinct irreducibles of degrees r,s, D of degree r.
+        # This is sufficient, not necessary; e.g. repeated factors in one modulus are allowed by the theorem.
+        for t in (r,s):
+            if t:counts[t]+=1
+    return all(v<=irred(p,t) for t,v in counts.items())
+
+def high_strength(i,ds,k):
+    N=len(ds)
+    if i==44:
+        if k!=3:return False
+        for q in set(ds):
+            if N>=7 and N%2 and ds==tuple(sorted([q]*(N-5)+[q*q]*5)):return True
+            if N>=8 and N%2==0 and ds==tuple(sorted([q]*(N-5)+[q*q]*4+[q**3])):return True
+        return False
+    if i==45:
+        r=N-2*k-1
+        if k<3 or r<k-1:return False
+        for q in set(ds):
+            if is_pp(q) and (q>=3 or r%2==0) and q**r>=2*k-1 and ds==tuple(sorted([q*q,q**(r-1)]+[q]*(r+1)+[q**r]*(2*k-2))):return True
+        return False
+    if i==46:
+        return any(poly046(q,n,m,aa,k) for q,n,m,aa in core_aux(ds,k))
+    if i==57:
+        return k==4 and N==10 and any(q==25 and any(a%5==0 and 2<=a//5<=5 and 2<=m<=3125*(a//5) for a,m in (tuple(tail),tuple(reversed(tail)))) for q,tail in equal_tail(ds,8))
+    n=N-2
+    if n<2*k:return False
+    for q,tail in equal_tail(ds,n):
+        if not is_pp(q) or n>q-1:continue
+        p,E=next(iter(factor(q).items()));L=n-2*k+2
+        for a,m in (tuple(tail),tuple(reversed(tail))):
+            if i==47 and p==2 and E>=4 and 10<=a<=q and m<=4*q**L:return True
+            if i==48 and p==2 and E>=4 and E%2==0 and 14<=a<=q and any((a-14-8*u)%12==0 for u in range((a-14)//8+1)) and m<=5*q**L:return True
+            if i in (47,48):continue
+            for r in divs(E):
+                if r>=E:continue
+                s=p**r;e=E//r
+                if a%s or not 2<=a//s<=s:continue
+                d=a//s
+                if i==49 and m<=2*s*q**L:return True
+                if m>a*q**L:continue
+                if i==50 and any(r%(2*v)==0 and p**v>=max(3,d) for v in divs(r)):return True
+                if i==51 and p==3 and d==3:return True
+                if i==52 and d==3 and s>=3 and ((e>=3 and s>=9) or e>=4):return True
+                if i==53 and ((s%2==0 and n*s<=2*q) or (s%2 and n<=q//s+1) or (k==2 and n*s<=2*q)):return True
+                if i==54 and d==3 and ((p>=5 and r%2 and n*p<=q) or (p==2 and r%4==2 and n*4<=q)):return True
+                if i==55 and p==2:
+                    b=(d-1).bit_length()
+                    # Corollaries 4 and 5 give explicit valid V without field search.
+                    if b<=r and n*2**(b*(b-1)//2)<=q:return True
+                    if any(u<r and d<=2**(u+1) and n*2**u<=q for u in divs(r)):return True
+                if i==56 and p==2 and is_pp(d) and d&(d-1)==0:
+                    b=d.bit_length()-1
+                    if 2<=b<=r and n*2**(b-2)<=q:return True
+    return False
+
 def supported(i,ds,k):
     if k<2:return False
     N=len(ds)
+    if 44<=i<=57:return high_strength(i,ds,k)
     if i==1:
         return N==4 and len(set(ds))==1 and ds[0]>=3 or N==5 and any((q>=3 and 2<=r[0]<=q*q) or (q==2 and r[0] in (2,4)) for q,r in equal_tail(ds,4))
     if i in range(2,22):return N==5 and five(i,ds)
@@ -247,7 +345,14 @@ def signature(row):
 # Explicitly reviewed source-register fingerprints prevent silently applying old
 # predicates to changed statements. Update after checking the changed proof.
 FINGERPRINTS={'QMOA-001': '2b5b0c652ceb6c880a89217d9374daedaf2d49d2b5eb089c7505dc84cc20a5d7', 'QMOA-002': 'e40bee7020c49953c90d9460d5593ec6981e9b01f4d8ea8d12a612213953fd7b', 'QMOA-003': 'caae32d6233a2c72718b92e6279c6c47b5e630bb506fcd4e8716d780e948d215', 'QMOA-004': 'a1a967a99ce01723e882b8a764a64d124ebccef7fc7a0bdc10653720bcdfc3b6', 'QMOA-005': 'a23c4b4f8b8986d95f0b09bca1d4c95fd6535e9c12bb3630a51d616725316dae', 'QMOA-006': 'a0d79be45247b228a46d815d6a4538fbca892948fa67c106c9ea3cd2f997e5c3', 'QMOA-007': '2f0684111cb13981395eaa1d543aa58d37d4ba702b105c144e66f3504bb68f85', 'QMOA-008': '6682ecc3a01a37cbbfdb28f33efbfba13e42b85f54e160ed74da8da773201dcb', 'QMOA-009': '65e77c7469d4c1e02cd2a5585280bcc80005eb0ca9563c42ec93314e3d21edbf', 'QMOA-010': '2b70fd86fbcff724d85c05aa0edddfe2180bf829161a47222717c7fb5480f875', 'QMOA-011': '8d7cb7841e6adcb3902ca8e1f0f3c15ebabbceb465dc888ecb12be37b6111441', 'QMOA-012': 'd2bf7aed7962432e471110117a680374a0f8faadf57dcbf4dc440e9c11a86f48', 'QMOA-013': '974df5698042eb81b9125f17146bc76fdad42fcfec7e733c819ba375e91441dc', 'QMOA-014': 'fa7a74aee3839542682adaa6553265ce83920e4760d3ac08c7abb9f42fa044b9', 'QMOA-015': '7d3aa9b0111a543220d1d4cdb8890acd8c7cf49fd0a05ef9f388dda4160a8e75', 'QMOA-016': '3e88619578be2f1f7f01466772b3288a57b3718ff2d8317f07c7727b0d9cc97e', 'QMOA-017': '9d67c4bb95e52428e8e6e6620d6faef0244e51918481c63e3a1bd088e76a060d', 'QMOA-018': 'e1eb73aef0eccc14756ecd5197adc0e33525661adf80fe1053849415ce636c73', 'QMOA-019': 'b4f824a118e73b91bd6560107763de78c8ee3a062b295bcbb66fd619f45851a9', 'QMOA-020': 'c83ea0dad8689e980e3ab8d6dafc5434c81cfc0fc5aa855064032b3e012f306c', 'QMOA-021': '4d269e72610c8e1997d355795501423df5dbc31525263de2a548bb95bf9b8226', 'QMOA-022': 'fae8f3f623c2a25be4e1e44739e917675176349f96781b6daebdb844285bad7b', 'QMOA-023': 'fb682d0d0bad5aed9eacd101f5f1e50238f8e213a95aec9cc6bc6379468828a6', 'QMOA-024': '6383fc5b29350d9dc601953b4d78c75196d1a901095707bd12216e4888500ad3', 'QMOA-025': 'c1957e58ac2222b2e7c7103f65711e176ab158b9e3f8d66b2dd9cf5da769d6dc', 'QMOA-026': '9e3b60ba1362ffb674f1973758dad83f1e89ff8d8cdbe5d60174239784cf38e0', 'QMOA-027': '9683d848510e84398bf83a2fdbff12a3fdf41033abe65e0b649260bf5f22181d', 'QMOA-028': '15d102bb425a101e5c57be992670423f1aa1d14b74bf91772c49ea0519d1ab5c', 'QMOA-029': '5e0eca46e1234781b021807f98dcdb58bfdba6ee23989779121052358745b61c', 'QMOA-030': 'bd9107670e5e7af7c42f93c481bb8d0e914b1de245c5af40ddd522397298888a', 'QMOA-031': 'ef0c7ae600af1c2332d91083012c6783bf088a78098fa29da6a3fecf75200029', 'QMOA-032': 'a744ed1e77ba2488998b66537ef0d3b96629b7c7e1fcc7d8d00a6938f469bcbd', 'QMOA-033': '197ed41a83eccd4c70a3f9efa2262caeb7d4561bdf3fcdb1ce1e21f6e82b95dd', 'QMOA-034': '0116be5c361afce571968c9df4936bdd2490c1f6d66c0b0325ca8b6b735f4ae4', 'QMOA-035': 'dcd3e31edb817027d5be8b063504deec262ad2d9e84ef84165739ae75c64824b', 'QMOA-036': '9fec4023c46c435035e3863f714cfc58b4d34fc8b54e8b9567705d433a32ebf3', 'QMOA-037': '8e843c4f6dbc17a4109196432537121220753086088cfebfca6c0d1b15da0505', 'QMOA-038': 'b8f49dc49b31a669912fa43c5112fb37c3accaa32e31e9c995d861a19cbcda8c', 'QMOA-039': 'd22a68c0beb8e513f57d608668bd0ad0d07c5e0582649442e9cbf460401641c9', 'QMOA-040': 'a0bf650dcc1ad1d2ba248453e0353778a2c9125aa301f8db1aacd641e8c9e06d', 'QMOA-041': '0e572a546e14f9cc1ec790f8c85c4cbb3ff8dc321a3577a0ac322962c75f190e'}
+FINGERPRINTS.update({'QMOA-042': '498faacf0d1d001403e8441ac0de08d5a1710499be7ab3d56e25f6a37bfad75e', 'QMOA-043': '8e0a1e68db801e21178868656336749c95e915445f857be6afc2465be574a9c0', 'QMOA-044': '61d71d0f3fd27a4fd5cd4704959ee959412ecd412df8aba1dcbe41ae9c1b8445', 'QMOA-045': '99f21a2b143b604b1ea061dcfe7fde81e48eaac78bf227c35fdda70213187410', 'QMOA-046': '7ed6fadd519de46d00cdb66eb129a64f26ee96c9e856e25279c7df8672ea12cf', 'QMOA-047': '9c1c85e490ccda1eaf97d60ec29acb8d75468de512ba9ecad989e31d2ce447d9', 'QMOA-048': '0466eae17313d2cda56a12a919d316a747815af0303284b868e2c0fd4d927ce3', 'QMOA-049': '8d57eef535ebe593d3d4093b972ff78f0a279e180a390a4165af0c36db2b35e1', 'QMOA-050': '1d1d7a23aa03b2380c8f866f50dbe87ec56b73e9b67fd585cecaf00a2109c250', 'QMOA-051': 'eeda32de6804867b418c7d953ba9a397fbab507e2f7bcdd6e515e0df4b68aee5', 'QMOA-052': 'ccd1833f1a92ea374bc515b3e7e58f30835f82a954e2f0c0964fadc6caeac74e', 'QMOA-053': 'a6c7ecc4648b27cdc98339a9c881d486e8d8917d6bcd4a4cad7037f6e509f979', 'QMOA-054': 'ad728ef3a4fdfe490bb4b0a2cc195ac0c3cbf97248a316e89f4407ed31a64298', 'QMOA-055': '247edffe710f9aa36de38f5360def43abd767f92ca0b2a256cfcc72a9250337e', 'QMOA-056': 'c75811befb0c82c6246696fd47678f19104f6bbcb70c7d5c7d99724da06aa4e1', 'QMOA-057': 'c16f23e73f70afea534233ccfd96bed6c8aea2d52d6f53d9da52c432b821a3cb'})
 PARTIAL={6:'only the K(g) and known prime-power Latin-square branches',7:'OA field-construction branch only',9:'known OA and square-factor branch only',11:'direct gcd inequality only; iterative extraction not evaluated',13:'exact endpoint; bounded batch search h≤1000 and r≤100 (larger witnesses remain untested)',21:'explicit branches and prime-power Latin-square branch only',26:'one layer per prime; distinct irreducible witness counts only',29:'all q-divisible parties active and minimal feasible prime-power r',40:'explicit ranges plus finite sumset, not nonexistence outside'}
+PARTIAL.update({
+42:'reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review',
+43:'reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review',
+46:'distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched',
+55:'proved Corollaries 4 and 5 only; other binary subspaces not exhaustively searched',
+})
 UNIMPLEMENTED={28:'Hamming-map and disjoint-translate witnesses',31:'full C(k,M) size hypotheses',32:'full C(k,M) size hypotheses',38:'six-party cross-trace family witness'}
 
 def read_json(path,url):
@@ -276,6 +381,12 @@ def validate(points,research):
 
 def scan(points,research):
     validate(points,research)
+    # Index source-backed existence of a parent at equal or higher strength.
+    parent_witness={}
+    for p in points:
+        if p['status']=='existence':
+            key=tuple(sorted(p['dimensions']))
+            if key not in parent_witness or parent_witness[key]['strength']<p['strength']:parent_witness[key]=p
     results={}
     for r in sorted(research,key=lambda r:r['id']):
         rid=r['id'];i=int(rid.split('-')[-1]) if re.fullmatch(r'QMOA-\d+',rid) else -1
@@ -305,8 +416,19 @@ def scan(points,research):
             kk=range(2,N//2+1) if r['strength']=='k' else [int(r['strength'])]
             for k in kk:
                 if i in (26,29) and k>ell and p['status']=='existence':continue
-                if not supported(i,ds,k):continue
+                if i in (42,43):
+                    parents=tuple(sorted(set(conditional_parents(i,ds,k))))
+                    if not parents:continue
+                    witnesses=[parent_witness[parent] for parent in parents if parent in parent_witness and parent_witness[parent]['strength']>=k]
+                    if not witnesses:
+                        if ell==k:
+                            out['candidate_needing_review'].append(dict(literature_id=p['id'],dimensions=list(ds),source_strength=ell,research_strength=k,evidence=p['evidence'],source_status=p['status'],label='conditional_output_shape_parent_not_indexed'))
+                        continue
+                elif not supported(i,ds,k):continue
                 match=dict(literature_id=p['id'],dimensions=list(ds),source_strength=ell,research_strength=k,evidence=p['evidence'],source_status=p['status'])
+                if i in (42,43):
+                    witness=sorted(witnesses,key=lambda p:(-p['strength'],p['id']))[0]
+                    match['parent_witness']={field:witness[field] for field in ('id','dimensions','strength','evidence')}
                 if p['status']=='existence' and ell>=k:
                     match['label']='confirmed_point_overlap_stronger_strength' if ell>k else 'confirmed_point_overlap_same_strength'
                     match['evidence_category']='source_reported' if p['evidence'].startswith('source-reported') else 'derived_or_replayed'
@@ -331,7 +453,7 @@ def main():
     results=scan(points,research)
     report=dict(schema_version=1,points_sha256=ph,research_sha256=rh,point_records=len(points),research_records=len(research),scope='Finite literature index versus explicitly implemented statement predicates; no proof, full literature or priority audit.',results=results)
     if args.json_report:Path(args.json_report).write_text(json.dumps(report,ensure_ascii=False,indent=2,sort_keys=True)+'\n',encoding='utf-8')
-    lines=['# QMOA overlap screening','',report['scope'],'',f'Literature points: {len(points)} · Research records: {len(research)}', '', f'Literature input SHA-256: `{ph}`', f'Research input SHA-256: `{rh}`', '', '| Research ID | Matching points/strengths | Potential conflicts | Other-strength candidates | Status |','|---|---:|---:|---:|---|']
+    lines=['# QMOA overlap screening','',report['scope'],'',f'Literature points: {len(points)} · Research records: {len(research)}', '', f'Literature input SHA-256: `{ph}`', f'Research input SHA-256: `{rh}`', '', '| Research ID | Matching points/strengths | Potential conflicts | Review candidates | Status |','|---|---:|---:|---:|---|']
     for rid,out in results.items():
         lines.append(f"| {rid} | {len(out['confirmed_matches'])} | {len(out['potential_conflicts'])} | {len(out['candidate_needing_review'])} | {out['status']} |")
     lines+=['','A confirmed match means exact dimension-multiset membership under the coded sufficient hypotheses and matching or higher literature strength. Source-reported evidence and derived/replayed evidence are retained separately. An unmatched row does not establish novelty, nonexistence or completeness.']

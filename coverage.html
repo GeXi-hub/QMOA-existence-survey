@@ -4,7 +4,7 @@ function jump(){const id=location.hash.slice(1),c=document.getElementById(id);if
 
 async function showScreen(){
  try{
-  const response=await fetch('coverage-screen.json?rev=20261225b',{cache:'no-store'});if(!response.ok)throw Error('screen unavailable');
+  const response=await fetch('coverage-screen.json?rev=20261225c',{cache:'no-store'});if(!response.ok)throw Error('screen unavailable');
   const data=await response.json();if(data.schema_version!==1)throw Error('screen schema');
   for(const target of document.querySelectorAll('.auto')){
    const item=data.results[target.dataset.record];if(!item)continue;
@@ -12,7 +12,7 @@ async function showScreen(){
    const matches=item.confirmed_matches||[],review=item.candidate_needing_review||[],conflicts=item.potential_conflicts||[];
    su.textContent='Dated point screen · '+matches.length+' match entries · '+review.length+' review leads · '+conflicts.length+' potential conflicts';d.append(su);
    const p=document.createElement('p');p.className='muted';p.textContent=item.reason+(item.partial_predicate_scope?' Partial predicate: '+item.partial_predicate_scope:'');d.append(p);
-   for(const [list,label] of [[matches,'Matched'],[review,'Needs review'],[conflicts,'Potential conflict']])for(const m of list){const row=document.createElement('p');row.className='point';const a=document.createElement('a');a.href='./#'+encodeURIComponent(m.literature_id);a.textContent=m.literature_id;row.append(document.createTextNode(label+' · ('+m.dimensions.join(', ')+') · source strength '+m.source_strength+' / research strength '+m.research_strength+' · '),a,document.createTextNode(' · '+m.evidence));d.append(row);}
+   for(const [list,label] of [[matches,'Matched'],[review,'Needs review'],[conflicts,'Potential conflict']])for(const m of list){const row=document.createElement('p');row.className='point';const a=document.createElement('a');a.href='./#'+encodeURIComponent(m.literature_id);a.textContent=m.literature_id;const kind=m.label==='conditional_output_shape_parent_not_indexed'?'Conditional shape (parent not indexed)':label;row.append(document.createTextNode(kind+' · ('+m.dimensions.join(', ')+') · source strength '+m.source_strength+' / research strength '+m.research_strength+' · '),a,document.createTextNode(' · '+m.evidence));if(m.parent_witness){const w=document.createElement('a');w.href='./#'+encodeURIComponent(m.parent_witness.id);w.textContent=m.parent_witness.id;row.append(document.createTextNode(' · indexed parent ('+m.parent_witness.dimensions.join(', ')+'), strength '+m.parent_witness.strength+' · '),w);}d.append(row);}
    target.append(d);
   }
  }catch(e){for(const target of document.querySelectorAll('.auto')){if(target.dataset.record.startsWith('QMOA-'))target.textContent='Dated machine screen unavailable; curated review above remains accessible.';}}
