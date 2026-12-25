@@ -261,6 +261,22 @@ def high_strength(i,ds,k):
 def supported(i,ds,k):
     if k<2:return False
     N=len(ds)
+    if i==58:
+        if k!=2 or N!=5:return False
+        for b,tail in equal_tail(ds,3):
+            if 2*b not in tail:continue
+            tail=tail.copy();tail.remove(2*b);a=tail[0]
+            if ((b==4 or b>=6) and 2<=a<=b*b//2) or (b==3 and a in (2,3)) or (b==5 and (a==2 or 4<=a<=12)):return True
+        return False
+    if i==59:
+        r=2*k-1
+        if N!=1+2*r or 2 not in ds:return False
+        tail=list(ds);tail.remove(2);d=min(tail)
+        return sorted(tail)==[d]*r+[d+1]*r and ((k==2 and d>=3) or all(t>=2*k-1 for t in ppowers(d)+ppowers(d+1)))
+    if i==60:
+        n=N-2
+        if n<2*k:return False
+        return any(is_pp(q) and n<=q-1 and any(2<=a<=q and 2<=m<=min(a,q//a)*q**(n-2*k+2) for a,m in (tuple(tail),tuple(reversed(tail)))) for q,tail in equal_tail(ds,n))
     if 44<=i<=57:return high_strength(i,ds,k)
     if i==1:
         return N==4 and len(set(ds))==1 and ds[0]>=3 or N==5 and any((q>=3 and 2<=r[0]<=q*q) or (q==2 and r[0] in (2,4)) for q,r in equal_tail(ds,4))
@@ -354,6 +370,9 @@ PARTIAL.update({
 55:'proved Corollaries 4 and 5 only; other binary subspaces not exhaustively searched',
 })
 UNIMPLEMENTED={28:'Hamming-map and disjoint-translate witnesses',31:'full C(k,M) size hypotheses',32:'full C(k,M) size hypotheses',38:'six-party cross-trace family witness'}
+
+FINGERPRINTS.update({'QMOA-058': '53425532f01125b1ab260f0e134be01f54caae05f52bc5e6ba9cd55572a25204', 'QMOA-059': '93bb960d86559b38ec13d19b936098d5aade106edb8d0e42d16c635b56bde737', 'QMOA-060': '8eef35b3d77283a6832df1128bcfa22f95a325bc1a030fe4b49f9f6255c92b3c'})
+PARTIAL[59]="Only the adjacent-dimension corollary with known parent existence; other conditional witnesses require manual review."
 
 def read_json(path,url):
     if path: raw=Path(path).read_bytes()

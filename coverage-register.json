@@ -758,6 +758,45 @@
         "L-755"
       ],
       "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+    },
+    {
+      "id": "QMOA-058",
+      "title": "Five-party classification with a doubled level",
+      "known_scope": "Graph-state pairings and related heterogeneous constructions are established; the specific full ranges are proof-supported but priority remains pending. The two listed small cases are unresolved, not nonexistence.",
+      "remaining_scope": "Priority pending; compare full construction hypotheses in the proof, broader literature criteria and explicit instances. No exhaustive novelty claim.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md"
+    },
+    {
+      "id": "QMOA-059",
+      "title": "Strength increase by AME parent encoding",
+      "known_scope": "Known AME parent and code-encoding methods; the adjacent-dimension corollary is a specialization, no independent novelty claim.",
+      "remaining_scope": "Priority pending; compare full construction hypotheses in the proof, broader literature criteria and explicit instances. No exhaustive novelty claim.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md"
+    },
+    {
+      "id": "QMOA-060",
+      "title": "Partial-column Fourier construction",
+      "known_scope": "The full-column case overlaps QMOA-046; earlier phase constructions may cover further subfamilies. This is only a sufficient range.",
+      "remaining_scope": "Priority pending; compare full construction hypotheses in the proof, broader literature criteria and explicit instances. No exhaustive novelty claim.",
+      "source_ids": [
+        "L-002",
+        "L-051",
+        "L-746",
+        "L-755"
+      ],
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md"
     }
   ]
 }

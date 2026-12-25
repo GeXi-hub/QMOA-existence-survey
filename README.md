@@ -77,7 +77,7 @@ These entries represent historical published constructions and source-derived pa
 
 ## 25 December second research increment
 
-**820 live catalogue records** (758 literature, 57 ordinary research, five strengthened). The 2,937 indexed literature points are unchanged. [High-strength proofs](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) · [Deduplication and representative ranges](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25b-review.md). Four pending proposals are not confirmed existence records.
+**823 live catalogue records** (758 literature, 60 ordinary research, five strengthened). The 2,937 indexed literature points are unchanged. [High-strength proofs](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) · [Deduplication and representative ranges](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25b-review.md). Four pending proposals are not confirmed existence records.
 
 ## 1. Literature catalogue
 
@@ -323,7 +323,7 @@ These entries represent historical published constructions and source-derived pa
 
 ## 2. Public gexi research results
 
-The living register contains 57 ordinary records, including four recovered general recursions and corollaries and 12 high-strength family records added on 25 December. The earlier snapshot had 41 ordinary records. The 39 original records remain available in the [frozen V1.1.0 research archive](https://doi.org/10.5281/zenodo.25553970) is indexed below. The source proofs are authoritative; the English summaries are navigation aids, not replacements for exact hypotheses. Attribution remains as in the research register: 32 scoped partial-overlap candidates, 5 internal corollaries, 1 parameter summary, and 1 priority-pending record. No claim of global priority or peer review is made.
+The living register contains 60 ordinary records, including four recovered recursions, 12 high-strength records and three further records added on 25 December. The earlier snapshot had 41 ordinary records. The 39 original records remain available in the [frozen V1.1.0 research archive](https://doi.org/10.5281/zenodo.25553970) is indexed below. The source proofs are authoritative; the English summaries are navigation aids, not replacements for exact hypotheses. Attribution remains as in the research register: 32 scoped partial-overlap candidates, 5 internal corollaries, 1 parameter summary, and 1 priority-pending record. No claim of global priority or peer review is made.
 
 | Record | Parties | Strength | Statement / scope | Classification | Source |
 |---|---|---|---|---|---|
@@ -386,6 +386,9 @@ The living register contains 57 ordinary records, including four recovered gener
 | QMOA-055 | General | k | (m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=2^r, q=s^e, e≥2, binary V≤F_s containing 1 with dim b, U=(x↦x^(2^(r−1))+x)(V), w=dim span{xy:x,y∈U}, 2≤d≤2^b, n≤min(q−1,q/2^w), existence iff 2≤m≤dsq^L. Includes d=3, n≤q/2 for s≥4 and two corollaries. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
 | QMOA-056 | General | k | (m,2^bs,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For s=2^r, q=s^e, e≥2, 2≤b≤r, n≤min(q−1,q/2^(b−2)), existence iff 2≤m≤2^bsq^L. In particular d=4 allows n≤q−1. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
 | QMOA-057 | 10 | 4 | (m,5d,25^[8]) — For integer 2≤d≤5, existence iff 2≤m≤3125d, including d=3 and 4 with upper endpoints 9375 and 12500. Corrected phase includes the essential αᵢc term. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-058 | 5 | 2 | (a,b,b,b,2b) — For b=4 or b≥6, existence iff 2≤a≤floor(b²/2). For b=3, a=2,3; for b=5, a=2 or 4≤a≤12. The b=2 case is QMOA-020. Two small cases (4,3,3,3,6) and (3,5,5,5,10) remain open. | Priority pending | [gexi (2026), third live increment](https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md) |
+| QMOA-059 | General | k | (m,d₁^[2k−1],…,d_s^[2k−1]) — If a one-uniform input (m,d₁,…,d_s) and every AME(2k,d_i) exist, a k-uniform output exists. In particular (2,d^[2k−1],(d+1)^[2k−1]) given both AME parents; for k=2 all d≥3. Known-code-method application. | Priority pending | [gexi (2026), third live increment](https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md) |
+| QMOA-060 | General | k | (m,a,q^[n]) — Prime power q, k≥2, 2k≤n≤q−1, 1≤B≤a, a≥2 and aB≤q imply existence for 2≤m≤B q^(n−2k+2). Sufficient condition only; B=a overlaps QMOA-046. | Priority pending | [gexi (2026), third live increment](https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md) |
 
 ## 3. Strengthened properties (separate)
 
@@ -401,7 +404,7 @@ The following five records concern additional constraints on bases, support, row
 
 ## References, coverage and citation
 
-- [Theorem-by-theorem coverage review](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html) links all 57 ordinary and five strengthened records to relevant literature and remaining priority questions. [Automated overlap checks](https://github.com/GeXi-hub/QMOA-existence-survey/actions) screen indexed parameters when the catalogue changes; a nonmatch is not a priority finding.
+- [Theorem-by-theorem coverage review](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html) links all 60 ordinary and five strengthened records to relevant literature and remaining priority questions. [Automated overlap checks](https://github.com/GeXi-hub/QMOA-existence-survey/actions) screen indexed parameters when the catalogue changes; a nonmatch is not a priority finding.
 
 - [Original literature-source notes](literature-source-notes.json) retain the source review's precise classifications and qualifications.
 - [Research archive references](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/references.md), [theorem-level audit](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/theorem-audit.csv), and [source ZIP](https://github.com/GeXi-hub/QMOA-existence/releases/tag/v1.1.0).

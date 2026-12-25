@@ -80,4 +80,9 @@ class TestScreen(unittest.TestCase):
             self.assertEqual(a['candidate_needing_review'][0]['label'],'conditional_output_shape_parent_not_indexed')
             b=scan([target,parent],[r])['QMOA-043']
             self.assertEqual(b['confirmed_matches'][0]['parent_witness']['id'],'P')
+class IncrementThird(unittest.TestCase):
+    def test_new_ranges(self):
+        cases=[(58,[17,6,6,6,12],2,True),(58,[4,3,3,3,6],2,False),(58,[3,5,5,5,10],2,False),(59,[2,3,3,3,4,4,4],2,True),(59,[2,2,2,2,3,3,3],2,False),(60,[98,3,7,7,7,7],2,True),(60,[99,3,7,7,7,7],2,False)]
+        for i,ds,k,expected in cases:
+            self.assertEqual(supported(i,tuple(sorted(ds)),k),expected)
 if __name__=='__main__':unittest.main()

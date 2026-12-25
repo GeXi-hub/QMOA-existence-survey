@@ -1,8 +1,8 @@
 {
   "point_records": 2937,
   "points_sha256": "90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10",
-  "research_records": 57,
-  "research_sha256": "345b07839674e391812640aecde2dcbd8c666f97e0944092e2385762cc554177",
+  "research_records": 60,
+  "research_sha256": "232b5eb40c741e7d944b1fd65a1a0fbf59ed7d15af2fe3b3cbc746e762de0efc",
   "results": {
     "QMOA-001": {
       "candidate_needing_review": [],
@@ -85927,6 +85927,178 @@
       "potential_conflicts": [],
       "reason": "Point membership only; unmatched parameters, unscreened literature and omitted predicates remain unresolved. No novelty or priority inference.",
       "status": "no_match_in_screened_points"
+    },
+    "QMOA-058": {
+      "candidate_needing_review": [],
+      "confirmed_matches": [
+        {
+          "dimensions": [
+            6,
+            6,
+            6,
+            6,
+            12
+          ],
+          "evidence": "source-reported construction",
+          "evidence_category": "source_reported",
+          "label": "confirmed_point_overlap_same_strength",
+          "literature_id": "L-223",
+          "research_strength": 2,
+          "source_status": "existence",
+          "source_strength": 2
+        }
+      ],
+      "potential_conflicts": [],
+      "reason": "Point membership only; unmatched parameters, unscreened literature and omitted predicates remain unresolved. No novelty or priority inference.",
+      "status": "point_matches_found"
+    },
+    "QMOA-059": {
+      "candidate_needing_review": [],
+      "confirmed_matches": [],
+      "partial_predicate_scope": "Only the adjacent-dimension corollary with known parent existence; other conditional witnesses require manual review.",
+      "potential_conflicts": [],
+      "reason": "Point membership only; unmatched parameters, unscreened literature and omitted predicates remain unresolved. No novelty or priority inference.",
+      "status": "no_match_in_screened_points"
+    },
+    "QMOA-060": {
+      "candidate_needing_review": [],
+      "confirmed_matches": [
+        {
+          "dimensions": [
+            2,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "evidence": "source-reported construction",
+          "evidence_category": "source_reported",
+          "label": "confirmed_point_overlap_stronger_strength",
+          "literature_id": "L-054",
+          "research_strength": 2,
+          "source_status": "existence",
+          "source_strength": 3
+        },
+        {
+          "dimensions": [
+            3,
+            3,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "evidence": "source-reported construction",
+          "evidence_category": "source_reported",
+          "label": "confirmed_point_overlap_stronger_strength",
+          "literature_id": "L-055",
+          "research_strength": 2,
+          "source_status": "existence",
+          "source_strength": 3
+        },
+        {
+          "dimensions": [
+            4,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "evidence": "corrected exact rank-failure union bound",
+          "evidence_category": "derived_or_replayed",
+          "label": "confirmed_point_overlap_stronger_strength",
+          "literature_id": "L-749",
+          "research_strength": 2,
+          "source_status": "existence",
+          "source_strength": 5
+        },
+        {
+          "dimensions": [
+            4,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "evidence": "corrected exact rank-failure union bound",
+          "evidence_category": "derived_or_replayed",
+          "label": "confirmed_point_overlap_stronger_strength",
+          "literature_id": "L-749",
+          "research_strength": 3,
+          "source_status": "existence",
+          "source_strength": 5
+        },
+        {
+          "dimensions": [
+            4,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "evidence": "corrected exact rank-failure union bound",
+          "evidence_category": "derived_or_replayed",
+          "label": "confirmed_point_overlap_stronger_strength",
+          "literature_id": "L-749",
+          "research_strength": 4,
+          "source_status": "existence",
+          "source_strength": 5
+        },
+        {
+          "dimensions": [
+            4,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "evidence": "corrected exact rank-failure union bound",
+          "evidence_category": "derived_or_replayed",
+          "label": "confirmed_point_overlap_same_strength",
+          "literature_id": "L-749",
+          "research_strength": 5,
+          "source_status": "existence",
+          "source_strength": 5
+        }
+      ],
+      "potential_conflicts": [],
+      "reason": "Point membership only; unmatched parameters, unscreened literature and omitted predicates remain unresolved. No novelty or priority inference.",
+      "status": "point_matches_found"
     }
   },
   "schema_version": 1,

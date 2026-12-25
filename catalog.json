@@ -9018,5 +9018,38 @@
     "statement": "(m,5d,25^[8]) — For integer 2≤d≤5, existence iff 2≤m≤3125d, including d=3 and 4 with upper endpoints 9375 and 12500. Corrected phase includes the essential αᵢc term.",
     "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
     "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+  },
+  {
+    "id": "QMOA-058",
+    "origin": "gexi live research increment",
+    "parties": "5",
+    "strength": "2",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December third live increment",
+    "statement": "(a,b,b,b,2b) — For b=4 or b≥6, existence iff 2≤a≤floor(b²/2). For b=3, a=2,3; for b=5, a=2 or 4≤a≤12. The b=2 case is QMOA-020. Two small cases (4,3,3,3,6) and (3,5,5,5,10) remain open.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md",
+    "qualification": "Graph-state pairings and related heterogeneous constructions are established; the specific full ranges are proof-supported but priority remains pending. The two listed small cases are unresolved, not nonexistence. Ordinary double-sum existence; no global priority or peer-review claim."
+  },
+  {
+    "id": "QMOA-059",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December third live increment",
+    "statement": "(m,d₁^[2k−1],…,d_s^[2k−1]) — If a one-uniform input (m,d₁,…,d_s) and every AME(2k,d_i) exist, a k-uniform output exists. In particular (2,d^[2k−1],(d+1)^[2k−1]) given both AME parents; for k=2 all d≥3. Known-code-method application.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md",
+    "qualification": "Known AME parent and code-encoding methods; the adjacent-dimension corollary is a specialization, no independent novelty claim. Ordinary double-sum existence; no global priority or peer-review claim."
+  },
+  {
+    "id": "QMOA-060",
+    "origin": "gexi live research increment",
+    "parties": "General",
+    "strength": "k",
+    "classification": "Priority pending",
+    "source": "gexi (2026), 25 December third live increment",
+    "statement": "(m,a,q^[n]) — Prime power q, k≥2, 2k≤n≤q−1, 1≤B≤a, a≥2 and aB≤q imply existence for 2≤m≤B q^(n−2k+2). Sufficient condition only; B=a overlaps QMOA-046.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md",
+    "qualification": "The full-column case overlaps QMOA-046; earlier phase constructions may cover further subfamilies. This is only a sufficient range. Ordinary double-sum existence; no global priority or peer-review claim."
   }
 ]

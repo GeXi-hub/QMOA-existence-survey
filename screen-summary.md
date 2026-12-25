@@ -2,10 +2,10 @@
 
 Finite literature index versus explicitly implemented statement predicates; no proof, full literature or priority audit.
 
-Literature points: 2937 · Research records: 57
+Literature points: 2937 · Research records: 60
 
 Literature input SHA-256: `90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10`
-Research input SHA-256: `345b07839674e391812640aecde2dcbd8c666f97e0944092e2385762cc554177`
+Research input SHA-256: `232b5eb40c741e7d944b1fd65a1a0fbf59ed7d15af2fe3b3cbc746e762de0efc`
 
 | Research ID | Matching points/strengths | Potential conflicts | Review candidates | Status |
 |---|---:|---:|---:|---|
@@ -66,6 +66,9 @@ Research input SHA-256: `345b07839674e391812640aecde2dcbd8c666f97e0944092e238576
 | QMOA-055 | 5 | 0 | 0 | point_matches_found |
 | QMOA-056 | 4 | 0 | 0 | point_matches_found |
 | QMOA-057 | 0 | 0 | 0 | no_match_in_screened_points |
+| QMOA-058 | 1 | 0 | 0 | point_matches_found |
+| QMOA-059 | 0 | 0 | 0 | no_match_in_screened_points |
+| QMOA-060 | 6 | 0 | 0 | point_matches_found |
 
 A confirmed match means exact dimension-multiset membership under the coded sufficient hypotheses and matching or higher literature strength. Source-reported evidence and derived/replayed evidence are retained separately. An unmatched row does not establish novelty, nonexistence or completeness.
 
@@ -675,6 +678,29 @@ A confirmed match means exact dimension-multiset membership under the coded suff
 
 </details>
 
+<details>
+<summary>QMOA-058 (1)</summary>
+
+| Literature ID | Dimensions | Strength (source → research) | Evidence | Label |
+|---|---|---|---|---|
+| L-223 | 6,6,6,6,12 | 2 → 2 | source-reported construction | confirmed_point_overlap_same_strength |
+
+</details>
+
+<details>
+<summary>QMOA-060 (6)</summary>
+
+| Literature ID | Dimensions | Strength (source → research) | Evidence | Label |
+|---|---|---|---|---|
+| L-054 | 2,4,8,8,8,8,8 | 3 → 2 | source-reported construction | confirmed_point_overlap_stronger_strength |
+| L-055 | 3,3,9,9,9,9,9 | 3 → 2 | source-reported construction | confirmed_point_overlap_stronger_strength |
+| L-749 | 4,16,16,16,16,16,16,16,16,16,16,16,16 | 5 → 2 | corrected exact rank-failure union bound | confirmed_point_overlap_stronger_strength |
+| L-749 | 4,16,16,16,16,16,16,16,16,16,16,16,16 | 5 → 3 | corrected exact rank-failure union bound | confirmed_point_overlap_stronger_strength |
+| L-749 | 4,16,16,16,16,16,16,16,16,16,16,16,16 | 5 → 4 | corrected exact rank-failure union bound | confirmed_point_overlap_stronger_strength |
+| L-749 | 4,16,16,16,16,16,16,16,16,16,16,16,16 | 5 → 5 | corrected exact rank-failure union bound | confirmed_point_overlap_same_strength |
+
+</details>
+
 
 ## Predicates requiring human review
 
@@ -695,3 +721,4 @@ A confirmed match means exact dimension-multiset membership under the coded suff
 - QMOA-043: reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review.
 - QMOA-046: distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched.
 - QMOA-055: proved Corollaries 4 and 5 only; other binary subspaces not exhaustively searched.
+- QMOA-059: Only the adjacent-dimension corollary with known parent existence; other conditional witnesses require manual review..
