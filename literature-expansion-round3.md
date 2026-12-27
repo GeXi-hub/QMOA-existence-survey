@@ -36,4 +36,4 @@ Four source-family/dependency catalogue records (L-755–L-758) carry 2,245 incr
 
 The coverage scanner identifies 48 additional statement/point/strength matches, all belonging to QMOA-026 and arising from twelve method-derived strength-six tuples at lower strengths 2,3,4,5. This is a method-derived overlap, not twelve explicit prior QMOA statements or 48 independent theorems. None of the newly indexed points creates a detected existence/nonexistence conflict. A finite scan does not settle global priority.
 
-ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
