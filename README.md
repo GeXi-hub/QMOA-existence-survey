@@ -413,7 +413,7 @@ The following five records concern additional constraints on bases, support, row
 
 Third-party papers, code, and certificates retain their respective rights; the catalogue links to them instead of redistributing their full text. No complete unpublished manuscripts are included.
 
-ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+
 
 ## Automated coverage screening
 

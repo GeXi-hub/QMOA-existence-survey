@@ -41,4 +41,4 @@ The live exact point subset now contains 692 entries (666 existence/source-metho
 
 [Numeric source table audit](pang-2021-tables345-audit.json) · [Exact verification](verify_literature_points.py) · [Point CSV](literature-points.csv)
 
-ChatGPT assisted with organization, mathematical checks, literature search, and archive preparation. All literature results are attributed to the original authors; no independent proof audit of the whole paper is claimed.
+ All literature results are attributed to the original authors; no independent proof audit of the whole paper is claimed.

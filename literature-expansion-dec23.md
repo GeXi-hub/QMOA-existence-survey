@@ -17,4 +17,4 @@ A classical IrMOA obstruction is not a proof of QMOA nonexistence. The 26 record
 
 [literature-points.json](literature-points.json) and [CSV](literature-points.csv) contain the 170 point records in this batch. A higher-strength existence or lower-strength nonexistence implies the corresponding monotone conclusion at the queried strength. Unmatched tuples mean **not located in this selected point index**, not open or non-existent globally. For other families consult the main catalogue.
 
-The previous research archives and DOI records are unchanged. Original catalogue compilation and verification script are associated with gexi; the mathematical source findings remain attributed to their authors. ChatGPT assisted with organization, mathematical checks, literature searches and archive preparation.
+The previous research archives and DOI records are unchanged. Original catalogue compilation and verification script are associated with gexi; the mathematical source findings remain attributed to their authors. 
