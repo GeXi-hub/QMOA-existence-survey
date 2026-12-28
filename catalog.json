@@ -8728,10 +8728,10 @@
     "parties": "7",
     "strength": "3",
     "classification": "Scoped candidate / overlap",
-    "source": "gexi (2026), 23 December live increment",
-    "statement": "(m,4q,4q,4q,8q,8q,8q) — For q = 3t, t ≥ 4 and 3 ∤ t, existence holds for 8 ≤ m ≤ 8q²−204 or 72 ≤ m ≤ 8q² with 9 | m; the explicit finite sumset adds further upper-end values. At most 111 admissible values per q remain undecided by these constructions.",
-    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md",
-    "qualification": "Double-sum definition only. Proof and finite certificate replay supplied; scoped literature comparison, not a claim of global priority or peer review. Superseded archived subset remains immutable."
+    "source": "gexi (2026), 28 December live strengthening",
+    "statement": "(m,4q,4q,4q,8q,8q,8q) — For q = 3t, t ≥ 4, 3 ∤ t, existence for 8 ≤ m ≤ 8q² with 8q² − m not in {1,2,3,4,5,7,10,11,13,19}, for every positive R. Ten remaining values are not decided by this sufficient construction.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/f80057ff3d106891d93b8c75677cd72407a8643a/qmoa-dec28-strength3.md",
+    "qualification": "Double-sum existence only; proof and exact finite certificates supplied. Scoped coverage comparison, not a global priority claim."
   },
   {
     "id": "QMOA-041",
@@ -8739,10 +8739,10 @@
     "parties": "7",
     "strength": "3",
     "classification": "Scoped candidate / overlap",
-    "source": "gexi (2026), 23 December live increment",
-    "statement": "(m,24,24,24,48,48,48) — Existence for m = 8(a+3b+9c), a,b,c nonnegative integers with 1 ≤ a+b+c ≤ 4 (26 distinct values). Sufficient conditions only.",
-    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md",
-    "qualification": "Double-sum definition only. Proof and finite certificate replay supplied; scoped literature comparison, not a claim of global priority or peer review. Superseded archived subset remains immutable."
+    "source": "gexi (2026), 28 December live strengthening",
+    "statement": "(m,24,24,24,48,48,48) — For every positive R, existence at 8 ≤ m ≤ 288 except {269,275,277,278,281,283,284,285,286,287}: 271 proved values (formerly 26). Sufficient conditions only; the ten exceptions are not asserted nonexistent.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/f80057ff3d106891d93b8c75677cd72407a8643a/qmoa-dec28-strength3.md",
+    "qualification": "Double-sum existence only; proof and exact finite certificates supplied. Scoped coverage comparison, not a global priority claim."
   },
   {
     "id": "S7-01",

@@ -68,3 +68,7 @@ No new research version or DOI; cite the source paper for literature results and
 ## 25 December 2026 — third research increment
 
 823 catalogue records; 758 literature, 60 ordinary research and five strengthened. [Proofs QMOA-058–060](https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md); two open five-party cases remain open. Existing 2,937 literature points are unchanged.
+
+## 28 December 2026
+
+QMOA-040 and QMOA-041 strengthened under existing IDs. [Proof and exact certificates](https://github.com/GeXi-hub/QMOA-existence/blob/f80057ff3d106891d93b8c75677cd72407a8643a/qmoa-dec28-strength3.md); updated point predicates, catalogue and coverage register; no frozen archive changes.

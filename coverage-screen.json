@@ -2,7 +2,7 @@
   "point_records": 2937,
   "points_sha256": "90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10",
   "research_records": 60,
-  "research_sha256": "232b5eb40c741e7d944b1fd65a1a0fbf59ed7d15af2fe3b3cbc746e762de0efc",
+  "research_sha256": "0ef5306dbf7e22e3e592cd765e9689aa4e2a7dbb9c12e7e91ee7dde9611e88cc",
   "results": {
     "QMOA-001": {
       "candidate_needing_review": [],
@@ -4784,7 +4784,7 @@
     "QMOA-040": {
       "candidate_needing_review": [],
       "confirmed_matches": [],
-      "partial_predicate_scope": "explicit ranges plus finite sumset, not nonexistence outside",
+      "partial_predicate_scope": "sufficient range except ten deficits; outside not classified",
       "potential_conflicts": [],
       "reason": "Point membership only; unmatched parameters, unscreened literature and omitted predicates remain unresolved. No novelty or priority inference.",
       "status": "no_match_in_screened_points"

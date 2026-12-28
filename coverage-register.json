@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "scope": "Curated prior review, third-round point-index comparison, and specialized manual review. Not exhaustive worldwide coverage.",
   "records": [
     {
@@ -477,26 +477,26 @@
     {
       "id": "QMOA-040",
       "title": "Seven-party strength-three ternary-factor extension",
-      "known_scope": "No exact point match in the 2,937-point index. Same Feng graph/place methodology is relevant only where its conditions hold.",
-      "remaining_scope": "Compare the new ternary-factor sufficient range and finite tail; unresolved admissible values are not nonexistence.",
+      "known_scope": "0 exact point matches in the current 2,937-point index under the updated sufficient condition; other method-derived cases require separate attribution. Relevant graph/place methodology retained.",
+      "remaining_scope": "For q = 3t, t ≥ 4, 3 ∤ t, existence for 8 ≤ m ≤ 8q² with 8q² − m not in {1,2,3,4,5,7,10,11,13,19}, for every positive R. Ten remaining values are not decided by this sufficient construction. Unmatched points are not global priority claims.",
       "source_ids": [
         "L-019",
         "L-746",
         "L-748"
       ],
-      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md"
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/f80057ff3d106891d93b8c75677cd72407a8643a/qmoa-dec28-strength3.md"
     },
     {
       "id": "QMOA-041",
       "title": "Seven-party strength-three constructions at q = 6",
-      "known_scope": "No exact point match in the 2,937-point index; the companion verifier contains compared graph-method witnesses for q=6.",
-      "remaining_scope": "26 explicit sufficient first dimensions; do not count all as first proofs or settle other m.",
+      "known_scope": "0 exact point matches in the current 2,937-point index under the updated sufficient condition; other method-derived cases require separate attribution. Relevant graph/place methodology retained.",
+      "remaining_scope": "For every positive R, existence at 8 ≤ m ≤ 288 except {269,275,277,278,281,283,284,285,286,287}: 271 proved values (formerly 26). Sufficient conditions only; the ten exceptions are not asserted nonexistent. Unmatched points are not global priority claims.",
       "source_ids": [
         "L-019",
         "L-746",
         "L-748"
       ],
-      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/95329579949f794749c7caa02f83e84b8604d590/qmoa-dec23-strength3.md"
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/f80057ff3d106891d93b8c75677cd72407a8643a/qmoa-dec28-strength3.md"
     },
     {
       "id": "S7-01",

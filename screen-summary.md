@@ -5,7 +5,7 @@ Finite literature index versus explicitly implemented statement predicates; no p
 Literature points: 2937 · Research records: 60
 
 Literature input SHA-256: `90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10`
-Research input SHA-256: `232b5eb40c741e7d944b1fd65a1a0fbf59ed7d15af2fe3b3cbc746e762de0efc`
+Research input SHA-256: `0ef5306dbf7e22e3e592cd765e9689aa4e2a7dbb9c12e7e91ee7dde9611e88cc`
 
 | Research ID | Matching points/strengths | Potential conflicts | Review candidates | Status |
 |---|---:|---:|---:|---|
@@ -716,7 +716,7 @@ A confirmed match means exact dimension-multiset membership under the coded suff
 - QMOA-031: Predicate not automated: full C(k,M) size hypotheses (0 tuple-shape candidates).
 - QMOA-032: Predicate not automated: full C(k,M) size hypotheses (0 tuple-shape candidates).
 - QMOA-038: Predicate not automated: six-party cross-trace family witness (0 tuple-shape candidates).
-- QMOA-040: explicit ranges plus finite sumset, not nonexistence outside.
+- QMOA-040: sufficient range except ten deficits; outside not classified.
 - QMOA-042: reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review.
 - QMOA-043: reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review.
 - QMOA-046: distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched.

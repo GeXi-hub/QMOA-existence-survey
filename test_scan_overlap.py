@@ -14,7 +14,10 @@ class TestScreen(unittest.TestCase):
         self.assertFalse(supported(34,(7,16,16,16,32,32,32),3))
         self.assertFalse(supported(34,(24,24,24,48,48,48,48),3)) # q=6 excluded by v3
         self.assertTrue(supported(41,(24,24,24,48,48,48,288),3))
-        self.assertFalse(supported(41,(24,24,24,48,48,48,280),3))
+        self.assertTrue(supported(41,(24,24,24,48,48,48,280),3))
+        self.assertFalse(supported(41,(24,24,24,48,48,48,287),3))
+        self.assertTrue(supported(40,tuple(sorted([1146]+[48]*3+[96]*3)),3))
+        self.assertFalse(supported(40,tuple(sorted([1151]+[48]*3+[96]*3)),3))
         self.assertTrue(supported(40,(24,48,48,48,96,96,96),3))
     def test_strength_and_evidence(self):
         r={'id':'QMOA-022','formula':'synthetic','strength':'2','parties':'General','summary':'test','proof':'test'}
@@ -33,7 +36,10 @@ class TestScreen(unittest.TestCase):
             self.assertFalse(y['confirmed_matches'])
     def test_ternary_set(self):
         self.assertFalse(supported(26,(2,3,3,3,3),1))
-        self.assertEqual(len(Q6),26)
+        self.assertEqual(len(Q6_OLD),26)
+        self.assertEqual(len(Q6),271)
+        self.assertTrue(Q6_OLD <= Q6)
+        self.assertEqual(set(range(8,289))-Q6,{269,275,277,278,281,283,284,285,286,287})
         self.assertEqual(len(set(range(8,1153))-(csum()|set(range(72,1153,9)))),111)
         self.assertTrue(set(range(8,949))<=csum())
     def test_increment_boundary_rules(self):
