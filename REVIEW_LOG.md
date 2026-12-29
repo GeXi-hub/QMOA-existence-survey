@@ -43,3 +43,7 @@ Added QMOA-042–045 as recovered research records. Results 1–4 already regist
 ## 25 December 2026 (second increment)
 
 Added QMOA-046–057 as recovered high-strength research records. Three prior results already registered; four broad proposals remain excluded pending review. Five corollaries and two strengthened cases included with parent proofs. No changes to literature source records.
+
+## 29 December 2026
+
+Backfilled the second sufficient assertion of QMOA-046, linked to [the fixed proof](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md). Exact example reran successfully. Expanded the conservative point predicate without claiming global priority. Existing records and citations retained.

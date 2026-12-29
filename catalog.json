@@ -8893,10 +8893,10 @@
     "parties": "General",
     "strength": "k",
     "classification": "Priority pending",
-    "source": "gexi (2026), 25 December second live increment",
-    "statement": "(m,a₁,…,aℓ,q^[n]) — For q=p^e, k≥2, n≥2k, ℓ≥1, aᵢ=p^rᵢcᵢ≥2, p∤cᵢ, p^rᵢcᵢ²≤q, and the pairwise coprime monic polynomial/factor conditions in the proof, existence iff 2≤m≤q^(n−2k+2)∏aᵢ. Includes (m,6,9,27^[n]), 4≤n≤10.",
-    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md",
-    "qualification": "Recovered analytic proof and finite checks; overlapping methods and specializations remain possible. Ordinary double-sum existence only; no global priority or peer-review certification."
+    "source": "gexi (2026), 25 December; 29 December recovered branch",
+    "statement": "(m,a₁,…,aℓ,q^[n]) — For q=p^e, k≥2, n≥2k, ℓ≥1, aᵢ=p^rᵢcᵢ≥2, p∤cᵢ, p^rᵢcᵢ²≤q, and the pairwise coprime monic polynomial/factor conditions in the proof, existence iff 2≤m≤q^(n−2k+2)∏aᵢ. Includes (m,6,9,27^[n]), 4≤n≤10. Recovered second sufficient branch (29 Dec): for one auxiliary a=p^r c, 1≤B≤c, aB≤q and the same polynomial/factor conditions with s=ceil(log_p(cB)), existence for 2≤m≤p^r B q^(n−2k+2). E.g. strength 3 on (m,12,27^[6]) for 2≤m≤4374; not an exact classification.",
+    "url": "https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md",
+    "qualification": "Recovered existing theorem branch, not an independent new theorem; analytic proof and exact finite example replay. Both sufficient/full-capacity scopes retained; broader method coverage and global priority pending."
   },
   {
     "id": "QMOA-047",

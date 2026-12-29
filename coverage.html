@@ -4,7 +4,7 @@ function jump(){const id=location.hash.slice(1),c=document.getElementById(id);if
 
 async function showScreen(){
  try{
-  const response=await fetch('coverage-screen.json?rev=20261225d',{cache:'no-store'});if(!response.ok)throw Error('screen unavailable');
+  const response=await fetch('coverage-screen.json?rev=20261229',{cache:'no-store'});if(!response.ok)throw Error('screen unavailable');
   const data=await response.json();if(data.schema_version!==1)throw Error('screen schema');
   for(const target of document.querySelectorAll('.auto')){
    const item=data.results[target.dataset.record];if(!item)continue;

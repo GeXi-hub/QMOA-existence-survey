@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "scope": "Curated prior review, third-round point-index comparison, and specialized manual review. Not exhaustive worldwide coverage.",
   "records": [
     {
@@ -606,15 +606,15 @@
     {
       "id": "QMOA-046",
       "title": "Coprime polynomial encoding with mixed auxiliary dimensions",
-      "known_scope": "General coprime-polynomial methods (QMOA-026) and published layered rank methods overlap on prime-power cases. The new criterion allows additional coprime factors via phase encoding.",
-      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required.",
+      "known_scope": "General coprime-polynomial methods (QMOA-026) and published layered rank methods overlap on prime-power cases. The new criterion allows additional coprime factors via phase encoding. QMOA-060 gives the distinct partial-column bound B q^(n−2k+2); QMOA-057 covers earlier q=25 examples.",
+      "remaining_scope": "Priority pending: complete construction hypotheses are in the proof. No exhaustive indirect literature coverage claim; manual review of broader sufficient criteria remains required. Recovered second sufficient branch with factor p^r under aB≤q and coprime polynomial conditions. The example (m,12,27^6), k=3, reaches 4374 versus 1458 from QMOA-060; the first branch requires 48≤27, which fails. No global priority claim.",
       "source_ids": [
         "L-002",
         "L-051",
         "L-746",
         "L-755"
       ],
-      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md"
+      "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md"
     },
     {
       "id": "QMOA-047",

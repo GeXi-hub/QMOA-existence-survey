@@ -72,3 +72,7 @@ No new research version or DOI; cite the source paper for literature results and
 ## 28 December 2026
 
 QMOA-040 and QMOA-041 strengthened under existing IDs. [Proof and exact certificates](https://github.com/GeXi-hub/QMOA-existence/blob/f80057ff3d106891d93b8c75677cd72407a8643a/qmoa-dec28-strength3.md); updated point predicates, catalogue and coverage register; no frozen archive changes.
+
+## 29 December 2026
+
+QMOA-046 recovered sufficient CRT branch, [fixed research proof](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md); 823 catalogue records unchanged. Literature points unchanged; bounded predicate expanded, no frozen DOI modification.

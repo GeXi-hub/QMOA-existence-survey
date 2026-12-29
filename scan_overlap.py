@@ -211,6 +211,22 @@ def poly046(q,n,m,aa,k):
             if t:counts[t]+=1
     return all(v<=irred(p,t) for t,v in counts.items())
 
+def poly046partial(q,n,m,aa,k):
+    """Sufficient irreducible-factor witness for the recovered single-auxiliary branch."""
+    if len(aa)!=1 or n<2*k or not is_pp(q):return False
+    a=aa[0];p,e=next(iter(factor(q).items()))
+    r=factor(a).get(p,0);c=a//p**r
+    M=p**r*q**(n-2*k+2)
+    B=max(1,(m+M-1)//M)
+    if B>c or a*B>q:return False
+    s=0
+    while p**s<c*B:s+=1
+    if r+s>e:return False
+    counts=collections.Counter({e:n})
+    for t in (r,s):
+        if t:counts[t]+=1
+    return all(v<=irred(p,t) for t,v in counts.items())
+
 def high_strength(i,ds,k):
     N=len(ds)
     if i==44:
@@ -226,7 +242,7 @@ def high_strength(i,ds,k):
             if is_pp(q) and (q>=3 or r%2==0) and q**r>=2*k-1 and ds==tuple(sorted([q*q,q**(r-1)]+[q]*(r+1)+[q**r]*(2*k-2))):return True
         return False
     if i==46:
-        return any(poly046(q,n,m,aa,k) for q,n,m,aa in core_aux(ds,k))
+        return any(poly046(q,n,m,aa,k) or poly046partial(q,n,m,aa,k) for q,n,m,aa in core_aux(ds,k))
     if i==57:
         return k==4 and N==10 and any(q==25 and any(a%5==0 and 2<=a//5<=5 and 2<=m<=3125*(a//5) for a,m in (tuple(tail),tuple(reversed(tail)))) for q,tail in equal_tail(ds,8))
     n=N-2
@@ -365,9 +381,10 @@ PARTIAL={6:'only the K(g) and known prime-power Latin-square branches',7:'OA fie
 PARTIAL.update({
 42:'reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review',
 43:'reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review',
-46:'distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched',
+46:'Both CRT branches via distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched',
 55:'proved Corollaries 4 and 5 only; other binary subspaces not exhaustively searched',
 })
+FINGERPRINTS.update({'QMOA-046': '929650fe7912ec728539f07dcf94d895f135761bf978f8ac84aa6bc6e5fb2366'})
 UNIMPLEMENTED={28:'Hamming-map and disjoint-translate witnesses',31:'full C(k,M) size hypotheses',32:'full C(k,M) size hypotheses',38:'six-party cross-trace family witness'}
 
 FINGERPRINTS.update({'QMOA-058': '53425532f01125b1ab260f0e134be01f54caae05f52bc5e6ba9cd55572a25204', 'QMOA-059': '93bb960d86559b38ec13d19b936098d5aade106edb8d0e42d16c635b56bde737', 'QMOA-060': '8eef35b3d77283a6832df1128bcfa22f95a325bc1a030fe4b49f9f6255c92b3c'})

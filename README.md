@@ -19,10 +19,14 @@ This survey is intended as a community reference rather than an originality regi
 | Catalogue component | Records |
 |---|---:|
 | Literature results, derivation rules, bounds and related tools | 758 |
-| Public gexi ordinary existence register (living; 39 archived) | 41 |
+| Public gexi ordinary existence register (living; 39 archived) | 60 |
 | Separate strengthened construction records | 5 |
 
 These counts are not independent theorems, new results, or unique parameter tuples. Some literature rows are background or require further checking rather than affirmative existence results. The survey is a starting snapshot of the presently collected sources, not an exhaustive global classification.
+
+## Latest research backfill — 29 December 2026
+
+[QMOA-046 recovered sufficient CRT branch](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md): unchanged research ID; 60 ordinary records, five strengthened records and 758 literature records (823 total). The example (m,12,27^[6]) at strength 3 is guaranteed for 2≤m≤4374 under the theorem; global priority and optimality are not asserted.
 
 ## Maintenance and contributions
 
@@ -376,7 +380,7 @@ The living register contains 60 ordinary records, including four recovered recur
 | QMOA-044 | General | 3 | (q^[N−5],(q²)^[5]); (q^[N−5],(q²)^[4],q³) — For q≥2, the first family exists for odd N≥7; the second for even N≥8. Derived from known AME(6,q²) parents and QMOA-042. | Internal corollary | [gexi (2026), 25 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) |
 | QMOA-045 | General | k | (q²,q^(r−1),q^[r+1],(q^r)^[2k−2]) — For prime-power q, k≥3, r≥k−1, q^r≥2k−1 and q≥3 or r even, existence follows from an extended Reed–Solomon AME parent and QMOA-042. | Internal corollary | [gexi (2026), 25 December live increment](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md) |
 
-| QMOA-046 | General | k | (m,a₁,…,aℓ,q^[n]) — For q=p^e, k≥2, n≥2k, ℓ≥1, aᵢ=p^rᵢcᵢ≥2, p∤cᵢ, p^rᵢcᵢ²≤q, and the pairwise coprime monic polynomial/factor conditions in the proof, existence iff 2≤m≤q^(n−2k+2)∏aᵢ. Includes (m,6,9,27^[n]), 4≤n≤10. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
+| QMOA-046 | General | k | (m,a₁,…,aℓ,q^[n]) — For q=p^e, k≥2, n≥2k, ℓ≥1, aᵢ=p^rᵢcᵢ≥2, p∤cᵢ, p^rᵢcᵢ²≤q, and the pairwise coprime monic polynomial/factor conditions in the proof, existence iff 2≤m≤q^(n−2k+2)∏aᵢ. Includes (m,6,9,27^[n]), 4≤n≤10. Recovered second sufficient branch (29 Dec): for one auxiliary a=p^r c, 1≤B≤c, aB≤q and the same polynomial/factor conditions with s=ceil(log_p(cB)), existence for 2≤m≤p^r B q^(n−2k+2). E.g. strength 3 on (m,12,27^[6]) for 2≤m≤4374; not an exact classification. | Priority pending | [gexi (2026), 25 December; 29 December recovered branch](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md) |
 | QMOA-047 | General | k | (m,a,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For q=2^e, e≥4, 10≤a≤q, existence for 2≤m≤4q^L (sufficient only). | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
 | QMOA-048 | General | k | (m,a,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For q=4^e, e≥2, a=14+8u+12v≤q, u,v≥0 integers, existence for 2≤m≤5q^L (sufficient only). | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |
 | QMOA-049 | General | k | (m,ds,q^[n]) — Let k≥2, 2k≤n≤q−1, L=n−2k+2. For prime-power s, q=s^e, e≥2, 2≤d≤s, existence for 2≤m≤2sq^L; iff in that interval for d=2. | Priority pending | [gexi (2026), 25 December second live increment](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md) |

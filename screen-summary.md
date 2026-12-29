@@ -5,7 +5,7 @@ Finite literature index versus explicitly implemented statement predicates; no p
 Literature points: 2937 · Research records: 60
 
 Literature input SHA-256: `90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10`
-Research input SHA-256: `0ef5306dbf7e22e3e592cd765e9689aa4e2a7dbb9c12e7e91ee7dde9611e88cc`
+Research input SHA-256: `b8e749854635b5e224762239a8c384831dd0fa29dff912ee8aa6073d1198de18`
 
 | Research ID | Matching points/strengths | Potential conflicts | Review candidates | Status |
 |---|---:|---:|---:|---|
@@ -719,6 +719,6 @@ A confirmed match means exact dimension-multiset membership under the coded suff
 - QMOA-040: sufficient range except ten deficits; outside not classified.
 - QMOA-042: reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review.
 - QMOA-043: reverse recursion; confirms only if an input parent is indexed at sufficient strength; unwitnessed output shapes at source strength are flagged for review.
-- QMOA-046: distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched.
+- QMOA-046: Both CRT branches via distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched.
 - QMOA-055: proved Corollaries 4 and 5 only; other binary subspaces not exhaustively searched.
 - QMOA-059: Only the adjacent-dimension corollary with known parent existence; other conditional witnesses require manual review..

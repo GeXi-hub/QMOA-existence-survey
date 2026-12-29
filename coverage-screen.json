@@ -2,7 +2,7 @@
   "point_records": 2937,
   "points_sha256": "90132dac73b90459cd124fa0fb0d8f25cc82151be70745488b20368a52103c10",
   "research_records": 60,
-  "research_sha256": "0ef5306dbf7e22e3e592cd765e9689aa4e2a7dbb9c12e7e91ee7dde9611e88cc",
+  "research_sha256": "b8e749854635b5e224762239a8c384831dd0fa29dff912ee8aa6073d1198de18",
   "results": {
     "QMOA-001": {
       "candidate_needing_review": [],
@@ -85306,7 +85306,7 @@
     "QMOA-046": {
       "candidate_needing_review": [],
       "confirmed_matches": [],
-      "partial_predicate_scope": "distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched",
+      "partial_predicate_scope": "Both CRT branches via distinct irreducible-factor witness counts and the explicit q=27 specialization; other polynomial witnesses not searched",
       "potential_conflicts": [],
       "reason": "Point membership only; unmatched parameters, unscreened literature and omitted predicates remain unresolved. No novelty or priority inference.",
       "status": "no_match_in_screened_points"

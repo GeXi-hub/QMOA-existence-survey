@@ -2,6 +2,11 @@ import unittest
 from unittest.mock import patch
 from scan_overlap import *
 class TestScreen(unittest.TestCase):
+    def test_recovered_crt_branch(self):
+        self.assertTrue(poly046partial(27,6,4374,[12],3))
+        self.assertFalse(poly046partial(27,6,4375,[12],3))
+        self.assertFalse(poly046(27,6,4374,[12],3))
+        self.assertTrue(supported(46,tuple(sorted([4374,12]+[27]*6)),3))
     def test_known(self):
         self.assertTrue(supported(1,(6,6,6,6,12),2))
         self.assertFalse(supported(1,(2,2,2,2,3),2))
