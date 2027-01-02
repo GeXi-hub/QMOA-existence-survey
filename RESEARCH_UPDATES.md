@@ -76,3 +76,11 @@ QMOA-040 and QMOA-041 strengthened under existing IDs. [Proof and exact certific
 ## 29 December 2026
 
 QMOA-046 recovered sufficient CRT branch, [fixed research proof](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md); 823 catalogue records unchanged. Literature points unchanged; bounded predicate expanded, no frozen DOI modification.
+
+## 2 January 2027 — authoritative living research crosswalk
+
+Twelve existing research IDs (QMOA-003–008, -010, -021, -024, -025, -028 and -035) now mirror the latest source statements. Ordinary double-sum existence scope only; no separate strengthened property is inferred. The dated coverage and literature-point screens remain historical and revised predicates require review. The 823 catalogue rows (758 literature, 60 ordinary research and five strengthened-property records) and the 2,937 exact literature points remain unchanged. No new independent discovery or DOI is claimed.
+
+[Authoritative proof concordance (fixed source)](https://github.com/GeXi-hub/QMOA-existence/blob/f78c47e11fa06c1d2f8169977654ea233f4f4262/QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md) · [R49 preprint](https://gexi-hub.github.io/preprints/xg-2026-004/) · [R49 fixed supplement](https://doi.org/10.5281/zenodo.25869367) ([all versions](https://doi.org/10.5281/zenodo.25861293)) · [V65 preprint](https://gexi-hub.github.io/preprints/xg-2026-005/) · [V65 fixed supplement](https://doi.org/10.5281/zenodo.25870209) ([all versions](https://doi.org/10.5281/zenodo.25861346))
+
+Fixed authoritative research commit: `f78c47e11fa06c1d2f8169977654ea233f4f4262`. Keep earlier survey snapshots and the existing project DOI.
